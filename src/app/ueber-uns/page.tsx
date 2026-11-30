@@ -69,8 +69,8 @@ export default function UeberUns() {
             GoldeneRezepte ist aus einer einfachen Idee entstanden: Rezepte, die im Alltag
             funktionieren, an einem Ort zu sammeln. Von herzhaften Hausmannsgerichten über Suppen
             und Aufläufe bis zu Kuchen und Desserts – ohne komplizierte Technik und ohne Zutaten,
-            die man lange suchen muss. Die Rezepte stammen aus meiner Küche sowie von Familie und
-            Freunden.
+            die man lange suchen muss. Es sind Klassiker und beliebte Hausrezepte, die ich nachkoche,
+            anpasse und ausführlich erkläre.
           </p>
           <p style={{ fontFamily: "system-ui, sans-serif", color: "var(--muted)", lineHeight: 1.85, marginTop: "1rem", fontSize: "1rem" }}>
             Zu jedem Rezept findest du genaue Mengenangaben, Zeiten, Schritt-für-Schritt-Anleitungen
