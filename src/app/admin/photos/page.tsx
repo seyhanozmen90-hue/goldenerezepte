@@ -31,8 +31,15 @@ export default function AdminPhotos() {
     if (status === "authenticated") load();
   }, [status, router, load]);
 
-  async function approve(id: number, next: "approved" | "pending") {
-    await fetch("/api/admin/photos", { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, status: next }) });
+  async function approve(id: number, next: "approved" | "pending", slug?: string) {
+    // Open the tab right away (inside the click) so the browser doesn't block it as a popup,
+    // then send it to the recipe page once the approval is saved.
+    const tab = next === "approved" && slug ? window.open("", "_blank") : null;
+    const res = await fetch("/api/admin/photos", { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, status: next }) });
+    if (tab) {
+      if (res.ok) tab.location.href = `/rezepte/${slug}`;
+      else tab.close();
+    }
     load();
   }
 
@@ -58,8 +65,11 @@ export default function AdminPhotos() {
         <div style={{ color: "var(--muted2)", fontSize: "0.8rem" }}>{new Date(p.createdAt).toLocaleString("de-DE")}</div>
         <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
           {p.status === "pending"
-            ? <button className="btn btn-primary" onClick={() => approve(p.id, "approved")}>✓ Onayla</button>
+            ? <button className="btn btn-primary" onClick={() => approve(p.id, "approved", p.recipe?.slug)}>✓ Onayla</button>
             : <button className="btn btn-outline" onClick={() => approve(p.id, "pending")}>Yayından kaldır</button>}
+          {p.status === "approved" && p.recipe && (
+            <Link href={`/rezepte/${p.recipe.slug}`} target="_blank" className="btn btn-outline">Tarifte gör ↗</Link>
+          )}
           <button className="btn btn-outline" onClick={() => remove(p.id)}>🗑 Sil</button>
         </div>
       </div>
