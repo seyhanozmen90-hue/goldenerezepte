@@ -12,7 +12,7 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Wochenplan: 7 Abendessen für die Woche – GoldeneRezepte",
-  description: "Jede Woche neu: sieben herzhafte Abendessen aus meiner Rezeptsammlung mit Zubereitungszeit und direktem Link zum Rezept.",
+  description: "Jede Woche neu: sieben herzhafte Abendessen aus meiner Rezeptsammlung mit Gesamtzeit und direktem Link zum Rezept.",
   alternates: { canonical: "https://goldene-rezepte.com/wochenplan" },
 };
 
@@ -102,7 +102,7 @@ export default async function WochenplanPage() {
         </ol>
 
         <p style={{ fontFamily: "system-ui, sans-serif", color: "var(--muted)", fontSize: "0.9rem", marginTop: "1.5rem", lineHeight: 1.7 }}>
-          Die Vorschläge sind herzhafte Hauptgerichte und Suppen, die ohne lange Wartezeit auskommen. Die Zeit ist die Summe aus Vorbereitung und Garzeit.
+          Die Vorschläge sind herzhafte Hauptgerichte und Suppen, die ohne lange Wartezeit auskommen. Angezeigt wird die Gesamtzeit: Vorbereitung, Garen und, falls nötig, kurze Ruhe- oder Abkühlzeiten. Zeiten mit „ca.“ sind Richtwerte, die ich nach den Rezeptschritten geschätzt habe. Rezepte mit langem Marinieren, Gehen, Kühlen oder Einfrieren schlage ich hier nicht vor.
           Mehr Auswahl findest du unter <Link href="/rezepte" style={{ color: "var(--gold)" }}>Alle Rezepte</Link>.
         </p>
       </div>

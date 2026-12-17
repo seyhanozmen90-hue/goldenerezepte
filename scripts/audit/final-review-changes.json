@@ -1,0 +1,302 @@
+[
+ {
+  "id": 5,
+  "title": "Erdbeer-Käsekuchen-Eiscreme-Sandwiches",
+  "published": true,
+  "keys": [
+   "story",
+   "tips",
+   "faq",
+   "contentUpdatedAt"
+  ],
+  "why": "Gefrierzeiten in Schritten, Tipps und FAQ vereinheitlicht (über Nacht + 1 Std. nach dem Belegen); Haltbarkeit vereinheitlicht"
+ },
+ {
+  "id": 22,
+  "title": "Himbeer-Split-Kuchen ohne Backen",
+  "published": true,
+  "keys": [
+   "steps",
+   "contentUpdatedAt"
+  ],
+  "why": "Kühlzeit im Schritt (3 Std.) widersprach Tipp und Zeitfeld (4 Std.)"
+ },
+ {
+  "id": 29,
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "published": true,
+  "keys": [
+   "steps",
+   "tips",
+   "contentUpdatedAt"
+  ],
+  "why": "Kühlzeit im Schritt (4 Std.) widersprach Tipp und Zeitfeld (6 Std.); optionales Zwischenkühlen klar als Zusatzzeit gekennzeichnet"
+ },
+ {
+  "id": 287,
+  "title": "Honig-Knoblauch-Rippchen aus dem Ofen",
+  "published": true,
+  "keys": [
+   "marinateTime",
+   "timeNote",
+   "timesEstimated",
+   "timesReviewed",
+   "steps",
+   "tips",
+   "faq",
+   "contentUpdatedAt"
+  ],
+  "why": "Marinierzeit vereinheitlicht (mind. 2 Std., besser über Nacht); langsame Garmethode als Zusatzzeit abgegrenzt"
+ },
+ {
+  "id": 302,
+  "title": "Cremige Pasta mit Spinat-Frischkäse-Soße",
+  "published": true,
+  "keys": [
+   "description",
+   "story",
+   "contentUpdatedAt"
+  ],
+  "why": "Text versprach 15 Minuten, Zeitfelder ergeben 25 Minuten"
+ },
+ {
+  "id": 105,
+  "title": "Hähnchen-Burger aus dem Ofen",
+  "published": true,
+  "keys": [
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Text versprach 20 Minuten, Zeitfelder ergeben 35 Minuten"
+ },
+ {
+  "id": 38,
+  "title": "Tortellini-Suppe mit Salsiccia und Tomaten",
+  "published": true,
+  "keys": [
+   "story",
+   "contentUpdatedAt"
+  ],
+  "why": "Text versprach 30 Minuten, Zeitfelder ergeben 50 Minuten"
+ },
+ {
+  "id": 254,
+  "title": "Hausgemachter Big Burger mit Cheddar und Burger-Sauce",
+  "published": true,
+  "keys": [
+   "chillTime",
+   "timesEstimated",
+   "timesReviewed"
+  ],
+  "why": "Soße zieht parallel zum Braten der Patties: Ziehzeit nicht zusätzlich addieren (Beschreibung: 25 Minuten)"
+ },
+ {
+  "id": 266,
+  "title": "Knoblauch-Kräuter-Käsebrot ohne Hefe",
+  "published": true,
+  "keys": [
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Text nannte 50 Minuten, mit 10 Minuten Abkühlen in der Form sind es 60 Minuten"
+ },
+ {
+  "id": 303,
+  "title": "Cremige Zucchinisuppe mit Kartoffeln und Sahne",
+  "published": true,
+  "keys": [
+   "story",
+   "contentUpdatedAt"
+  ],
+  "why": "Text versprach 30 Minuten, Zeitfelder ergeben 40 Minuten"
+ },
+ {
+  "id": 311,
+  "title": "Cremige Thai-Kokossuppe mit Gemüse, rotem Curry und Limette",
+  "published": true,
+  "keys": [
+   "story",
+   "contentUpdatedAt"
+  ],
+  "why": "Text versprach 30 Minuten, Zeitfelder ergeben 40 Minuten"
+ },
+ {
+  "id": 261,
+  "title": "Klassischer Fleischsalat wie vom Metzger",
+  "published": true,
+  "keys": [
+   "cookTime",
+   "timesReviewed"
+  ],
+  "why": "Kochzeit 30 Minuten war falsch (Rezept wird nicht gekocht) und doppelte die Ziehzeit"
+ },
+ {
+  "id": 273,
+  "title": "Luftiges Zitronen-Quarkdessert ohne Backen",
+  "published": true,
+  "keys": [
+   "cookTime",
+   "timesReviewed"
+  ],
+  "why": "Kochzeit 30 Minuten war falsch (Dessert ohne Backen/Kochen) und doppelte die Kühlzeit"
+ },
+ {
+  "id": 274,
+  "title": "Rosenkohl-Eintopf mit Kartoffeln, Möhren und Mettwurst",
+  "published": true,
+  "keys": [
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Text nannte 40 Minuten, Zeitfelder ergeben 50 Minuten"
+ },
+ {
+  "id": 237,
+  "title": "Kartoffel-Rösti mit Kräutern und Frühlingszwiebeln",
+  "published": true,
+  "keys": [
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Text nannte 20 Minuten, Zeitfelder ergeben 30 Minuten"
+ },
+ {
+  "id": 123,
+  "title": "Hähnchen-Pasta in Sahnesoße",
+  "published": true,
+  "keys": [
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Text nannte 20 Minuten, Zeitfelder ergeben 30 Minuten"
+ },
+ {
+  "id": 153,
+  "title": "Paprika-Gouda-Salat mit Fleischwurst",
+  "published": true,
+  "keys": [
+   "chillTime",
+   "timeNote",
+   "timesEstimated",
+   "timesReviewed",
+   "tips",
+   "contentUpdatedAt"
+  ],
+  "why": "Durchziehen ist optional (Schritt: sofort servieren möglich) und wird nicht in die Gesamtzeit gerechnet"
+ },
+ {
+  "id": 241,
+  "title": "Flädlesuppe mit Pfannkuchenstreifen und Gemüse",
+  "published": true,
+  "keys": [
+   "restTime",
+   "timesEstimated",
+   "timesReviewed"
+  ],
+  "why": "Teig quillt parallel zum Gemüseschneiden: Ruhezeit nicht zusätzlich addieren (Beschreibung: 45 Minuten)"
+ },
+ {
+  "id": 238,
+  "title": "Chili con Carne mit Rinderhack, Bohnen und Mais",
+  "published": true,
+  "keys": [
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Text nannte 45 Minuten, Zeitfelder ergeben 50 Minuten"
+ },
+ {
+  "id": 52,
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "published": true,
+  "keys": [
+   "tips",
+   "contentUpdatedAt"
+  ],
+  "why": "Tipp (6 Std.) widersprach Schritt und Zeitfeld (mind. 12 Std.)"
+ },
+ {
+  "id": 204,
+  "title": "Waffelkuchen ohne Backen",
+  "published": true,
+  "keys": [
+   "steps",
+   "contentUpdatedAt"
+  ],
+  "why": "Kühlzeit im Schritt (2–3 Std.) widersprach Tipp, FAQ und Zeitfeld (4 Std.)"
+ },
+ {
+  "id": 77,
+  "title": "Krempita: Blätterteigschnitten mit Vanillecreme",
+  "published": true,
+  "keys": [
+   "steps",
+   "contentUpdatedAt"
+  ],
+  "why": "Kühlzeit im Schritt (1–2 Std.) widersprach Tipp und Zeitfeld (4 Std.)"
+ },
+ {
+  "id": 124,
+  "title": "Weiße Schokoladen-Pralinen mit Mandeln",
+  "published": true,
+  "keys": [
+   "tips",
+   "contentUpdatedAt"
+  ],
+  "why": "Tipp (2 Std.) widersprach Schritt und Zeitfeld (mind. 4 Std.)"
+ },
+ {
+  "id": 160,
+  "title": "Hackfleisch-Röllchen aus dem Ofen",
+  "published": false,
+  "keys": [
+   "chillTime",
+   "timesReviewed",
+   "timesEstimated",
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Entwurf: Zeitfeld Kühlzeit entfernt (Kühlen steht nur im Tipp), Beschreibung ergänzt"
+ },
+ {
+  "id": 167,
+  "title": "Hackfleisch-Schnecken vom Blech mit Pizzateig",
+  "published": false,
+  "keys": [
+   "description",
+   "contentUpdatedAt"
+  ],
+  "why": "Entwurf: Beschreibung ergänzt"
+ },
+ {
+  "id": 1,
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "published": false,
+  "keys": [
+   "prepTime",
+   "cookTime",
+   "servings",
+   "difficulty",
+   "timeNote",
+   "timesEstimated",
+   "timesReviewed",
+   "story",
+   "tips",
+   "faq",
+   "contentUpdatedAt"
+  ],
+  "why": "Entwurf: Hazırlık süresi, Porsiyon, Zorluk und Wissenswertes/Tipps/FAQ ergänzt (aus Zutaten und Schritten abgeleitet)"
+ },
+ {
+  "id": 136,
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "published": false,
+  "keys": [
+   "story",
+   "tips",
+   "faq",
+   "contentUpdatedAt"
+  ],
+  "why": "Entwurf: Wissenswertes, Tipps und FAQ ergänzt (Zutaten und Schritte waren vollständig)"
+ }
+]
