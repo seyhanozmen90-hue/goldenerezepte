@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createHash, randomBytes } from "crypto";
 import { createClient } from "@supabase/supabase-js";
 import { prisma } from "@/lib/prisma";
+import { purgeExpiredPending, stripMetadata } from "@/lib/readerPhotos";
 
 const MAX_BYTES = 5 * 1024 * 1024;
 const MAX_PENDING = 60;
@@ -48,6 +49,17 @@ export async function POST(req: NextRequest) {
   const kind = sniff(buf);
   if (!kind) return fail("Bitte nur JPG-, PNG- oder WebP-Fotos hochladen.");
 
+  // Alle Metadaten (EXIF, GPS usw.) entfernen, bevor das Foto gespeichert wird.
+  let clean: Buffer;
+  try {
+    clean = await stripMetadata(buf, kind.type);
+  } catch {
+    return fail("Das Foto konnte nicht verarbeitet werden. Bitte versuche es mit einem anderen Foto.");
+  }
+
+  // Abgelaufene wartende Fotos (älter als 90 Tage) aufräumen.
+  await purgeExpiredPending().catch(() => 0);
+
   const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
   const ipHash = createHash("sha256").update(ip + (process.env.NEXTAUTH_SECRET ?? "")).digest("hex").slice(0, 24);
 
@@ -59,7 +71,7 @@ export async function POST(req: NextRequest) {
   if (pending >= MAX_PENDING) return fail("Gerade warten viele Fotos auf Freigabe. Bitte versuche es in ein paar Tagen noch einmal.", 429);
 
   const path = `reader-photos/${recipeId}-${Date.now()}-${randomBytes(4).toString("hex")}.${kind.ext}`;
-  const { error } = await supabase.storage.from("recipe-images").upload(path, buf, { contentType: kind.type, upsert: false });
+  const { error } = await supabase.storage.from("recipe-images").upload(path, clean, { contentType: kind.type, upsert: false });
   if (error) return fail("Das Foto konnte nicht gespeichert werden. Bitte versuche es später noch einmal.", 500);
 
   const { data } = supabase.storage.from("recipe-images").getPublicUrl(path);

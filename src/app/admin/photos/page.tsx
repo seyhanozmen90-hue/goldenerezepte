@@ -43,8 +43,11 @@ export default function AdminPhotos() {
     load();
   }
 
-  async function remove(id: number) {
-    if (!confirm("Fotoğraf kalıcı olarak silinsin mi? (Delete this photo permanently?)")) return;
+  async function remove(id: number, rejecting = false) {
+    const msg = rejecting
+      ? "Fotoğraf reddedilsin ve kalıcı olarak silinsin mi? (Reject and delete this photo permanently?)"
+      : "Fotoğraf kalıcı olarak silinsin mi? (Delete this photo permanently?)";
+    if (!confirm(msg)) return;
     await fetch("/api/admin/photos", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id }) });
     load();
   }
@@ -63,6 +66,11 @@ export default function AdminPhotos() {
         <div style={{ color: "var(--muted)" }}>İsim: {p.name ?? "—"}</div>
         {p.comment && <div style={{ color: "var(--text)", margin: "6px 0" }}>“{p.comment}”</div>}
         <div style={{ color: "var(--muted2)", fontSize: "0.8rem" }}>{new Date(p.createdAt).toLocaleString("de-DE")}</div>
+        {p.status === "pending" && (
+          <div style={{ color: "var(--muted2)", fontSize: "0.8rem" }}>
+            Onaylanmazsa {Math.max(0, 90 - Math.floor((Date.now() - new Date(p.createdAt).getTime()) / 86400000))} gün sonra otomatik silinir
+          </div>
+        )}
         <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
           {p.status === "pending"
             ? <button className="btn btn-primary" onClick={() => approve(p.id, "approved", p.recipe?.slug)}>✓ Onayla</button>
@@ -70,7 +78,7 @@ export default function AdminPhotos() {
           {p.status === "approved" && p.recipe && (
             <Link href={`/rezepte/${p.recipe.slug}`} target="_blank" className="btn btn-outline">Tarifte gör ↗</Link>
           )}
-          <button className="btn btn-outline" onClick={() => remove(p.id)}>🗑 Sil</button>
+          <button className="btn btn-outline" onClick={() => remove(p.id, p.status === "pending")}>{p.status === "pending" ? "✗ Reddet ve sil" : "🗑 Sil"}</button>
         </div>
       </div>
     </div>

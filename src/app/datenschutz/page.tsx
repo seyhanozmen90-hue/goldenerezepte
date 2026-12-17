@@ -128,20 +128,73 @@ export default function Datenschutz() {
             </a>.
           </p>
 
-          <h2>9. Kontakt per E-Mail</h2>
+          <h2 id="leserfotos">9. Leserfotos, Name und Kommentar</h2>
+          <p>
+            Unter vielen Rezepten kannst du ein Foto hochladen, das du selbst von einem nachgekochten Rezept
+            gemacht hast. Dabei verarbeite ich folgende Daten:
+          </p>
+          <ul>
+            <li>das hochgeladene Foto (JPG, PNG oder WebP, höchstens 5 MB),</li>
+            <li>optional einen Namen oder Spitznamen (höchstens 40 Zeichen) und einen Kommentar (höchstens 500 Zeichen),</li>
+            <li>das Rezept, zu dem das Foto gehört, sowie Datum und Uhrzeit des Uploads,</li>
+            <li>deine Bestätigung im Formular, dass du das Foto selbst gemacht hast und mit der Veröffentlichung einverstanden bist,</li>
+            <li>
+              einen gekürzten Hashwert deiner IP-Adresse. Deine IP-Adresse selbst wird dafür nicht gespeichert,
+              und der Hashwert lässt sich nicht in die IP-Adresse zurückrechnen. Er dient dazu, Missbrauch und
+              Spam zu begrenzen (zum Beispiel höchstens drei Uploads pro Stunde).
+            </li>
+          </ul>
+          <p>
+            <strong>Zweck und Rechtsgrundlage.</strong> Foto, Name und Kommentar werden nur veröffentlicht, wenn
+            du im Formular das Häkchen setzt und damit einwilligst (Art. 6 Abs. 1 lit. a DSGVO). Der Hashwert der
+            IP-Adresse wird aufgrund meines berechtigten Interesses am Schutz vor Missbrauch gespeichert (Art. 6
+            Abs. 1 lit. f DSGVO).
+          </p>
+          <p>
+            <strong>Prüfung vor der Veröffentlichung.</strong> Eingesendete Fotos erscheinen nicht automatisch. Ich
+            prüfe jedes Foto und gebe es erst danach frei. Abgelehnte Fotos werden gelöscht. Fotos, die nicht
+            freigegeben werden, werden spätestens nach 90 Tagen automatisch gelöscht.
+          </p>
+          <p>
+            <strong>Metadaten.</strong> Beim Hochladen werden alle Metadaten aus dem Foto entfernt, zum Beispiel
+            Aufnahmeort (GPS), Aufnahmezeitpunkt und Gerätedaten (EXIF).
+          </p>
+          <p>
+            <strong>Öffentliche Sichtbarkeit.</strong> Freigegebene Fotos sowie Name und Kommentar sind für alle
+            Besucher der Website sichtbar und können von Suchmaschinen gefunden werden. Bitte verwende deshalb
+            keinen vollständigen Namen und lade keine Fotos hoch, auf denen andere Personen erkennbar sind, wenn
+            diese nicht zugestimmt haben. Die Angabe eines Namens ist freiwillig.
+          </p>
+          <p>
+            <strong>Speicherort und Speicherdauer.</strong> Die Fotos werden bei Supabase (USA) gespeichert und über
+            Vercel ausgeliefert. Für die Übermittlung in die USA stützen sich die Anbieter auf das EU-US Data
+            Privacy Framework bzw. EU-Standardvertragsklauseln (siehe Abschnitt 2). Veröffentlichte Fotos bleiben
+            gespeichert, solange der Zweck der Veröffentlichung besteht und deine Einwilligung nicht widerrufen
+            wurde. Wird ein Foto entfernt, werden die Bilddatei und alle dazugehörigen Angaben einschließlich des
+            Hashwerts gelöscht.
+          </p>
+          <p>
+            <strong>Widerruf und Entfernung.</strong> Du kannst deine Einwilligung jederzeit mit Wirkung für die
+            Zukunft widerrufen und die Entfernung deines Fotos verlangen. Schreib mir dazu eine E-Mail an
+            goldene.rezepte@gmail.com und nenne das Rezept, bei dem dein Foto erscheint. Weitere Rechte findest du
+            unter „Deine Rechte“.
+          </p>
+
+
+          <h2>10. Kontakt per E-Mail</h2>
           <p>
             Wenn du mir eine E-Mail schreibst, verwende ich deine Angaben ausschließlich, um deine Anfrage
             zu beantworten (Art. 6 Abs. 1 lit. f DSGVO). Die Nachricht wird gelöscht, sobald sie nicht mehr
             benötigt wird.
           </p>
 
-          <h2>10. Cookies</h2>
+          <h2>11. Cookies</h2>
           <p>
             Diese Website verwendet technisch notwendige Session-Cookies für den Adminbereich sowie, nach
             deiner Einwilligung, Cookies von Google Analytics und Google AdSense (siehe Abschnitte 4–6).
           </p>
 
-          <h2>11. Deine Rechte</h2>
+          <h2>12. Deine Rechte</h2>
           <p>Du hast jederzeit das Recht auf:</p>
           <ul>
             <li>Auskunft über deine gespeicherten Daten (Art. 15 DSGVO)</li>
@@ -156,14 +209,14 @@ export default function Datenschutz() {
             Schreib mir dazu einfach eine E-Mail an goldene.rezepte@gmail.com.
           </p>
 
-          <h2>12. Beschwerderecht</h2>
+          <h2>13. Beschwerderecht</h2>
           <p>
             Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, insbesondere in
             dem Land bzw. Bundesland deines Wohnsitzes.
           </p>
 
-          <h2>13. Aktualität dieser Datenschutzerklärung</h2>
-          <p>Stand: November 2026</p>
+          <h2>14. Aktualität dieser Datenschutzerklärung</h2>
+          <p>Stand: Dezember 2026</p>
         </div>
 
         <Link href="/" className="btn btn-outline" style={{ marginTop: "2rem" }}>

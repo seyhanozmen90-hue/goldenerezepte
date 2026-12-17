@@ -1,6 +1,6 @@
 # Entwurf: Datenschutzerklärung – Abschnitt „Leserfotos“
 
-Status: **Entwurf, nicht veröffentlicht.** Der Text beschreibt das System so, wie es im Code umgesetzt ist (`src/app/api/photos/route.ts`, `src/components/PhotoInvite.tsx`, `src/app/api/admin/photos/route.ts`). Bitte vor dem Einfügen rechtlich prüfen lassen. Offene Punkte stehen unten unter „Noch zu entscheiden“.
+Status: **Übernommen (17.12.2026), siehe src/app/datenschutz/page.tsx Abschnitt 9. Diese Datei ist nur noch Arbeitsstand.** (früher: Entwurf, nicht veröffentlicht) Der Text beschreibt das System so, wie es im Code umgesetzt ist (`src/app/api/photos/route.ts`, `src/components/PhotoInvite.tsx`, `src/app/api/admin/photos/route.ts`). Bitte vor dem Einfügen rechtlich prüfen lassen. Offene Punkte stehen unten unter „Noch zu entscheiden“.
 
 Einfügen in `src/app/datenschutz/page.tsx` als neuer Abschnitt (z. B. nach „8. Affiliate-Links (Awin)“), die folgenden Abschnitte um eins hochnummerieren und „Stand“ aktualisieren.
 

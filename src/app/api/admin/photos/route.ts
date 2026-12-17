@@ -4,6 +4,7 @@ import { getServerSession } from "next-auth";
 import { createClient } from "@supabase/supabase-js";
 import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
+import { purgeExpiredPending } from "@/lib/readerPhotos";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -16,6 +17,7 @@ async function authorized() {
 
 export async function GET() {
   if (!(await authorized())) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  await purgeExpiredPending().catch(() => 0);
   const photos = await prisma.readerPhoto.findMany({ orderBy: [{ status: "asc" }, { createdAt: "desc" }], take: 200 });
   const recipes = await prisma.recipe.findMany({
     where: { id: { in: [...new Set(photos.map((p) => p.recipeId))] } },

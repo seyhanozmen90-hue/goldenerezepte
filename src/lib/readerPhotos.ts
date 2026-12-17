@@ -1,0 +1,30 @@
+import { createClient } from "@supabase/supabase-js";
+import sharp from "sharp";
+import { prisma } from "@/lib/prisma";
+
+// Wartende (nicht freigegebene) Fotos werden höchstens so lange gespeichert.
+export const PENDING_MAX_DAYS = 90;
+
+/**
+ * Entfernt alle Metadaten (EXIF, GPS, XMP, IPTC) aus einem Foto. Die Drehung wird vorher in die
+ * Pixel übernommen, damit das Bild gleich aussieht. Das Farbprofil bleibt erhalten.
+ * Wirft einen Fehler, wenn das Bild nicht verarbeitet werden kann (dann wird nichts gespeichert).
+ */
+export async function stripMetadata(buf: Buffer, type: string): Promise<Buffer> {
+  let img = sharp(buf, { failOn: "error" }).rotate().keepIccProfile();
+  if (type === "image/jpeg") img = img.jpeg({ quality: 90, mozjpeg: true });
+  else if (type === "image/png") img = img.png();
+  else img = img.webp({ quality: 90 });
+  return img.toBuffer();
+}
+
+/** Löscht wartende Fotos, die älter als PENDING_MAX_DAYS sind (Datenbank und Bilddatei). */
+export async function purgeExpiredPending(): Promise<number> {
+  const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!);
+  const cutoff = new Date(Date.now() - PENDING_MAX_DAYS * 86400_000);
+  const old = await prisma.readerPhoto.findMany({ where: { status: "pending", createdAt: { lt: cutoff } }, select: { id: true, path: true } });
+  if (!old.length) return 0;
+  await supabase.storage.from("recipe-images").remove(old.map((p) => p.path));
+  await prisma.readerPhoto.deleteMany({ where: { id: { in: old.map((p) => p.id) } } });
+  return old.length;
+}

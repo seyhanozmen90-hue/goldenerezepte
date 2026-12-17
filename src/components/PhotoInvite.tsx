@@ -54,7 +54,7 @@ export default function PhotoInvite({ recipeId }: { recipeId: number }) {
         </label>
         <label className="photo-consent">
           <input type="checkbox" name="consent" value="yes" required />
-          <span>Ich habe das Foto selbst gemacht und bin mit der Veröffentlichung auf GoldeneRezepte einverstanden. Ich kann die Entfernung jederzeit per E-Mail verlangen.</span>
+          <span>Ich habe das Foto selbst gemacht und bin mit der Veröffentlichung auf GoldeneRezepte einverstanden. Ich kann die Entfernung jederzeit per E-Mail verlangen. Mehr dazu in der <a href="/datenschutz#leserfotos" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>.</span>
         </label>
         {error && <p className="photo-error" role="alert">{error}</p>}
         <button type="submit" className="btn btn-primary" disabled={state === "sending"}>
