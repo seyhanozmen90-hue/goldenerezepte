@@ -65,10 +65,13 @@ export default async function HomePage() {
     select: { id: true, slug: true, title: true, description: true, category: true, prepTime: true, cookTime: true, imageUrl: true, views: true, steps: true, tips: true, bakeTime: true, chillTime: true, restTime: true, proofTime: true, marinateTime: true, freezeTime: true, totalTimeMinutes: true, timeNote: true, timesReviewed: true, timesEstimated: true, servingsUnit: true, },
   })) as HomeRecipe[];
 
-  const popular = [...all].sort((a, b) => b.views - a.views).slice(0, 4);
-  const quick = all.filter(isQuick).slice(0, 4);
-  const seasonal = seasonalPicks(all);
-  const newest = all.slice(0, 8);
+  // Jede Rubrik zeigt 6 Rezepte (zwei volle Reihen bei drei Spalten). Gibt es weniger, wird auf volle Reihen gekürzt.
+  const fit = <T,>(items: T[]): T[] => items.slice(0, Math.floor(Math.min(items.length, 6) / 3) * 3);
+  const popular = fit([...all].sort((a, b) => b.views - a.views));
+  const quick = fit(all.filter(isQuick));
+  const seasonalRaw = seasonalPicks(all, new Date(), 6);
+  const seasonal = seasonalRaw && fit(seasonalRaw.items).length >= 3 ? { label: seasonalRaw.label, items: fit(seasonalRaw.items) } : null;
+  const newest = fit(all);
 
   const readerPhotos = await prisma.readerPhoto
     .findMany({ where: { status: "approved" }, orderBy: { createdAt: "desc" }, take: 6 })
