@@ -55,10 +55,16 @@ function pluralize(rest: string, amount: number): string {
   });
 }
 
+// Skaliert jede Gramm-/Milliliter-Angabe innerhalb von Klammern, auch mehrere und Bereiche:
+// "(ca. 150 g)", "(50 g für die Soße, 100 g zum Überbacken)", "(100–150 g)".
 function scaleParenthetical(text: string, f: number): string {
-  return text.replace(/\((ca\.\s*)?(\d+(?:[.,]\d+)?)\s*(g|kg|ml|l)\)/g, (_m, ca = "", n, unit) => {
-    const v = parseFloat(n.replace(",", ".")) * f;
-    return `(${ca}${formatAmount(v, true)} ${unit})`;
+  return text.replace(/\(([^()]*)\)/g, (_m, inner: string) => {
+    const scaled = inner.replace(/(\d+(?:[.,]\d+)?)(?:\s*([–-])\s*(\d+(?:[.,]\d+)?))?\s*(g|kg|ml|l)\b/g, (_x, a: string, dash: string | undefined, b: string | undefined, unit: string) => {
+      const va = formatAmount(parseFloat(a.replace(",", ".")) * f, true);
+      if (b === undefined) return `${va} ${unit}`;
+      return `${va}${dash}${formatAmount(parseFloat(b.replace(",", ".")) * f, true)} ${unit}`;
+    });
+    return `(${scaled})`;
   });
 }
 

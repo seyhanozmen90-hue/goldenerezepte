@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { formatMinutes } from "@/lib/utils";
+import { cardTimeLabel, type TimeFields } from "@/lib/times";
 
-export type RecipeCardData = {
+export type RecipeCardData = Partial<Omit<TimeFields, "prepTime" | "cookTime">> & {
   id: number;
   slug: string;
   title: string;
@@ -33,9 +33,9 @@ export default function RecipeCard({ recipe: r }: { recipe: RecipeCardData }) {
           <div className="recipe-card-category">{r.category}</div>
           <div className="recipe-card-title">{r.title}</div>
           <div className="recipe-card-desc">{r.description}</div>
-          {r.prepTime + r.cookTime > 0 && (
+          {cardTimeLabel(r) && (
             <div className="recipe-meta">
-              <span>⏱ {formatMinutes(r.prepTime + r.cookTime)}</span>
+              <span>⏱ {cardTimeLabel(r)}</span>
             </div>
           )}
         </div>

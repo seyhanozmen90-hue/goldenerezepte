@@ -1,0 +1,1678 @@
+[
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 4–5 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 4–5 Stunden"
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "dieser-nutella-schokokuchen-ist-unwiderstehlich-saftig-cremig-voller-schokolade",
+  "title": "Nutella-Schokokuchen mit Vanillecreme",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 5,
+  "slug": "erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "title": "Erdbeer-Käsekuchen-Eiscreme-Sandwiches",
+  "values": {},
+  "timeNote": "über Nacht einfrieren",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "freezeTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "freezeTime: mehrere Angaben (über Nacht, 1 Stunde), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "eierlikoer-muffins-saftig-locker-herrlich-aromatisch",
+  "title": "Eierlikör-Muffins mit Schokoraspeln",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 13,
+  "slug": "diese-knusprigen-rindfleisch-empanadas-sind-unwiderstehlich-herzhaft-wuerzig-goldbraun-gebacken",
+  "title": "Rindfleisch-Empanadas aus dem Ofen",
+  "values": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 14,
+  "slug": "diese-kartoffel-curry-paeckchen-sind-ein-genuss-wuerzig-knusprig-goldbraun-gebacken",
+  "title": "Kartoffel-Curry-Päckchen aus Mürbeteig",
+  "values": {
+   "chillTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 19,
+  "slug": "diese-mini-pizzen-sind-ein-hit-knusprig-kaesig-einfach-gemacht",
+  "title": "Mini-Pizzen für Partys und Kindergeburtstage",
+  "values": {
+   "proofTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 25,
+  "slug": "dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "title": "Vanillecreme-Kuchen ohne Backen mit Sahnehaube",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 26,
+  "slug": "erdbeerwellen-mit-pudding-sahne-creme",
+  "title": "Erdbeerwellen mit Pudding-Sahne-Creme",
+  "values": {},
+  "timeNote": "ca. 3–4 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 3–4 Stunden"
+  ]
+ },
+ {
+  "id": 28,
+  "slug": "cheeseburger-blaetterteigtaschen-knusprig-saftig-voller-geschmack",
+  "title": "Cheeseburger-Blätterteigtaschen",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 29,
+  "slug": "regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (15 Minuten, 4 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 30,
+  "slug": "kokos-pralinen-nur-3-zutaten-in-10-minuten-fertig-absolut-suechtig-machend",
+  "title": "Kokos-Pralinen aus drei Zutaten",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 31,
+  "slug": "bananen-zimt-schnecken-aus-blaetterteig-suess-saftig-einfach-unwiderstehlich",
+  "title": "Bananen-Zimt-Schnecken aus Blätterteig",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 32,
+  "slug": "kokos-pfirsich-biskuitrolle",
+  "title": "Kokos-Pfirsich-Biskuitrolle",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 33,
+  "slug": "dieses-rote-gruetze-dessert-schmilzt-auf-der-zunge",
+  "title": "Rote Grütze mit Vanillesauce",
+  "values": {
+   "chillTime": 120
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 37,
+  "slug": "zitronenkuchen-mit-kondensmilch-und-keksboden",
+  "title": "Zitronenkuchen mit Kondensmilch und Keksboden",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 39,
+  "slug": "schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "title": "Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 40,
+  "slug": "diese-zimtschnecken-mit-frischkaese-frosting-schmecken-besser-als-vom-cinnabon",
+  "title": "Zimtschnecken mit Frischkäse-Frosting",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "proofTime: mehrere Angaben (1 Stunde, 30 Minuten), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 42,
+  "slug": "dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Zitronen-Himbeer-Käsekuchen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (10 Minuten, 1 Stunde, 4 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 45,
+  "slug": "diese-vanillekekse-mit-marmelade-werden-immer-als-erstes-vernascht-buttrig-zart-herrlich-fruchtig",
+  "title": "Vanillekekse mit Marmelade",
+  "values": {},
+  "timeNote": "ca. 20–30 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ]
+ },
+ {
+  "id": 49,
+  "slug": "einfaches-brot-aus-der-springform",
+  "title": "Einfaches Brot aus der Springform",
+  "values": {
+   "proofTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 50,
+  "slug": "omas-quarkkuchen-in-5-minuten-vorbereitet-ultracremig-leicht-einfach-genial",
+  "title": "Schneller Quarkkuchen",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 52,
+  "slug": "joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "values": {},
+  "timeNote": "ca. 12–24 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 12–24 Stunden"
+  ]
+ },
+ {
+  "id": 53,
+  "slug": "baileys-kirsch-creme-cremig-fruchtig-ein-echter-desserttraum",
+  "title": "Baileys-Kirsch-Schichtdessert mit Mascarpone",
+  "values": {},
+  "timeNote": "ca. 2–3 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ]
+ },
+ {
+  "id": 55,
+  "slug": "philly-cheesesteak-sandwich-mit-cremiger-cheddar-sosse",
+  "title": "Philly Cheesesteak Sandwich mit cremiger Cheddar-Soße",
+  "values": {
+   "freezeTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 62,
+  "slug": "no-bake-heidelbeer-cheesecake-cremig-fruchtig-und-das-perfekte-dessert-fuer-warme-sommertage",
+  "title": "Heidelbeer-Cheesecake ohne Backen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (über Nacht, über Nacht), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 63,
+  "slug": "so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "title": "Überbackene Schnitzel mit Champignons und Porree",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 66,
+  "slug": "erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "title": "Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 72,
+  "slug": "knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "title": "Schinken-Käse-Calzones mit Tomatensauce",
+  "values": {},
+  "timeNote": "ca. 30–45 Minuten Gehzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "proofTime: Zeitspanne 30–45 Minuten"
+  ]
+ },
+ {
+  "id": 74,
+  "slug": "cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "title": "Kokos-Kühlschrankkuchen mit Butterkeksen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 75,
+  "slug": "himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "title": "Himbeer-Cheesecake-Donuts aus Hefeteig",
+  "values": {
+   "chillTime": 30
+  },
+  "timeNote": "ca. 60–90 Minuten Gehzeit; ca. 30–40 Minuten Gehzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "proofTime: Zeitspanne 60–90 Minuten",
+   "proofTime: Zeitspanne 30–40 Minuten",
+   "proofTime: mehrere Angaben (60–90 Minuten, 30–40 Minuten), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 77,
+  "slug": "krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "title": "Krempita: Blätterteigschnitten mit Vanillecreme",
+  "values": {},
+  "timeNote": "ca. 1–2 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 1–2 Stunden"
+  ]
+ },
+ {
+  "id": 79,
+  "slug": "knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "title": "Übernacht-Brötchen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "restTime: mehrere Angaben (30 Minuten, 30 Minuten), unklar ob nacheinander oder parallel",
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (8 Stunden, 12 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 81,
+  "slug": "erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "title": "Erdbeer-Schmand-Schnitten vom Blech",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 2–3 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ]
+ },
+ {
+  "id": 83,
+  "slug": "ueberbackene-hackfleischbroetchen-knusprig-saftig-und-mit-goldbraunem-kaese",
+  "title": "Überbackene Hackfleischbrötchen mit Käse",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 85,
+  "slug": "sauerkirschkuchen-vom-blech-mit-nusshaube",
+  "title": "Sauerkirschkuchen vom Blech mit Nusshaube",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": "ca. 30–45 Minuten Gehzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "proofTime: Zeitspanne 30–45 Minuten"
+  ]
+ },
+ {
+  "id": 87,
+  "slug": "eiersalat-mit-schmand-und-senf",
+  "title": "Eiersalat mit Schmand und Senf",
+  "values": {},
+  "timeNote": "ca. 15–30 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 15–30 Minuten",
+   "chillTime: mehrere Angaben (15–30 Minuten, 2 Tage), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 90,
+  "slug": "biscoff-bananenbrot-mit-schokostueckchen",
+  "title": "Biscoff-Bananenbrot mit Schokostückchen",
+  "values": {},
+  "timeNote": "ca. 15–20 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 15–20 Minuten"
+  ]
+ },
+ {
+  "id": 93,
+  "slug": "zarte-kokos-sahne-kipferl-muerbe-buttrig-und-einfach-himmlisch",
+  "title": "Kokos-Sahne-Kipferl",
+  "values": {},
+  "timeNote": "ca. 10–15 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "chillTime: Zeitspanne 10–15 Minuten"
+  ]
+ },
+ {
+  "id": 94,
+  "slug": "cremiges-salatdressing",
+  "title": "Cremiges Salatdressing",
+  "values": {},
+  "timeNote": "ca. 5–7 Tage Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 5–7 Tage"
+  ]
+ },
+ {
+  "id": 95,
+  "slug": "nutella-likoer",
+  "title": "Nutella-Likör",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 2–3 Tage Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 2–3 Tage",
+   "chillTime: mehrere Angaben (über Nacht, 2–3 Tage), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 96,
+  "slug": "wiener-plaetzchen-mit-himbeerfuellung",
+  "title": "Wiener Plätzchen mit Himbeerfüllung",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 97,
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "values": {},
+  "timeNote": "ca. 30–60 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ]
+ },
+ {
+  "id": 98,
+  "slug": "erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "title": "Erdbeer-Raffaello-Tiramisu mit Kokos",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 4–5 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 4–5 Stunden"
+  ]
+ },
+ {
+  "id": 99,
+  "slug": "cremiger-zucchini-auflauf-mit-schinken-und-mozzarella-herzhaft-kaesig-und-unglaublich-cremig",
+  "title": "Zucchini-Auflauf mit Schinken und Mozzarella",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 104,
+  "slug": "zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "title": "Zitronen-Joghurt-Torte ohne Backen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 107,
+  "slug": "fit-ricotta-kugeln-mit-schokolade-proteinreich-und-ohne-raffinierten-zucker",
+  "title": "Ricotta-Kugeln mit Schokolade",
+  "values": {},
+  "timeNote": "ca. 2–3 Tage Gefrierzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "freezeTime: Zeitspanne 2–3 Tage",
+   "freezeTime: mehrere Angaben (10 Minuten, 2–3 Tage), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 108,
+  "slug": "schokoladiger-saftkuchen-mit-knusprigem-schoko-topping-unglaublich-saftig-und-unwiderstehlich",
+  "title": "Schokoladiger Saftkuchen mit knusprigem Schoko-Topping",
+  "values": {
+   "restTime": 30
+  },
+  "timeNote": "ca. 15–20 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 15–20 Minuten"
+  ]
+ },
+ {
+  "id": 109,
+  "slug": "maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "title": "Maulwurfkuchen vom Blech",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 4–5 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 4–5 Stunden"
+  ]
+ },
+ {
+  "id": 112,
+  "slug": "zitronen-plaetzchen-mit-weisser-schokolade-herrlich-saftig-und-unwiderstehlich-cremig",
+  "title": "Zitronen-Plätzchen mit weißer Schokolade",
+  "values": {},
+  "timeNote": "ca. 20–30 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "restTime: Zeitspanne 20–30 Minuten"
+  ]
+ },
+ {
+  "id": 113,
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "values": {
+   "chillTime": 30
+  },
+  "timeNote": "ca. 10–15 Minuten Ruhezeit; über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 10–15 Minuten",
+   "restTime: Zeitspanne 10–15 Minuten",
+   "restTime: mehrere Angaben (10–15 Minuten, 10–15 Minuten), unklar ob nacheinander oder parallel",
+   "proofTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 114,
+  "slug": "mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "title": "Himbeer-Mosaikkuchen mit Schokoladen-Ganache",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 115,
+  "slug": "san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "title": "San Sebastián Cheesecake",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 116,
+  "slug": "pfirsich-cheesecake-im-glas-cremig-fruchtig-und-ganz-ohne-backen",
+  "title": "Pfirsich-Cheesecake im Glas ohne Backen",
+  "values": {},
+  "timeNote": "ca. 30–60 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ]
+ },
+ {
+  "id": 121,
+  "slug": "geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "title": "Geröstete Paprika in Knoblauchmarinade",
+  "values": {
+   "chillTime": 5760
+  },
+  "timeNote": "ca. 20–30 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 20–30 Minuten"
+  ]
+ },
+ {
+  "id": 122,
+  "slug": "knusprige-blaetterteig-roellchen-mit-kaese-und-speck-einfach-herzhaft-und-unwiderstehlich",
+  "title": "Blätterteig-Röllchen mit Käse und Speck",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 124,
+  "slug": "weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "title": "Weiße Schokoladen-Pralinen mit Mandeln",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 125,
+  "slug": "zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "title": "Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping",
+  "values": {
+   "restTime": 15
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 126,
+  "slug": "apfel-haferflocken-kekse-ohne-mehl-weich-saftig-und-in-15-minuten-fertig",
+  "title": "Apfel-Haferflocken-Kekse ohne Mehl",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 127,
+  "slug": "zimt-kaesekuchen-herrlich-cremig-mit-feinem-zimt-swirl",
+  "title": "Zimt-Käsekuchen mit Keksboden",
+  "values": {
+   "chillTime": 120
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 128,
+  "slug": "quark-haferflocken-taler-aussen-goldbraun-innen-herrlich-weich",
+  "title": "Quark-Haferflocken-Taler",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 132,
+  "slug": "leichte-vanillecreme-ohne-butter-perfekt-fuer-cupcakes-und-torten",
+  "title": "Vanillecreme ohne Butter für Cupcakes und Torten",
+  "values": {},
+  "timeNote": "ca. 20–30 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ]
+ },
+ {
+  "id": 134,
+  "slug": "beeren-cobbler-mit-knuspriger-kruste-nur-3-zutaten-und-ohne-butter",
+  "title": "Beeren-Cobbler mit knuspriger Kruste",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 136,
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 3–4 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 3–4 Stunden"
+  ]
+ },
+ {
+  "id": 139,
+  "slug": "1-teig-5-plaetzchensorten-einfach-gemacht-und-fuer-jeden-geschmack",
+  "title": "Ein Teig, fünf Plätzchensorten",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 141,
+  "slug": "erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "title": "Erdbeer-Tiramisu",
+  "values": {},
+  "timeNote": "ca. 2–3 Stunden Kühlzeit; ca. 4–6 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden",
+   "chillTime: Zeitspanne 4–6 Stunden",
+   "chillTime: mehrere Angaben (2–3 Stunden, 4–6 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 143,
+  "slug": "knusprige-flammkuchen-schnecken-mit-schinken-und-schmand-der-perfekte-party-snack",
+  "title": "Flammkuchen-Schnecken mit Schinken und Schmand",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 146,
+  "slug": "cremiger-obstsalat-mit-joghurt-fruchtig-leicht-und-schnell-gemacht",
+  "title": "Obstsalat mit Joghurt",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 152,
+  "slug": "dieses-faule-knoblauchbrot-gelingt-immer-aussen-knusprig-innen-herrlich-weich",
+  "title": "Faules Knoblauchbrot ohne Kneten",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "proofTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 153,
+  "slug": "dieser-paprika-gouda-salat-steht-in-15-minuten-auf-dem-tisch-cremig-herzhaft",
+  "title": "Paprika-Gouda-Salat mit Fleischwurst",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 154,
+  "slug": "diese-schnellen-pizza-baellchen-haben-garantierten-suchtfaktor-aussen-goldbraun-innen-saftig",
+  "title": "Pizza-Bällchen mit Quark-Öl-Teig, Schinken und Käse",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 157,
+  "slug": "dieser-raeuberbraten-ist-so-zart-dass-er-auf-der-zunge-zergeht",
+  "title": "Räuberbraten mit Senf-Ketchup-Kruste und Rahmsoße",
+  "values": {},
+  "timeNote": "ca. 5–10 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 5–10 Minuten"
+  ]
+ },
+ {
+  "id": 165,
+  "slug": "zitronen-joghurt-torte-mit-zitronenspiegel",
+  "title": "Zitronen-Joghurt-Torte mit Zitronenspiegel",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 1–2 Stunden Kühlzeit; ca. 2–3 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 1–2 Stunden",
+   "chillTime: Zeitspanne 2–3 Stunden",
+   "chillTime: mehrere Angaben (1–2 Stunden, 2–3 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 168,
+  "slug": "weiche-apfelplaetzchen-mit-haferflocken",
+  "title": "Weiche Apfelplätzchen mit Haferflocken",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 169,
+  "slug": "nusszopf-mit-zuckerguss",
+  "title": "Nusszopf mit Zuckerguss",
+  "values": {
+   "proofTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "Tipps nennen für proofTime andere Zeit (15 Minuten) als die Schritte (30 Minuten)"
+  ]
+ },
+ {
+  "id": 171,
+  "slug": "trilece-milchkuchen-mit-karamellschicht",
+  "title": "Trilece: Milchkuchen mit Karamellschicht",
+  "values": {},
+  "timeNote": "ca. 2–3 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ]
+ },
+ {
+  "id": 172,
+  "slug": "maulwurf-muffins",
+  "title": "Maulwurf-Muffins",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 176,
+  "slug": "kartoffelknoedel-aus-gekochten-kartoffeln",
+  "title": "Kartoffelknödel aus gekochten Kartoffeln",
+  "values": {},
+  "timeNote": "ca. 20–25 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 20–25 Minuten"
+  ]
+ },
+ {
+  "id": 177,
+  "slug": "diese-blaetterteig-schinken-kaese-haeppchen-sind-sofort-weg-knusprig-kaesig-perfekt-fuer-gaeste",
+  "title": "Blätterteig-Schinken-Käse-Häppchen für Gäste",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 178,
+  "slug": "diese-berliner-schrippen-sind-wie-vom-baecker-knusprig-luftig-einfach-genial",
+  "title": "Berliner Schrippen",
+  "values": {
+   "proofTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 181,
+  "slug": "mini-fruchttoertchen-knusprig-cremig-einfach-unwiderstehlich",
+  "title": "Mini-Fruchttörtchen mit Vanillecreme",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 184,
+  "slug": "pistazien-schokoladen-torte-cremig-samtig-wie-vom-konditor",
+  "title": "Pistazien-Schokoladen-Torte",
+  "values": {},
+  "timeNote": "ca. 2–3 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden",
+   "chillTime: mehrere Angaben (30 Minuten, 2–3 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 202,
+  "slug": "uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "title": "Chinakohl-Salat über Nacht",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 204,
+  "slug": "waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "title": "Waffelkuchen ohne Backen",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 2–3 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ]
+ },
+ {
+  "id": 206,
+  "slug": "brokkoli-kartoffel-auflauf-cremig-herzhaft-einfach-unglaublich-lecker",
+  "title": "Brokkoli-Kartoffel-Auflauf",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 212,
+  "slug": "moussaka-wuerzig-herzhaft-ein-griechischer-klassiker",
+  "title": "Moussaka mit Kartoffeln und Auberginen",
+  "values": {
+   "restTime": 15
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "Tipps nennen für restTime andere Zeit (20 Minuten) als die Schritte (15 Minuten)"
+  ]
+ },
+ {
+  "id": 215,
+  "slug": "blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "title": "Kühlschrankkuchen ohne Backen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (10 Minuten, 3 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 223,
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "title": "Orangen-Schmandkuchen",
+  "values": {
+   "chillTime": 180
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (4 Stunden) als die Schritte (3 Stunden)"
+  ]
+ },
+ {
+  "id": 226,
+  "slug": "spekulatiuskuchen-ohne-backen",
+  "title": "Spekulatiuskuchen ohne Backen mit Frischkäsecreme",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 20–30 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 20–30 Minuten",
+   "chillTime: mehrere Angaben (20–30 Minuten, 4 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 227,
+  "slug": "soljanka-mit-gulasch-und-wuerstchen",
+  "title": "Soljanka mit Gulasch und Würstchen – deftiger Eintopf",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 229,
+  "slug": "kiesgrubenkuchen-mit-mandarinen-und-schokolade",
+  "title": "Kiesgrubenkuchen mit Mandarinen und Schokoladenguss",
+  "values": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (3 Stunden) als die Schritte (30 Minuten)"
+  ]
+ },
+ {
+  "id": 230,
+  "slug": "bananentorte-mit-puddingcreme",
+  "title": "Bananentorte mit Puddingcreme auf Mürbeteig",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 231,
+  "slug": "fladenbrot-mit-sesam-und-mehlglasur",
+  "title": "Fladenbrot mit Sesam und Mehlglasur",
+  "values": {
+   "proofTime": 60
+  },
+  "timeNote": "ca. 10–15 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 10–15 Minuten"
+  ]
+ },
+ {
+  "id": 235,
+  "slug": "angel-pie-ohne-backen-mit-ricotta-und-kokos",
+  "title": "Angel Pie ohne Backen mit Ricotta und Kokos",
+  "values": {},
+  "timeNote": "ca. 3–4 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 3–4 Stunden",
+   "chillTime: mehrere Angaben (30 Minuten, 1 Stunde, 3–4 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 239,
+  "slug": "schokotorte-mit-mascarpone-creme-und-ganache",
+  "title": "Schokotorte mit Mascarpone-Creme und Ganache",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (über Nacht, 30 Minuten, 1 Stunde), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 240,
+  "slug": "bauernbrot-mit-roggen-und-weizenmehl-und-brotgewuerz",
+  "title": "Bauernbrot mit Roggen- und Weizenmehl und Brotgewürz",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "proofTime: mehrere Angaben (60 Minuten, 25 Minuten), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 241,
+  "slug": "flaedlesuppe-mit-pfannkuchenstreifen-und-gemuese",
+  "title": "Flädlesuppe mit Pfannkuchenstreifen und Gemüse",
+  "values": {
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 242,
+  "slug": "berliner-pfannkuchen-mit-erdbeermarmelade",
+  "title": "Berliner Pfannkuchen mit Erdbeermarmelade",
+  "values": {},
+  "timeNote": "ca. 15–20 Minuten Gehzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "proofTime: Zeitspanne 15–20 Minuten",
+   "proofTime: mehrere Angaben (15 Minuten, 1 Stunde, 15–20 Minuten), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 244,
+  "slug": "eierlikoer-tiramisu-mit-mascarpone",
+  "title": "Eierlikör-Tiramisu mit Mascarpone",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 246,
+  "slug": "schinkenroellchen-mit-eiersalat-fuellung",
+  "title": "Schinkenröllchen mit Eiersalat-Füllung",
+  "values": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (2 Stunden) als die Schritte (30 Minuten)"
+  ]
+ },
+ {
+  "id": 247,
+  "slug": "geflochtenes-briochebrot-aus-fuenf-straengen",
+  "title": "Geflochtenes Briochebrot aus fünf Strängen",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 30–60 Minuten Gehzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (8 Stunden, 3 Tage), unklar ob nacheinander oder parallel",
+   "proofTime: Zeitspanne 30–60 Minuten",
+   "proofTime: mehrere Angaben (1 Stunde, 30–60 Minuten), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 251,
+  "slug": "schokowolke-mit-mascarpone-und-quark",
+  "title": "Luftige Schokowolke mit Mascarpone und Nutella",
+  "values": {},
+  "timeNote": "ca. 1–2 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 1–2 Stunden"
+  ]
+ },
+ {
+  "id": 253,
+  "slug": "kartoffel-mozzarella-sticks-aus-dem-ofen",
+  "title": "Kartoffel-Mozzarella-Sticks aus dem Ofen",
+  "values": {
+   "chillTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 255,
+  "slug": "mandarinen-biskuitrolle-mit-quark-sahne-creme",
+  "title": "Mandarinen-Biskuitrolle mit Quark-Sahne-Creme",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 256,
+  "slug": "streuselbroetchen-mit-vanillepudding-fuellung",
+  "title": "Streuselbrötchen mit Vanillepudding-Füllung",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "proofTime: mehrere Angaben (60 Minuten, 15 Minuten), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 257,
+  "slug": "stollenkonfekt-mit-quark",
+  "title": "Saftiges Stollenkonfekt mit Quark",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 258,
+  "slug": "schaschlik-wie-vom-imbiss",
+  "title": "Saftiges Schaschlik wie vom Imbiss",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 1–2 Stunden Kühlzeit; ca. 20–30 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 1–2 Stunden",
+   "restTime: Zeitspanne 20–30 Minuten"
+  ]
+ },
+ {
+  "id": 259,
+  "slug": "mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "title": "Mohnkuchen mit Vanillecreme und Schokoglasur",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (30 Minuten, 3 Stunden), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 260,
+  "slug": "leberkaese-aus-dem-backofen",
+  "title": "Hausgemachter Leberkäse aus dem Backofen",
+  "values": {
+   "chillTime": 30
+  },
+  "timeNote": "ca. 5–10 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (2–3 Tage) als die Schritte (30 Minuten)",
+   "restTime: Zeitspanne 5–10 Minuten"
+  ]
+ },
+ {
+  "id": 261,
+  "slug": "klassischer-fleischsalat",
+  "title": "Klassischer Fleischsalat wie vom Metzger",
+  "values": {},
+  "timeNote": "ca. 15–30 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 15–30 Minuten"
+  ]
+ },
+ {
+  "id": 263,
+  "slug": "schinken-kaese-kroketten-aus-dem-airfryer",
+  "title": "Schinken-Käse-Kroketten aus dem Airfryer",
+  "values": {},
+  "timeNote": "über Nacht kühlen; ca. 15–20 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 15–20 Minuten",
+   "chillTime: mehrere Angaben (3 Stunden, 15–20 Minuten), unklar ob nacheinander oder parallel"
+  ]
+ },
+ {
+  "id": 264,
+  "slug": "klassischer-bohnensalat",
+  "title": "Klassischer Bohnensalat mit Zwiebeln und Essig-Öl-Dressing",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 265,
+  "slug": "baguette-selber-backen-ohne-knetmaschine",
+  "title": "Baguette selber backen ohne Knetmaschine",
+  "values": {
+   "proofTime": 60,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 266,
+  "slug": "knoblauch-kraeuter-kaesebrot-ohne-hefe",
+  "title": "Knoblauch-Kräuter-Käsebrot ohne Hefe",
+  "values": {
+   "chillTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 268,
+  "slug": "bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "title": "Bananenschnitten mit Vanillecreme und Schokoglasur",
+  "values": {},
+  "timeNote": "ca. 1–2 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 1–2 Stunden"
+  ]
+ },
+ {
+  "id": 269,
+  "slug": "cremiger-blumenkohl-schinken-salat",
+  "title": "Cremiger Blumenkohl-Schinken-Salat",
+  "values": {},
+  "timeNote": "ca. 30–60 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ]
+ },
+ {
+  "id": 271,
+  "slug": "mohnkuchen-mit-streuseln",
+  "title": "Mohnkuchen mit Streuseln aus der Springform",
+  "values": {
+   "chillTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (3–4 Tage) als die Schritte (10 Minuten)"
+  ]
+ },
+ {
+  "id": 272,
+  "slug": "franzoesischer-zwiebelhackbraten-mit-kaese",
+  "title": "Französischer Zwiebelhackbraten mit Käse überbacken",
+  "values": {},
+  "timeNote": "ca. 5–10 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 5–10 Minuten"
+  ]
+ },
+ {
+  "id": 273,
+  "slug": "luftiges-zitronen-quarkdessert-ohne-backen",
+  "title": "Luftiges Zitronen-Quarkdessert ohne Backen",
+  "values": {},
+  "timeNote": "ca. 30–60 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ]
+ },
+ {
+  "id": 275,
+  "slug": "saftiger-mandarinen-quarkkuchen-ohne-boden",
+  "title": "Saftiger Mandarinen-Quarkkuchen ohne Boden",
+  "values": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 281,
+  "slug": "kokos-schoko-pralinen-mit-joghurt",
+  "title": "Kokos-Schoko-Pralinen mit Joghurt",
+  "values": {},
+  "timeNote": "ca. 1–2 Stunden Gefrierzeit; ca. 20–30 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "freezeTime: Zeitspanne 1–2 Stunden",
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ]
+ },
+ {
+  "id": 283,
+  "slug": "donauwellen-muffins-mit-vanillecreme",
+  "title": "Donauwellen-Muffins mit Vanillecreme",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 286,
+  "slug": "schoko-crepe-torte-mit-pfirsichen-und-kirschen",
+  "title": "Schoko-Crêpe-Torte mit Pfirsichen und Kirschen",
+  "values": {
+   "restTime": 20
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 287,
+  "slug": "honig-knoblauch-rippchen-aus-dem-ofen",
+  "title": "Honig-Knoblauch-Rippchen aus dem Ofen",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "marinateTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 289,
+  "slug": "tiramisu-pralinen-mit-mascarpone-und-espresso",
+  "title": "Tiramisu-Pralinen mit Mascarpone und Espresso",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (15 Minuten) als die Schritte (1 Stunde)"
+  ]
+ },
+ {
+  "id": 290,
+  "slug": "wildschweingulasch-in-rotwein-und-buttermilch",
+  "title": "Wildschweingulasch in Rotwein und Buttermilch",
+  "values": {},
+  "timeNote": "ca. 24–48 Stunden Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 24–48 Stunden"
+  ]
+ },
+ {
+  "id": 292,
+  "slug": "apfel-haferflocken-kekse-mit-quark",
+  "title": "Apfel-Haferflocken-Kekse mit Quark",
+  "values": {},
+  "timeNote": "ca. 5–10 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": [
+   "restTime: Zeitspanne 5–10 Minuten"
+  ]
+ },
+ {
+  "id": 293,
+  "slug": "kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "title": "Käse-Sahne-Schnitten mit Mandarinen und Waffeln",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 295,
+  "slug": "weihnachts-butterstollen-nach-omas-art",
+  "title": "Saftiger Weihnachts-Butterstollen nach Omas Art",
+  "values": {},
+  "timeNote": "ca. 20–30 Minuten Ruhezeit; ca. 60–90 Minuten Gehzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 20–30 Minuten",
+   "restTime: mehrere Angaben (30 Minuten, 10 Minuten, 20–30 Minuten), unklar ob nacheinander oder parallel",
+   "proofTime: Zeitspanne 60–90 Minuten"
+  ]
+ },
+ {
+  "id": 296,
+  "slug": "tuerkische-fake-manti-mit-hackfleisch",
+  "title": "Türkische Fake Mantı mit Hackfleisch und Knoblauchjoghurt",
+  "values": {},
+  "timeNote": "ca. 10–15 Minuten Ruhezeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "restTime: Zeitspanne 10–15 Minuten"
+  ]
+ },
+ {
+  "id": 297,
+  "slug": "iss-mich-doof-kuchen-mit-griessboden",
+  "title": "Iss-mich-doof-Kuchen mit Grießboden, Vanillecreme und Schokolade",
+  "values": {},
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ]
+ },
+ {
+  "id": 301,
+  "slug": "orangen-spekulatius-dessert-mit-mascarponecreme",
+  "title": "Orangen-Spekulatius-Dessert mit Mascarponecreme im Glas",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 305,
+  "slug": "klassischer-wurstsalat-mit-senfdressing",
+  "title": "Klassischer Wurstsalat mit Gewürzgurken und Senfdressing",
+  "values": {},
+  "timeNote": "ca. 20–30 Minuten Kühlzeit",
+  "timesReviewed": false,
+  "servingsUnit": null,
+  "reasons": [
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ]
+ },
+ {
+  "id": 307,
+  "slug": "kaesekuchen-muffins-mit-mandarinen",
+  "title": "Saftige Käsekuchen-Muffins mit Mandarinen",
+  "values": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "servingsUnit": "Stück",
+  "reasons": []
+ },
+ {
+  "id": 308,
+  "slug": "chinesisches-rindfleisch-mit-zwiebeln-und-sojasosse",
+  "title": "Chinesisches Rindfleisch mit Zwiebeln und Sojasoße wie im Restaurant",
+  "values": {
+   "marinateTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": null,
+  "reasons": []
+ },
+ {
+  "id": 312,
+  "slug": "nougatmuetzchen-mit-schokoladenglasur",
+  "title": "Zarte Nougatmützchen mit Nüssen und Schokoladenglasur",
+  "values": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "servingsUnit": "Stück",
+  "reasons": []
+ }
+]

@@ -62,7 +62,7 @@ export default async function HomePage() {
   const all = (await prisma.recipe.findMany({
     where: { published: true },
     orderBy: { createdAt: "desc" },
-    select: { id: true, slug: true, title: true, description: true, category: true, prepTime: true, cookTime: true, imageUrl: true, views: true, steps: true },
+    select: { id: true, slug: true, title: true, description: true, category: true, prepTime: true, cookTime: true, imageUrl: true, views: true, steps: true, tips: true, bakeTime: true, chillTime: true, restTime: true, proofTime: true, marinateTime: true, freezeTime: true, totalTimeMinutes: true, timeNote: true, timesReviewed: true, timesEstimated: true, servingsUnit: true, },
   })) as HomeRecipe[];
 
   const popular = [...all].sort((a, b) => b.views - a.views).slice(0, 4);
@@ -84,7 +84,7 @@ export default async function HomePage() {
 
       <header className="hero hero-compact">
         <h1>Goldene <em>Rezepte</em> für jeden Tag</h1>
-        <p>{all.length} Rezepte mit genauen Mengen, Zeiten und Tipps – damit sie dir sicher gelingen.</p>
+        <p>Alltagstaugliche Rezepte mit genauen Mengen, klaren Schritten und hilfreichen Tipps – damit sie dir sicher gelingen.</p>
         <form action="/rezepte" method="get" className="hero-search" role="search">
           <label htmlFor="home-search" className="sr-only">Rezept suchen</label>
           <input id="home-search" type="search" name="suche" placeholder="Rezept suchen, z. B. Apfelkuchen" autoComplete="off" />

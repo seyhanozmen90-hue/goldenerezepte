@@ -5,6 +5,16 @@ import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { slugify } from "@/lib/utils";
 
+// Felder, die der Client nicht mitschickt, bleiben unverändert (undefined = Prisma ignoriert sie).
+const has = (o: Record<string, unknown>, k: string) => Object.prototype.hasOwnProperty.call(o, k);
+
+// Leere Eingabe = unbekannt (null), niemals 0.
+function optInt(v: unknown): number | null {
+  if (v === null || v === undefined || v === "") return null;
+  const n = Number(v);
+  return Number.isFinite(n) && n > 0 ? Math.round(n) : null;
+}
+
 export async function GET() {
   const recipes = await prisma.recipe.findMany({
     where: { published: true },
@@ -38,6 +48,18 @@ export async function POST(req: NextRequest) {
       story: body.story || null,
       tips: body.tips ?? null,
       faq: body.faq ?? null,
+      bakeTime: has(body, "bakeTime") ? optInt(body.bakeTime) : undefined,
+      chillTime: has(body, "chillTime") ? optInt(body.chillTime) : undefined,
+      restTime: has(body, "restTime") ? optInt(body.restTime) : undefined,
+      proofTime: has(body, "proofTime") ? optInt(body.proofTime) : undefined,
+      marinateTime: has(body, "marinateTime") ? optInt(body.marinateTime) : undefined,
+      freezeTime: has(body, "freezeTime") ? optInt(body.freezeTime) : undefined,
+      totalTimeMinutes: has(body, "totalTimeMinutes") ? optInt(body.totalTimeMinutes) : undefined,
+      timeNote: has(body, "timeNote") ? (body.timeNote?.toString().trim() || null) : undefined,
+      timesReviewed: has(body, "timesReviewed") ? Boolean(body.timesReviewed) : undefined,
+      timesEstimated: has(body, "timesEstimated") ? Boolean(body.timesEstimated) : undefined,
+      servingsUnit: has(body, "servingsUnit") ? (body.servingsUnit === "Stück" ? "Stück" : null) : undefined,
+      contentUpdatedAt: body.touchUpdated ? new Date() : undefined,
       published: body.published ?? false,
     },
   });
