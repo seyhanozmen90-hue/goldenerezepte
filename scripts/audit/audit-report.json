@@ -1,0 +1,4362 @@
+[
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4–5 Stunden) ist länger als die Gesamtzeit (0 Min.)."
+ },
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "severity": "low",
+  "type": "time-zero",
+  "msg": "Vorbereitungs- und Garzeit sind 0."
+ },
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "severity": "low",
+  "type": "servings-zero",
+  "msg": "Portionen = 0."
+ },
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 0 Wörter."
+ },
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "severity": "low",
+  "type": "tips-few",
+  "msg": "Nur 0 Tipps."
+ },
+ {
+  "id": 1,
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "severity": "low",
+  "type": "faq-few",
+  "msg": "Nur 0 FAQ."
+ },
+ {
+  "id": 5,
+  "slug": "erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "title": "Erdbeer-Käsekuchen-Eiscreme-Sandwiches",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [erdbe, käseku, eiscrem, sandwiche] kommen in der Beschreibung nicht vor: \"Knusprige Cannoli-Schalen treffen auf eine samtige Zitronencreme und luftiges, goldbraun flambiertes Baiser. Ein elegant\""
+ },
+ {
+  "id": 5,
+  "slug": "erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "title": "Erdbeer-Käsekuchen-Eiscreme-Sandwiches",
+  "severity": "medium",
+  "type": "description-foreign-dish",
+  "msg": "Beschreibung nennt \"cannoli\", das weder im Titel noch in Zutaten/Schritten vorkommt."
+ },
+ {
+  "id": 5,
+  "slug": "erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "title": "Erdbeer-Käsekuchen-Eiscreme-Sandwiches",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 10,
+  "slug": "diese-zitronen-baiser-cannoli-sind-ein-highlight-knusprig-cremig-herrlich-frisch",
+  "title": "Zitronen-Baiser-Cannoli",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 75 Wörter."
+ },
+ {
+  "id": 11,
+  "slug": "eierlikoer-muffins-saftig-locker-herrlich-aromatisch",
+  "title": "Eierlikör-Muffins mit Schokoraspeln",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 80 Wörter."
+ },
+ {
+  "id": 12,
+  "slug": "schokoladen-baiser-torte",
+  "title": "Schokoladen-Baiser-Torte",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (2 Stunden) ist länger als die Gesamtzeit (100 Min.)."
+ },
+ {
+  "id": 13,
+  "slug": "diese-knusprigen-rindfleisch-empanadas-sind-unwiderstehlich-herzhaft-wuerzig-goldbraun-gebacken",
+  "title": "Rindfleisch-Empanadas aus dem Ofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 81 Wörter."
+ },
+ {
+  "id": 14,
+  "slug": "diese-kartoffel-curry-paeckchen-sind-ein-genuss-wuerzig-knusprig-goldbraun-gebacken",
+  "title": "Kartoffel-Curry-Päckchen aus Mürbeteig",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 14,
+  "slug": "diese-kartoffel-curry-paeckchen-sind-ein-genuss-wuerzig-knusprig-goldbraun-gebacken",
+  "title": "Kartoffel-Curry-Päckchen aus Mürbeteig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 15,
+  "slug": "fluffige-dinner-rolls-weiche-broetchen-aus-hefeteig",
+  "title": "Dinner Rolls aus weichem Hefeteig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 72 Wörter."
+ },
+ {
+  "id": 19,
+  "slug": "diese-mini-pizzen-sind-ein-hit-knusprig-kaesig-einfach-gemacht",
+  "title": "Mini-Pizzen für Partys und Kindergeburtstage",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 19,
+  "slug": "diese-mini-pizzen-sind-ein-hit-knusprig-kaesig-einfach-gemacht",
+  "title": "Mini-Pizzen für Partys und Kindergeburtstage",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 19,
+  "slug": "diese-mini-pizzen-sind-ein-hit-knusprig-kaesig-einfach-gemacht",
+  "title": "Mini-Pizzen für Partys und Kindergeburtstage",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 80 Wörter."
+ },
+ {
+  "id": 20,
+  "slug": "franzoesische-brioche-butterweich-locker-ein-echter-klassiker",
+  "title": "Französische Brioche aus der Kastenform",
+  "severity": "medium",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeiten im Text (50 Minuten, 30 Minuten) ≈ 80 Min., Gesamtzeit 70 Min."
+ },
+ {
+  "id": 20,
+  "slug": "franzoesische-brioche-butterweich-locker-ein-echter-klassiker",
+  "title": "Französische Brioche aus der Kastenform",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 20,
+  "slug": "franzoesische-brioche-butterweich-locker-ein-echter-klassiker",
+  "title": "Französische Brioche aus der Kastenform",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 251 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 21,
+  "slug": "bacon-and-egg-muffins-zum-fruehstueck",
+  "title": "Bacon-and-Egg-Muffins zum Frühstück",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Vorspeisen."
+ },
+ {
+  "id": 21,
+  "slug": "bacon-and-egg-muffins-zum-fruehstueck",
+  "title": "Bacon-and-Egg-Muffins zum Frühstück",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 262 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 22,
+  "slug": "dieser-himbeer-split-kuchen-ohne-backen-ist-himmlisch-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Himbeer-Split-Kuchen ohne Backen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (15 Minuten, 3 Stunden) ist länger als die Gesamtzeit (25 Min.)."
+ },
+ {
+  "id": 22,
+  "slug": "dieser-himbeer-split-kuchen-ohne-backen-ist-himmlisch-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Himbeer-Split-Kuchen ohne Backen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 84 Wörter."
+ },
+ {
+  "id": 23,
+  "slug": "dieser-quark-puddingkuchen-ist-ein-klassiker-cremig-luftig-in-nur-10-minuten-vorbereitet",
+  "title": "Quark-Puddingkuchen mit Baiserhaube",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 23,
+  "slug": "dieser-quark-puddingkuchen-ist-ein-klassiker-cremig-luftig-in-nur-10-minuten-vorbereitet",
+  "title": "Quark-Puddingkuchen mit Baiserhaube",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 83 Wörter."
+ },
+ {
+  "id": 24,
+  "slug": "baiser-kissen-mit-vanillecreme-und-himbeermarmelade",
+  "title": "Baiser-Kissen mit Vanillecreme und Himbeermarmelade",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 24,
+  "slug": "baiser-kissen-mit-vanillecreme-und-himbeermarmelade",
+  "title": "Baiser-Kissen mit Vanillecreme und Himbeermarmelade",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 211 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 25,
+  "slug": "dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "title": "Vanillecreme-Kuchen ohne Backen mit Sahnehaube",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (35 Min.)."
+ },
+ {
+  "id": 25,
+  "slug": "dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "title": "Vanillecreme-Kuchen ohne Backen mit Sahnehaube",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 25,
+  "slug": "dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "title": "Vanillecreme-Kuchen ohne Backen mit Sahnehaube",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 26,
+  "slug": "erdbeerwellen-mit-pudding-sahne-creme",
+  "title": "Erdbeerwellen mit Pudding-Sahne-Creme",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (3 bis 4 Stunden) ist länger als die Gesamtzeit (75 Min.)."
+ },
+ {
+  "id": 26,
+  "slug": "erdbeerwellen-mit-pudding-sahne-creme",
+  "title": "Erdbeerwellen mit Pudding-Sahne-Creme",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 67 Wörter."
+ },
+ {
+  "id": 27,
+  "slug": "ueberbackene-hackfleisch-tortillas-wuerzig-saftig-schnell-im-ofen",
+  "title": "Überbackene Hackfleisch-Tortillas",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 27,
+  "slug": "ueberbackene-hackfleisch-tortillas-wuerzig-saftig-schnell-im-ofen",
+  "title": "Überbackene Hackfleisch-Tortillas",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 90 Wörter."
+ },
+ {
+  "id": 27,
+  "slug": "ueberbackene-hackfleisch-tortillas-wuerzig-saftig-schnell-im-ofen",
+  "title": "Überbackene Hackfleisch-Tortillas",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 207 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 28,
+  "slug": "cheeseburger-blaetterteigtaschen-knusprig-saftig-voller-geschmack",
+  "title": "Cheeseburger-Blätterteigtaschen",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 28,
+  "slug": "cheeseburger-blaetterteigtaschen-knusprig-saftig-voller-geschmack",
+  "title": "Cheeseburger-Blätterteigtaschen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 226 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 29,
+  "slug": "regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (15 Minuten, 4 Stunden) ist länger als die Gesamtzeit (40 Min.)."
+ },
+ {
+  "id": 29,
+  "slug": "regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 29,
+  "slug": "regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 72 Wörter."
+ },
+ {
+  "id": 29,
+  "slug": "regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 204 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 32,
+  "slug": "kokos-pfirsich-biskuitrolle",
+  "title": "Kokos-Pfirsich-Biskuitrolle",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (50 Min.)."
+ },
+ {
+  "id": 32,
+  "slug": "kokos-pfirsich-biskuitrolle",
+  "title": "Kokos-Pfirsich-Biskuitrolle",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 32,
+  "slug": "kokos-pfirsich-biskuitrolle",
+  "title": "Kokos-Pfirsich-Biskuitrolle",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 95 Wörter."
+ },
+ {
+  "id": 33,
+  "slug": "dieses-rote-gruetze-dessert-schmilzt-auf-der-zunge",
+  "title": "Rote Grütze mit Vanillesauce",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (2 Stunden) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 33,
+  "slug": "dieses-rote-gruetze-dessert-schmilzt-auf-der-zunge",
+  "title": "Rote Grütze mit Vanillesauce",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 92 Wörter."
+ },
+ {
+  "id": 35,
+  "slug": "klassische-frikadellen-aus-gemischtem-hack",
+  "title": "Klassische Frikadellen aus gemischtem Hack",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 36,
+  "slug": "hausgemachtes-popcorn-aus-dem-topf",
+  "title": "Hausgemachtes Popcorn aus dem Topf",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 94 Wörter."
+ },
+ {
+  "id": 37,
+  "slug": "zitronenkuchen-mit-kondensmilch-und-keksboden",
+  "title": "Zitronenkuchen mit Kondensmilch und Keksboden",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 37,
+  "slug": "zitronenkuchen-mit-kondensmilch-und-keksboden",
+  "title": "Zitronenkuchen mit Kondensmilch und Keksboden",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 38,
+  "slug": "tortellini-suppe-mit-salsiccia-und-tomaten",
+  "title": "Tortellini-Suppe mit Salsiccia und Tomaten",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Suppen."
+ },
+ {
+  "id": 38,
+  "slug": "tortellini-suppe-mit-salsiccia-und-tomaten",
+  "title": "Tortellini-Suppe mit Salsiccia und Tomaten",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 213 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 39,
+  "slug": "schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "title": "Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (3 Stunden) ist länger als die Gesamtzeit (20 Min.)."
+ },
+ {
+  "id": 39,
+  "slug": "schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "title": "Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 39,
+  "slug": "schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "title": "Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 209 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 40,
+  "slug": "diese-zimtschnecken-mit-frischkaese-frosting-schmecken-besser-als-vom-cinnabon",
+  "title": "Zimtschnecken mit Frischkäse-Frosting",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 233 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 41,
+  "slug": "diese-s-mores-riegel-machen-suechtig-schokoladig-knusprig-herrlich-klebrig",
+  "title": "S'mores-Riegel mit Keksboden",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 67 Wörter."
+ },
+ {
+  "id": 42,
+  "slug": "dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Zitronen-Himbeer-Käsekuchen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (10 Minuten, 4 Stunden) ist länger als die Gesamtzeit (90 Min.)."
+ },
+ {
+  "id": 42,
+  "slug": "dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Zitronen-Himbeer-Käsekuchen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 42,
+  "slug": "dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Zitronen-Himbeer-Käsekuchen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 94 Wörter."
+ },
+ {
+  "id": 42,
+  "slug": "dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Zitronen-Himbeer-Käsekuchen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 210 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 43,
+  "slug": "lemon-bars-mit-muerbeteigboden",
+  "title": "Lemon Bars mit Mürbeteigboden",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 82 Wörter."
+ },
+ {
+  "id": 44,
+  "slug": "dieses-paprika-zucchini-sahne-haehnchen-macht-suechtig-cremig-saftig-voller-geschmack",
+  "title": "Paprika-Zucchini-Hähnchen in Sahnesoße",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 60 Wörter."
+ },
+ {
+  "id": 44,
+  "slug": "dieses-paprika-zucchini-sahne-haehnchen-macht-suechtig-cremig-saftig-voller-geschmack",
+  "title": "Paprika-Zucchini-Hähnchen in Sahnesoße",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 204 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 45,
+  "slug": "diese-vanillekekse-mit-marmelade-werden-immer-als-erstes-vernascht-buttrig-zart-herrlich-fruchtig",
+  "title": "Vanillekekse mit Marmelade",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 72 Wörter."
+ },
+ {
+  "id": 46,
+  "slug": "dieser-3-zutaten-pizzaboden-aus-huettenkaese-ueberrascht-einfach-jeden",
+  "title": "Pizzaboden aus Hüttenkäse mit nur 3 Zutaten",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 46,
+  "slug": "dieser-3-zutaten-pizzaboden-aus-huettenkaese-ueberrascht-einfach-jeden",
+  "title": "Pizzaboden aus Hüttenkäse mit nur 3 Zutaten",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 79 Wörter."
+ },
+ {
+  "id": 47,
+  "slug": "joghurtkuchen-mit-heidelbeeren-saftig-fruchtig-mit-feinem-zuckerguss",
+  "title": "Joghurtkuchen mit Heidelbeeren und Zuckerguss",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 83 Wörter."
+ },
+ {
+  "id": 48,
+  "slug": "haehnchenstreifen-mit-pasta-in-sahnesauce-cremig-wuerzig-richtig-saettigend",
+  "title": "Hähnchenstreifen mit Pasta in Sahnesauce",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 81 Wörter."
+ },
+ {
+  "id": 50,
+  "slug": "omas-quarkkuchen-in-5-minuten-vorbereitet-ultracremig-leicht-einfach-genial",
+  "title": "Schneller Quarkkuchen",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [schnell, quarkku] kommen in der Beschreibung nicht vor: \"Ohne Boden und mit wenig Aufwand: luftig, fast wie Pudding und mit fruchtigen Mandarinenstücken.\""
+ },
+ {
+  "id": 50,
+  "slug": "omas-quarkkuchen-in-5-minuten-vorbereitet-ultracremig-leicht-einfach-genial",
+  "title": "Schneller Quarkkuchen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 50,
+  "slug": "omas-quarkkuchen-in-5-minuten-vorbereitet-ultracremig-leicht-einfach-genial",
+  "title": "Schneller Quarkkuchen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 51,
+  "slug": "milch-schnitten-selbst-gemacht",
+  "title": "Milch-Schnitten selbst gemacht",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Milch\", Zutatenliste nicht."
+ },
+ {
+  "id": 51,
+  "slug": "milch-schnitten-selbst-gemacht",
+  "title": "Milch-Schnitten selbst gemacht",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 74 Wörter."
+ },
+ {
+  "id": 52,
+  "slug": "joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (12–24 Stunden) ist länger als die Gesamtzeit (25 Min.)."
+ },
+ {
+  "id": 52,
+  "slug": "joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 52,
+  "slug": "joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "severity": "medium",
+  "type": "cooktime-zero",
+  "msg": "Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten."
+ },
+ {
+  "id": 52,
+  "slug": "joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 78 Wörter."
+ },
+ {
+  "id": 53,
+  "slug": "baileys-kirsch-creme-cremig-fruchtig-ein-echter-desserttraum",
+  "title": "Baileys-Kirsch-Schichtdessert mit Mascarpone",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (2–3 Stunden) ist länger als die Gesamtzeit (15 Min.)."
+ },
+ {
+  "id": 54,
+  "slug": "hackfleisch-nudelauflauf-wuerzig-cremig-herrlich-ueberbacken",
+  "title": "Überbackener Hackfleisch-Nudelauflauf",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 54,
+  "slug": "hackfleisch-nudelauflauf-wuerzig-cremig-herrlich-ueberbacken",
+  "title": "Überbackener Hackfleisch-Nudelauflauf",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 74 Wörter."
+ },
+ {
+  "id": 55,
+  "slug": "philly-cheesesteak-sandwich-mit-cremiger-cheddar-sosse",
+  "title": "Philly Cheesesteak Sandwich mit cremiger Cheddar-Soße",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 217 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 56,
+  "slug": "kirsch-pfirsich-galette-knuspriger-muerbeteig-trifft-auf-fruchtige-kirschen-und-saftige-pfirsiche",
+  "title": "Kirsch-Pfirsich-Galette mit Mürbeteig",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 285 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 57,
+  "slug": "himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "title": "Himbeer-Quark-Kuchen",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Puderzucker\", Zutatenliste nicht."
+ },
+ {
+  "id": 57,
+  "slug": "himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "title": "Himbeer-Quark-Kuchen",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Speisestärke\", Zutatenliste nicht."
+ },
+ {
+  "id": 57,
+  "slug": "himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "title": "Himbeer-Quark-Kuchen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 57,
+  "slug": "himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "title": "Himbeer-Quark-Kuchen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 98 Wörter."
+ },
+ {
+  "id": 57,
+  "slug": "himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "title": "Himbeer-Quark-Kuchen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 273 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 58,
+  "slug": "tiramisu-french-toast-goldbraun-gebratene-brioche-mit-luftiger-mascarponecreme-und-aromatischer-kaffeesauce",
+  "title": "Tiramisu French Toast mit Mascarponecreme und Kaffeesauce",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 306 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 59,
+  "slug": "cremiges-zitronendessert-mit-nur-drei-zutaten-frisch-samtig-und-das-perfekte-sommerdessert",
+  "title": "Zitronendessert mit nur drei Zutaten",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 286 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 60,
+  "slug": "zarte-rindersteak-wuerfel-mit-chimichurri-und-cremigem-kartoffelpueree-ein-aromatisches-hauptgericht-wie-aus-dem-restaurant",
+  "title": "Rindersteak-Würfel mit Chimichurri und Kartoffelpüree",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 60,
+  "slug": "zarte-rindersteak-wuerfel-mit-chimichurri-und-cremigem-kartoffelpueree-ein-aromatisches-hauptgericht-wie-aus-dem-restaurant",
+  "title": "Rindersteak-Würfel mit Chimichurri und Kartoffelpüree",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 357 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 61,
+  "slug": "haehnchen-in-cremiger-pilzrahmsauce-mit-kartoffelpueree-und-knoblauch-bohnen-ein-herzhaftes-wohlfuehlgericht-fuer-die-ganze-familie",
+  "title": "Hähnchen in Pilzrahmsauce mit Kartoffelpüree und Knoblauch-Bohnen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 325 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 62,
+  "slug": "no-bake-heidelbeer-cheesecake-cremig-fruchtig-und-das-perfekte-dessert-fuer-warme-sommertage",
+  "title": "Heidelbeer-Cheesecake ohne Backen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 62,
+  "slug": "no-bake-heidelbeer-cheesecake-cremig-fruchtig-und-das-perfekte-dessert-fuer-warme-sommertage",
+  "title": "Heidelbeer-Cheesecake ohne Backen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 339 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 63,
+  "slug": "so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "title": "Überbackene Schnitzel mit Champignons und Porree",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (8 Stunden) ist länger als die Gesamtzeit (115 Min.)."
+ },
+ {
+  "id": 63,
+  "slug": "so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "title": "Überbackene Schnitzel mit Champignons und Porree",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 63,
+  "slug": "so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "title": "Überbackene Schnitzel mit Champignons und Porree",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 235 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 64,
+  "slug": "schneewittchens-zauber-cremiges-eierlikoer-dessert-mit-luftig-geschlagener-sahne-in-nur-wenigen-minuten",
+  "title": "Schneewittchen-Dessert mit Eierlikör und Sahne",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 255 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 65,
+  "slug": "mascarpone-himbeer-quark-dessert",
+  "title": "Mascarpone-Himbeer-Quark-Dessert",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 65,
+  "slug": "mascarpone-himbeer-quark-dessert",
+  "title": "Mascarpone-Himbeer-Quark-Dessert",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 369 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 66,
+  "slug": "erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "title": "Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 66,
+  "slug": "erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "title": "Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 66,
+  "slug": "erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "title": "Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 291 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 67,
+  "slug": "cremiger-kaffee-schaum-luftig-aufgeschlagen-und-heiss-oder-kalt-ein-echter-genuss",
+  "title": "Aufgeschlagener Kaffee-Schaum (Dalgona-Kaffee)",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 67,
+  "slug": "cremiger-kaffee-schaum-luftig-aufgeschlagen-und-heiss-oder-kalt-ein-echter-genuss",
+  "title": "Aufgeschlagener Kaffee-Schaum (Dalgona-Kaffee)",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 292 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 68,
+  "slug": "hausgemachte-l-ngos-goldbraun-herrlich-fluffig-und-mit-knoblauchcreme-und-kaese-ein-echter-genuss",
+  "title": "Lángos mit Knoblauchcreme und Käse",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Vorspeisen."
+ },
+ {
+  "id": 68,
+  "slug": "hausgemachte-l-ngos-goldbraun-herrlich-fluffig-und-mit-knoblauchcreme-und-kaese-ein-echter-genuss",
+  "title": "Lángos mit Knoblauchcreme und Käse",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 68,
+  "slug": "hausgemachte-l-ngos-goldbraun-herrlich-fluffig-und-mit-knoblauchcreme-und-kaese-ein-echter-genuss",
+  "title": "Lángos mit Knoblauchcreme und Käse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 318 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 69,
+  "slug": "erdbeer-joghurt-dessert-cremig-fruchtig-und-in-wenigen-minuten-zubereitet",
+  "title": "Erdbeer-Joghurt-Dessert",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Quark\", Zutatenliste nicht."
+ },
+ {
+  "id": 69,
+  "slug": "erdbeer-joghurt-dessert-cremig-fruchtig-und-in-wenigen-minuten-zubereitet",
+  "title": "Erdbeer-Joghurt-Dessert",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Frischkäse\", Zutatenliste nicht."
+ },
+ {
+  "id": 69,
+  "slug": "erdbeer-joghurt-dessert-cremig-fruchtig-und-in-wenigen-minuten-zubereitet",
+  "title": "Erdbeer-Joghurt-Dessert",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 79 Wörter."
+ },
+ {
+  "id": 69,
+  "slug": "erdbeer-joghurt-dessert-cremig-fruchtig-und-in-wenigen-minuten-zubereitet",
+  "title": "Erdbeer-Joghurt-Dessert",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 311 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 70,
+  "slug": "mini-pizzen-weicher-hefeteig-mit-wuerziger-tomatensauce-und-goldbraunem-mozzarella",
+  "title": "Weiche Mini-Pizzen vom Blech mit Tomatensauce und Mozzarella",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 70,
+  "slug": "mini-pizzen-weicher-hefeteig-mit-wuerziger-tomatensauce-und-goldbraunem-mozzarella",
+  "title": "Weiche Mini-Pizzen vom Blech mit Tomatensauce und Mozzarella",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 70,
+  "slug": "mini-pizzen-weicher-hefeteig-mit-wuerziger-tomatensauce-und-goldbraunem-mozzarella",
+  "title": "Weiche Mini-Pizzen vom Blech mit Tomatensauce und Mozzarella",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 239 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 71,
+  "slug": "thunfisch-gurkensalat",
+  "title": "Thunfisch-Gurkensalat",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 280 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 72,
+  "slug": "knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "title": "Schinken-Käse-Calzones mit Tomatensauce",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 72,
+  "slug": "knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "title": "Schinken-Käse-Calzones mit Tomatensauce",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 72,
+  "slug": "knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "title": "Schinken-Käse-Calzones mit Tomatensauce",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Paprika\", Zutatenliste nicht."
+ },
+ {
+  "id": 72,
+  "slug": "knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "title": "Schinken-Käse-Calzones mit Tomatensauce",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 299 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 73,
+  "slug": "fluffige-quark-pfannkuchen-ohne-mehl-locker-saftig-und-perfekt-fuer-fruehstueck-oder-dessert",
+  "title": "Quark-Pfannkuchen ohne Mehl",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Puderzucker\", Zutatenliste nicht."
+ },
+ {
+  "id": 73,
+  "slug": "fluffige-quark-pfannkuchen-ohne-mehl-locker-saftig-und-perfekt-fuer-fruehstueck-oder-dessert",
+  "title": "Quark-Pfannkuchen ohne Mehl",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Honig\", Zutatenliste nicht."
+ },
+ {
+  "id": 73,
+  "slug": "fluffige-quark-pfannkuchen-ohne-mehl-locker-saftig-und-perfekt-fuer-fruehstueck-oder-dessert",
+  "title": "Quark-Pfannkuchen ohne Mehl",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 73,
+  "slug": "fluffige-quark-pfannkuchen-ohne-mehl-locker-saftig-und-perfekt-fuer-fruehstueck-oder-dessert",
+  "title": "Quark-Pfannkuchen ohne Mehl",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 306 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 74,
+  "slug": "cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "title": "Kokos-Kühlschrankkuchen mit Butterkeksen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (2 Stunden, 4 Stunden) ist länger als die Gesamtzeit (40 Min.)."
+ },
+ {
+  "id": 74,
+  "slug": "cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "title": "Kokos-Kühlschrankkuchen mit Butterkeksen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 74,
+  "slug": "cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "title": "Kokos-Kühlschrankkuchen mit Butterkeksen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 81 Wörter."
+ },
+ {
+  "id": 74,
+  "slug": "cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "title": "Kokos-Kühlschrankkuchen mit Butterkeksen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 265 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 75,
+  "slug": "himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "title": "Himbeer-Cheesecake-Donuts aus Hefeteig",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (60 bis 90 Minuten, 30 bis 40 Minuten, 30 Minuten) ist länger als die Gesamtzeit (80 Min.)."
+ },
+ {
+  "id": 75,
+  "slug": "himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "title": "Himbeer-Cheesecake-Donuts aus Hefeteig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 65 Wörter."
+ },
+ {
+  "id": 75,
+  "slug": "himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "title": "Himbeer-Cheesecake-Donuts aus Hefeteig",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 328 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 76,
+  "slug": "fluffige-heidelbeer-pfannkuchen-mit-griechischem-joghurt-fruchtig-locker-und-herrlich-aromatisch",
+  "title": "Heidelbeer-Pfannkuchen mit griechischem Joghurt",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 80 Wörter."
+ },
+ {
+  "id": 76,
+  "slug": "fluffige-heidelbeer-pfannkuchen-mit-griechischem-joghurt-fruchtig-locker-und-herrlich-aromatisch",
+  "title": "Heidelbeer-Pfannkuchen mit griechischem Joghurt",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 345 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 77,
+  "slug": "krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "title": "Krempita: Blätterteigschnitten mit Vanillecreme",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Eier\", Zutatenliste nicht."
+ },
+ {
+  "id": 77,
+  "slug": "krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "title": "Krempita: Blätterteigschnitten mit Vanillecreme",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (1 bis 2 Stunden) ist länger als die Gesamtzeit (70 Min.)."
+ },
+ {
+  "id": 77,
+  "slug": "krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "title": "Krempita: Blätterteigschnitten mit Vanillecreme",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 300 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 78,
+  "slug": "knusprige-churros-wie-vom-jahrmarkt-einfaches-rezept-mit-zimt-zucker",
+  "title": "Churros mit Zimt-Zucker",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 63 Wörter."
+ },
+ {
+  "id": 79,
+  "slug": "knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "title": "Übernacht-Brötchen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (30 Minuten, 8 Stunden, 30 Minuten, 12 Stunden) ist länger als die Gesamtzeit (40 Min.)."
+ },
+ {
+  "id": 79,
+  "slug": "knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "title": "Übernacht-Brötchen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 79,
+  "slug": "knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "title": "Übernacht-Brötchen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 258 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 80,
+  "slug": "boeuf-stroganoff-wie-im-restaurant-zart-cremig-herrlich-saettigend",
+  "title": "Boeuf Stroganoff mit Rinderfilet und Champignons",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [boeuf, stroganoff, rinderfilet, champignon] kommen in der Beschreibung nicht vor: \"Feine Rinderstreifen in einer würzigen Rahmsauce mit Pilzen und Gurken – ein Klassiker, der immer gelingt.\""
+ },
+ {
+  "id": 80,
+  "slug": "boeuf-stroganoff-wie-im-restaurant-zart-cremig-herrlich-saettigend",
+  "title": "Boeuf Stroganoff mit Rinderfilet und Champignons",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 95 Wörter."
+ },
+ {
+  "id": 81,
+  "slug": "erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "title": "Erdbeer-Schmand-Schnitten vom Blech",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 81,
+  "slug": "erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "title": "Erdbeer-Schmand-Schnitten vom Blech",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 78 Wörter."
+ },
+ {
+  "id": 81,
+  "slug": "erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "title": "Erdbeer-Schmand-Schnitten vom Blech",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 281 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 82,
+  "slug": "schneekuchen-mit-vanillecreme-locker-cremig-und-himmlisch-lecker",
+  "title": "Schneekuchen mit Vanillecreme",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 82,
+  "slug": "schneekuchen-mit-vanillecreme-locker-cremig-und-himmlisch-lecker",
+  "title": "Schneekuchen mit Vanillecreme",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 82,
+  "slug": "schneekuchen-mit-vanillecreme-locker-cremig-und-himmlisch-lecker",
+  "title": "Schneekuchen mit Vanillecreme",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 248 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 83,
+  "slug": "ueberbackene-hackfleischbroetchen-knusprig-saftig-und-mit-goldbraunem-kaese",
+  "title": "Überbackene Hackfleischbrötchen mit Käse",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 83,
+  "slug": "ueberbackene-hackfleischbroetchen-knusprig-saftig-und-mit-goldbraunem-kaese",
+  "title": "Überbackene Hackfleischbrötchen mit Käse",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 83,
+  "slug": "ueberbackene-hackfleischbroetchen-knusprig-saftig-und-mit-goldbraunem-kaese",
+  "title": "Überbackene Hackfleischbrötchen mit Käse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 223 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 84,
+  "slug": "schmalzkuchen-wie-vom-jahrmarkt-aussen-knusprig-innen-herrlich-weich",
+  "title": "Schmalzkuchen mit Puderzucker",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 244 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 85,
+  "slug": "sauerkirschkuchen-vom-blech-mit-nusshaube",
+  "title": "Sauerkirschkuchen vom Blech mit Nusshaube",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 266 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 86,
+  "slug": "schoko-kokoswuerfel-saftig-schokoladig-und-mit-feiner-kokoskruste",
+  "title": "Schoko-Kokoswürfel vom Blech",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 221 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 87,
+  "slug": "eiersalat-mit-schmand-und-senf",
+  "title": "Eiersalat mit Schmand und Senf",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (15–30 Minuten, 2 Tage) ist länger als die Gesamtzeit (20 Min.)."
+ },
+ {
+  "id": 87,
+  "slug": "eiersalat-mit-schmand-und-senf",
+  "title": "Eiersalat mit Schmand und Senf",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 250 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 88,
+  "slug": "mini-wuerstchen-im-blaetterteig",
+  "title": "Mini-Würstchen im Blätterteig",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 88,
+  "slug": "mini-wuerstchen-im-blaetterteig",
+  "title": "Mini-Würstchen im Blätterteig",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 233 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 89,
+  "slug": "hackfleisch-pasteten-mit-kaese",
+  "title": "Hackfleisch-Pasteten mit Käse",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 89,
+  "slug": "hackfleisch-pasteten-mit-kaese",
+  "title": "Hackfleisch-Pasteten mit Käse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 279 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 90,
+  "slug": "biscoff-bananenbrot-mit-schokostueckchen",
+  "title": "Biscoff-Bananenbrot mit Schokostückchen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 262 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 91,
+  "slug": "cheeseburger-bowl-mit-knusprigen-kartoffeln",
+  "title": "Cheeseburger-Bowl mit knusprigen Kartoffeln",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 91,
+  "slug": "cheeseburger-bowl-mit-knusprigen-kartoffeln",
+  "title": "Cheeseburger-Bowl mit knusprigen Kartoffeln",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 251 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 92,
+  "slug": "ueberbackenes-knoblauchbrot-mit-haehnchen-und-alfredo-sauce",
+  "title": "Überbackenes Knoblauchbrot mit Hähnchen und Alfredo-Sauce",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 92,
+  "slug": "ueberbackenes-knoblauchbrot-mit-haehnchen-und-alfredo-sauce",
+  "title": "Überbackenes Knoblauchbrot mit Hähnchen und Alfredo-Sauce",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 276 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 93,
+  "slug": "zarte-kokos-sahne-kipferl-muerbe-buttrig-und-einfach-himmlisch",
+  "title": "Kokos-Sahne-Kipferl",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 93,
+  "slug": "zarte-kokos-sahne-kipferl-muerbe-buttrig-und-einfach-himmlisch",
+  "title": "Kokos-Sahne-Kipferl",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 299 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 94,
+  "slug": "cremiges-salatdressing",
+  "title": "Cremiges Salatdressing",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (5–7 Tage) ist länger als die Gesamtzeit (12 Min.)."
+ },
+ {
+  "id": 94,
+  "slug": "cremiges-salatdressing",
+  "title": "Cremiges Salatdressing",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 291 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 95,
+  "slug": "nutella-likoer",
+  "title": "Nutella-Likör",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 95,
+  "slug": "nutella-likoer",
+  "title": "Nutella-Likör",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 254 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 96,
+  "slug": "wiener-plaetzchen-mit-himbeerfuellung",
+  "title": "Wiener Plätzchen mit Himbeerfüllung",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 269 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 97,
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Salate."
+ },
+ {
+  "id": 97,
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Milch\", Zutatenliste nicht."
+ },
+ {
+  "id": 97,
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (30–60 Minuten) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 97,
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 97,
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 292 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 98,
+  "slug": "erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "title": "Erdbeer-Raffaello-Tiramisu mit Kokos",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 98,
+  "slug": "erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "title": "Erdbeer-Raffaello-Tiramisu mit Kokos",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 95 Wörter."
+ },
+ {
+  "id": 98,
+  "slug": "erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "title": "Erdbeer-Raffaello-Tiramisu mit Kokos",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 292 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 99,
+  "slug": "cremiger-zucchini-auflauf-mit-schinken-und-mozzarella-herzhaft-kaesig-und-unglaublich-cremig",
+  "title": "Zucchini-Auflauf mit Schinken und Mozzarella",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 99,
+  "slug": "cremiger-zucchini-auflauf-mit-schinken-und-mozzarella-herzhaft-kaesig-und-unglaublich-cremig",
+  "title": "Zucchini-Auflauf mit Schinken und Mozzarella",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 74 Wörter."
+ },
+ {
+  "id": 99,
+  "slug": "cremiger-zucchini-auflauf-mit-schinken-und-mozzarella-herzhaft-kaesig-und-unglaublich-cremig",
+  "title": "Zucchini-Auflauf mit Schinken und Mozzarella",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 319 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 104,
+  "slug": "zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "title": "Zitronen-Joghurt-Torte ohne Backen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 104,
+  "slug": "zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "title": "Zitronen-Joghurt-Torte ohne Backen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 72 Wörter."
+ },
+ {
+  "id": 104,
+  "slug": "zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "title": "Zitronen-Joghurt-Torte ohne Backen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 292 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 105,
+  "slug": "knusprige-haehnchen-burger-aus-dem-ofen-cremig-kaesig-und-schnell-gemacht",
+  "title": "Hähnchen-Burger aus dem Ofen",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 105,
+  "slug": "knusprige-haehnchen-burger-aus-dem-ofen-cremig-kaesig-und-schnell-gemacht",
+  "title": "Hähnchen-Burger aus dem Ofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 105,
+  "slug": "knusprige-haehnchen-burger-aus-dem-ofen-cremig-kaesig-und-schnell-gemacht",
+  "title": "Hähnchen-Burger aus dem Ofen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 302 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 106,
+  "slug": "zitronen-porridge-mit-cheesecake-geschmack-fruchtig-leicht-und-perfekt-zum-fruehstueck",
+  "title": "Zitronen-Porridge mit Cheesecake-Geschmack",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 106,
+  "slug": "zitronen-porridge-mit-cheesecake-geschmack-fruchtig-leicht-und-perfekt-zum-fruehstueck",
+  "title": "Zitronen-Porridge mit Cheesecake-Geschmack",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 106,
+  "slug": "zitronen-porridge-mit-cheesecake-geschmack-fruchtig-leicht-und-perfekt-zum-fruehstueck",
+  "title": "Zitronen-Porridge mit Cheesecake-Geschmack",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 338 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 107,
+  "slug": "fit-ricotta-kugeln-mit-schokolade-proteinreich-und-ohne-raffinierten-zucker",
+  "title": "Ricotta-Kugeln mit Schokolade",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (10 Minuten, 2–3 Tage) ist länger als die Gesamtzeit (20 Min.)."
+ },
+ {
+  "id": 107,
+  "slug": "fit-ricotta-kugeln-mit-schokolade-proteinreich-und-ohne-raffinierten-zucker",
+  "title": "Ricotta-Kugeln mit Schokolade",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 263 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 108,
+  "slug": "schokoladiger-saftkuchen-mit-knusprigem-schoko-topping-unglaublich-saftig-und-unwiderstehlich",
+  "title": "Schokoladiger Saftkuchen mit knusprigem Schoko-Topping",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 108,
+  "slug": "schokoladiger-saftkuchen-mit-knusprigem-schoko-topping-unglaublich-saftig-und-unwiderstehlich",
+  "title": "Schokoladiger Saftkuchen mit knusprigem Schoko-Topping",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 277 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 109,
+  "slug": "maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "title": "Maulwurfkuchen vom Blech",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4–5 Stunden) ist länger als die Gesamtzeit (70 Min.)."
+ },
+ {
+  "id": 109,
+  "slug": "maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "title": "Maulwurfkuchen vom Blech",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 109,
+  "slug": "maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "title": "Maulwurfkuchen vom Blech",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 285 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 110,
+  "slug": "kreppizza-aus-dem-ofen-schnell-knusprig-und-unglaublich-lecker",
+  "title": "Kreppizza aus dem Ofen",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 110,
+  "slug": "kreppizza-aus-dem-ofen-schnell-knusprig-und-unglaublich-lecker",
+  "title": "Kreppizza aus dem Ofen",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 110,
+  "slug": "kreppizza-aus-dem-ofen-schnell-knusprig-und-unglaublich-lecker",
+  "title": "Kreppizza aus dem Ofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 81 Wörter."
+ },
+ {
+  "id": 110,
+  "slug": "kreppizza-aus-dem-ofen-schnell-knusprig-und-unglaublich-lecker",
+  "title": "Kreppizza aus dem Ofen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 263 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 111,
+  "slug": "knusprige-beef-tacos-mit-frischer-pico-de-gallo-und-cremiger-taco-sosse",
+  "title": "Beef-Tacos mit Pico de Gallo und Taco-Soße",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 111,
+  "slug": "knusprige-beef-tacos-mit-frischer-pico-de-gallo-und-cremiger-taco-sosse",
+  "title": "Beef-Tacos mit Pico de Gallo und Taco-Soße",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 75 Wörter."
+ },
+ {
+  "id": 111,
+  "slug": "knusprige-beef-tacos-mit-frischer-pico-de-gallo-und-cremiger-taco-sosse",
+  "title": "Beef-Tacos mit Pico de Gallo und Taco-Soße",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 263 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 112,
+  "slug": "zitronen-plaetzchen-mit-weisser-schokolade-herrlich-saftig-und-unwiderstehlich-cremig",
+  "title": "Zitronen-Plätzchen mit weißer Schokolade",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 92 Wörter."
+ },
+ {
+  "id": 112,
+  "slug": "zitronen-plaetzchen-mit-weisser-schokolade-herrlich-saftig-und-unwiderstehlich-cremig",
+  "title": "Zitronen-Plätzchen mit weißer Schokolade",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 268 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 113,
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Vorspeisen."
+ },
+ {
+  "id": 113,
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (10–15 Minuten, 8 Stunden, 30 Minuten, 10–15 Minuten) ist länger als die Gesamtzeit (50 Min.)."
+ },
+ {
+  "id": 113,
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 113,
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 82 Wörter."
+ },
+ {
+  "id": 113,
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 271 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 114,
+  "slug": "mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "title": "Himbeer-Mosaikkuchen mit Schokoladen-Ganache",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 114,
+  "slug": "mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "title": "Himbeer-Mosaikkuchen mit Schokoladen-Ganache",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 114,
+  "slug": "mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "title": "Himbeer-Mosaikkuchen mit Schokoladen-Ganache",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 280 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 115,
+  "slug": "san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "title": "San Sebastián Cheesecake",
+  "severity": "medium",
+  "type": "description-foreign-dish",
+  "msg": "Beschreibung nennt \"käsekuchen\", das weder im Titel noch in Zutaten/Schritten vorkommt."
+ },
+ {
+  "id": 115,
+  "slug": "san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "title": "San Sebastián Cheesecake",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 115,
+  "slug": "san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "title": "San Sebastián Cheesecake",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 230 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 116,
+  "slug": "pfirsich-cheesecake-im-glas-cremig-fruchtig-und-ganz-ohne-backen",
+  "title": "Pfirsich-Cheesecake im Glas ohne Backen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (30 bis 60 Minuten) ist länger als die Gesamtzeit (10 Min.)."
+ },
+ {
+  "id": 116,
+  "slug": "pfirsich-cheesecake-im-glas-cremig-fruchtig-und-ganz-ohne-backen",
+  "title": "Pfirsich-Cheesecake im Glas ohne Backen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 256 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 117,
+  "slug": "knuspriger-blaetterteigstrudel-mit-schinken-und-kaese-schnell-einfach-und-unglaublich-lecker",
+  "title": "Blätterteigstrudel mit Schinken und Käse",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 117,
+  "slug": "knuspriger-blaetterteigstrudel-mit-schinken-und-kaese-schnell-einfach-und-unglaublich-lecker",
+  "title": "Blätterteigstrudel mit Schinken und Käse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 238 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 118,
+  "slug": "ueberbackene-schweinemedaillons-auf-toast-mit-champignon-rahm-herzhaft-und-unwiderstehlich-lecker",
+  "title": "Überbackene Schweinemedaillons auf Toast mit Champignon-Rahm",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 118,
+  "slug": "ueberbackene-schweinemedaillons-auf-toast-mit-champignon-rahm-herzhaft-und-unwiderstehlich-lecker",
+  "title": "Überbackene Schweinemedaillons auf Toast mit Champignon-Rahm",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 263 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 119,
+  "slug": "fluffige-protein-pfannkuchen-in-nur-10-minuten-fertig",
+  "title": "Protein-Pfannkuchen mit Quark",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Öl\", Zutatenliste nicht."
+ },
+ {
+  "id": 119,
+  "slug": "fluffige-protein-pfannkuchen-in-nur-10-minuten-fertig",
+  "title": "Protein-Pfannkuchen mit Quark",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 244 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 120,
+  "slug": "cremige-thunfisch-spaghetti-mit-knoblauch-schnell-aromatisch-und-unglaublich-lecker",
+  "title": "Thunfisch-Spaghetti mit Knoblauch und Sahne",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 74 Wörter."
+ },
+ {
+  "id": 120,
+  "slug": "cremige-thunfisch-spaghetti-mit-knoblauch-schnell-aromatisch-und-unglaublich-lecker",
+  "title": "Thunfisch-Spaghetti mit Knoblauch und Sahne",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 258 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 121,
+  "slug": "geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "title": "Geröstete Paprika in Knoblauchmarinade",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (20–30 Minuten, 4 Tage) ist länger als die Gesamtzeit (65 Min.)."
+ },
+ {
+  "id": 121,
+  "slug": "geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "title": "Geröstete Paprika in Knoblauchmarinade",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 82 Wörter."
+ },
+ {
+  "id": 121,
+  "slug": "geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "title": "Geröstete Paprika in Knoblauchmarinade",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 292 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 122,
+  "slug": "knusprige-blaetterteig-roellchen-mit-kaese-und-speck-einfach-herzhaft-und-unwiderstehlich",
+  "title": "Blätterteig-Röllchen mit Käse und Speck",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 122,
+  "slug": "knusprige-blaetterteig-roellchen-mit-kaese-und-speck-einfach-herzhaft-und-unwiderstehlich",
+  "title": "Blätterteig-Röllchen mit Käse und Speck",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 122,
+  "slug": "knusprige-blaetterteig-roellchen-mit-kaese-und-speck-einfach-herzhaft-und-unwiderstehlich",
+  "title": "Blätterteig-Röllchen mit Käse und Speck",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 122,
+  "slug": "knusprige-blaetterteig-roellchen-mit-kaese-und-speck-einfach-herzhaft-und-unwiderstehlich",
+  "title": "Blätterteig-Röllchen mit Käse und Speck",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 239 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 123,
+  "slug": "cremige-haehnchen-pasta-in-sahnesosse-schnell-einfach-und-voller-geschmack",
+  "title": "Hähnchen-Pasta in Sahnesoße",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 239 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 124,
+  "slug": "weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "title": "Weiße Schokoladen-Pralinen mit Mandeln",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 124,
+  "slug": "weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "title": "Weiße Schokoladen-Pralinen mit Mandeln",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 124,
+  "slug": "weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "title": "Weiße Schokoladen-Pralinen mit Mandeln",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 208 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 125,
+  "slug": "zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "title": "Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping",
+  "severity": "medium",
+  "type": "description-foreign-dish",
+  "msg": "Beschreibung nennt \"cheesecake\", das weder im Titel noch in Zutaten/Schritten vorkommt."
+ },
+ {
+  "id": 125,
+  "slug": "zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "title": "Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 125,
+  "slug": "zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "title": "Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 302 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 126,
+  "slug": "apfel-haferflocken-kekse-ohne-mehl-weich-saftig-und-in-15-minuten-fertig",
+  "title": "Apfel-Haferflocken-Kekse ohne Mehl",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 258 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 127,
+  "slug": "zimt-kaesekuchen-herrlich-cremig-mit-feinem-zimt-swirl",
+  "title": "Zimt-Käsekuchen mit Keksboden",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 127,
+  "slug": "zimt-kaesekuchen-herrlich-cremig-mit-feinem-zimt-swirl",
+  "title": "Zimt-Käsekuchen mit Keksboden",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 288 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 128,
+  "slug": "quark-haferflocken-taler-aussen-goldbraun-innen-herrlich-weich",
+  "title": "Quark-Haferflocken-Taler",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 128,
+  "slug": "quark-haferflocken-taler-aussen-goldbraun-innen-herrlich-weich",
+  "title": "Quark-Haferflocken-Taler",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 301 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 129,
+  "slug": "knuspriger-backfisch-wie-im-restaurant-einfacher-teig-ohne-ei-und-milch",
+  "title": "Backfisch im Teigmantel ohne Ei und Milch",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 251 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 130,
+  "slug": "apfelkuchen-vom-blech-mit-zimt-und-zuckerguss-saftig-schnell-und-herrlich-einfach",
+  "title": "Apfelkuchen vom Blech mit Zimt und Zuckerguss",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 95 Wörter."
+ },
+ {
+  "id": 130,
+  "slug": "apfelkuchen-vom-blech-mit-zimt-und-zuckerguss-saftig-schnell-und-herrlich-einfach",
+  "title": "Apfelkuchen vom Blech mit Zimt und Zuckerguss",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 280 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 131,
+  "slug": "zartes-rindergulasch-aus-dem-slow-cooker-butterweich-und-herrlich-wuerzig",
+  "title": "Rindergulasch aus dem Slow Cooker",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 307 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 132,
+  "slug": "leichte-vanillecreme-ohne-butter-perfekt-fuer-cupcakes-und-torten",
+  "title": "Vanillecreme ohne Butter für Cupcakes und Torten",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (20–30 Minuten) ist länger als die Gesamtzeit (10 Min.)."
+ },
+ {
+  "id": 132,
+  "slug": "leichte-vanillecreme-ohne-butter-perfekt-fuer-cupcakes-und-torten",
+  "title": "Vanillecreme ohne Butter für Cupcakes und Torten",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 277 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 133,
+  "slug": "mexikanischer-kaese-dip-extra-cremig-wuerzig-und-in-wenigen-minuten-fertig",
+  "title": "Mexikanischer Käse-Dip",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 72 Wörter."
+ },
+ {
+  "id": 133,
+  "slug": "mexikanischer-kaese-dip-extra-cremig-wuerzig-und-in-wenigen-minuten-fertig",
+  "title": "Mexikanischer Käse-Dip",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 270 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 134,
+  "slug": "beeren-cobbler-mit-knuspriger-kruste-nur-3-zutaten-und-ohne-butter",
+  "title": "Beeren-Cobbler mit knuspriger Kruste",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 134,
+  "slug": "beeren-cobbler-mit-knuspriger-kruste-nur-3-zutaten-und-ohne-butter",
+  "title": "Beeren-Cobbler mit knuspriger Kruste",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 321 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 135,
+  "slug": "cracker-salat-mit-ei-und-tomaten",
+  "title": "Cracker-Salat mit Ei und Tomaten",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 135,
+  "slug": "cracker-salat-mit-ei-und-tomaten",
+  "title": "Cracker-Salat mit Ei und Tomaten",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 347 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 136,
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (3–4 Stunden) ist länger als die Gesamtzeit (20 Min.)."
+ },
+ {
+  "id": 136,
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 136,
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 33 Wörter."
+ },
+ {
+  "id": 136,
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "severity": "low",
+  "type": "faq-few",
+  "msg": "Nur 2 FAQ."
+ },
+ {
+  "id": 136,
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 345 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 137,
+  "slug": "cremige-zitronenlimonade-mit-vanilleeis-erfrischend-und-in-5-minuten-fertig",
+  "title": "Zitronenlimonade mit Vanilleeis",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 268 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 138,
+  "slug": "bauernsuppe-mit-bratwurst-und-kartoffeln",
+  "title": "Bauernsuppe mit Bratwurst und Kartoffeln",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Öl\", Zutatenliste nicht."
+ },
+ {
+  "id": 138,
+  "slug": "bauernsuppe-mit-bratwurst-und-kartoffeln",
+  "title": "Bauernsuppe mit Bratwurst und Kartoffeln",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 289 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 139,
+  "slug": "1-teig-5-plaetzchensorten-einfach-gemacht-und-fuer-jeden-geschmack",
+  "title": "Ein Teig, fünf Plätzchensorten",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 353 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 140,
+  "slug": "eier-in-cremiger-senfsauce-klassisch-einfach-und-in-20-minuten-fertig",
+  "title": "Eier in Senfsauce",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 99 Wörter."
+ },
+ {
+  "id": 140,
+  "slug": "eier-in-cremiger-senfsauce-klassisch-einfach-und-in-20-minuten-fertig",
+  "title": "Eier in Senfsauce",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 271 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 141,
+  "slug": "erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "title": "Erdbeer-Tiramisu",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (2–3 Stunden, 4–6 Stunden) ist länger als die Gesamtzeit (25 Min.)."
+ },
+ {
+  "id": 141,
+  "slug": "erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "title": "Erdbeer-Tiramisu",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 141,
+  "slug": "erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "title": "Erdbeer-Tiramisu",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 291 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 142,
+  "slug": "gebackene-bananen-im-knusprigen-teigmantel-schnell-suess-und-in-10-minuten-fertig",
+  "title": "Gebackene Bananen im Teigmantel",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 142,
+  "slug": "gebackene-bananen-im-knusprigen-teigmantel-schnell-suess-und-in-10-minuten-fertig",
+  "title": "Gebackene Bananen im Teigmantel",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 250 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 143,
+  "slug": "knusprige-flammkuchen-schnecken-mit-schinken-und-schmand-der-perfekte-party-snack",
+  "title": "Flammkuchen-Schnecken mit Schinken und Schmand",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 66 Wörter."
+ },
+ {
+  "id": 143,
+  "slug": "knusprige-flammkuchen-schnecken-mit-schinken-und-schmand-der-perfekte-party-snack",
+  "title": "Flammkuchen-Schnecken mit Schinken und Schmand",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 332 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 144,
+  "slug": "friss-dich-dumm-suppe-mit-hackfleisch-cremig-herzhaft-und-richtig-saettigend",
+  "title": "Friss-dich-dumm-Suppe mit Hackfleisch – Rezept aus einem Topf",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Suppen."
+ },
+ {
+  "id": 145,
+  "slug": "saftiger-pflaumenkuchen-mit-ruehrteig-einfach-fruchtig-und-wunderbar-locker",
+  "title": "Pflaumenkuchen mit Rührteig",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Sahne\", Zutatenliste nicht."
+ },
+ {
+  "id": 145,
+  "slug": "saftiger-pflaumenkuchen-mit-ruehrteig-einfach-fruchtig-und-wunderbar-locker",
+  "title": "Pflaumenkuchen mit Rührteig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 72 Wörter."
+ },
+ {
+  "id": 145,
+  "slug": "saftiger-pflaumenkuchen-mit-ruehrteig-einfach-fruchtig-und-wunderbar-locker",
+  "title": "Pflaumenkuchen mit Rührteig",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 340 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 146,
+  "slug": "cremiger-obstsalat-mit-joghurt-fruchtig-leicht-und-schnell-gemacht",
+  "title": "Obstsalat mit Joghurt",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 80 Wörter."
+ },
+ {
+  "id": 146,
+  "slug": "cremiger-obstsalat-mit-joghurt-fruchtig-leicht-und-schnell-gemacht",
+  "title": "Obstsalat mit Joghurt",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 312 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 147,
+  "slug": "kleine-kuchen-im-waffelbecher-saftig-knusprig-und-perfekt-zum-naschen",
+  "title": "Kleine Kuchen im Waffelbecher",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Schokolade\", Zutatenliste nicht."
+ },
+ {
+  "id": 147,
+  "slug": "kleine-kuchen-im-waffelbecher-saftig-knusprig-und-perfekt-zum-naschen",
+  "title": "Kleine Kuchen im Waffelbecher",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 66 Wörter."
+ },
+ {
+  "id": 147,
+  "slug": "kleine-kuchen-im-waffelbecher-saftig-knusprig-und-perfekt-zum-naschen",
+  "title": "Kleine Kuchen im Waffelbecher",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 310 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 148,
+  "slug": "knusprige-zucchini-baellchen-aus-dem-ofen-herzhaft-kaesig-und-einfach-gemacht",
+  "title": "Zucchini-Bällchen aus dem Ofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 148,
+  "slug": "knusprige-zucchini-baellchen-aus-dem-ofen-herzhaft-kaesig-und-einfach-gemacht",
+  "title": "Zucchini-Bällchen aus dem Ofen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 294 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 149,
+  "slug": "diese-gebratenen-nudeln-mit-haehnchen-schmecken-besser-als-vom-asia-imbiss",
+  "title": "Gebratene Nudeln mit Hähnchen nach Asia-Art",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 78 Wörter."
+ },
+ {
+  "id": 149,
+  "slug": "diese-gebratenen-nudeln-mit-haehnchen-schmecken-besser-als-vom-asia-imbiss",
+  "title": "Gebratene Nudeln mit Hähnchen nach Asia-Art",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 290 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 150,
+  "slug": "dieser-7-tassen-salat-hat-absoluten-suchtfaktor-besser-geht-s-nicht",
+  "title": "7-Tassen-Salat: geschichteter Partysalat",
+  "severity": "medium",
+  "type": "cooktime-zero",
+  "msg": "Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten."
+ },
+ {
+  "id": 150,
+  "slug": "dieser-7-tassen-salat-hat-absoluten-suchtfaktor-besser-geht-s-nicht",
+  "title": "7-Tassen-Salat: geschichteter Partysalat",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 80 Wörter."
+ },
+ {
+  "id": 150,
+  "slug": "dieser-7-tassen-salat-hat-absoluten-suchtfaktor-besser-geht-s-nicht",
+  "title": "7-Tassen-Salat: geschichteter Partysalat",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 329 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 151,
+  "slug": "diese-pizzasuppe-ist-so-gut-dass-garantiert-nichts-uebrig-bleibt",
+  "title": "Pizzasuppe mit Hackfleisch und Gemüse",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Suppen."
+ },
+ {
+  "id": 151,
+  "slug": "diese-pizzasuppe-ist-so-gut-dass-garantiert-nichts-uebrig-bleibt",
+  "title": "Pizzasuppe mit Hackfleisch und Gemüse",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 74 Wörter."
+ },
+ {
+  "id": 151,
+  "slug": "diese-pizzasuppe-ist-so-gut-dass-garantiert-nichts-uebrig-bleibt",
+  "title": "Pizzasuppe mit Hackfleisch und Gemüse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 372 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 152,
+  "slug": "dieses-faule-knoblauchbrot-gelingt-immer-aussen-knusprig-innen-herrlich-weich",
+  "title": "Faules Knoblauchbrot ohne Kneten",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 152,
+  "slug": "dieses-faule-knoblauchbrot-gelingt-immer-aussen-knusprig-innen-herrlich-weich",
+  "title": "Faules Knoblauchbrot ohne Kneten",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 346 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 153,
+  "slug": "dieser-paprika-gouda-salat-steht-in-15-minuten-auf-dem-tisch-cremig-herzhaft",
+  "title": "Paprika-Gouda-Salat mit Fleischwurst",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Salate."
+ },
+ {
+  "id": 153,
+  "slug": "dieser-paprika-gouda-salat-steht-in-15-minuten-auf-dem-tisch-cremig-herzhaft",
+  "title": "Paprika-Gouda-Salat mit Fleischwurst",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 219 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 154,
+  "slug": "diese-schnellen-pizza-baellchen-haben-garantierten-suchtfaktor-aussen-goldbraun-innen-saftig",
+  "title": "Pizza-Bällchen mit Quark-Öl-Teig, Schinken und Käse",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 154,
+  "slug": "diese-schnellen-pizza-baellchen-haben-garantierten-suchtfaktor-aussen-goldbraun-innen-saftig",
+  "title": "Pizza-Bällchen mit Quark-Öl-Teig, Schinken und Käse",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 154,
+  "slug": "diese-schnellen-pizza-baellchen-haben-garantierten-suchtfaktor-aussen-goldbraun-innen-saftig",
+  "title": "Pizza-Bällchen mit Quark-Öl-Teig, Schinken und Käse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 218 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 155,
+  "slug": "diese-quark-pfannkuchen-ohne-mehl-sind-in-5-minuten-fertig-leicht-saettigend",
+  "title": "Quark-Pfannkuchen mit Puddingpulver ohne Mehl",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Puderzucker\", Zutatenliste nicht."
+ },
+ {
+  "id": 155,
+  "slug": "diese-quark-pfannkuchen-ohne-mehl-sind-in-5-minuten-fertig-leicht-saettigend",
+  "title": "Quark-Pfannkuchen mit Puddingpulver ohne Mehl",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 287 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 156,
+  "slug": "dieser-gefuellte-blaetterteigstrudel-ist-in-10-minuten-vorbereitet-herzhaft-unwiderstehlich",
+  "title": "Blätterteigstrudel mit Kräuterfrischkäse",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 156,
+  "slug": "dieser-gefuellte-blaetterteigstrudel-ist-in-10-minuten-vorbereitet-herzhaft-unwiderstehlich",
+  "title": "Blätterteigstrudel mit Kräuterfrischkäse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 295 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 157,
+  "slug": "dieser-raeuberbraten-ist-so-zart-dass-er-auf-der-zunge-zergeht",
+  "title": "Räuberbraten mit Senf-Ketchup-Kruste und Rahmsoße",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 78 Wörter."
+ },
+ {
+  "id": 157,
+  "slug": "dieser-raeuberbraten-ist-so-zart-dass-er-auf-der-zunge-zergeht",
+  "title": "Räuberbraten mit Senf-Ketchup-Kruste und Rahmsoße",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 223 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 158,
+  "slug": "blaubeerkuchen-vom-blech-cremig-fruchtig-einfach-unwiderstehlich",
+  "title": "Blaubeerkuchen vom Blech mit Sahnehaube",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 80 Wörter."
+ },
+ {
+  "id": 159,
+  "slug": "schinken-nudeln-mit-schmand-cremig-schnell-immer-gut",
+  "title": "Schinken-Nudeln mit Schmand",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [schink, nudel, schmand] kommen in der Beschreibung nicht vor: \"Einfach, sättigend und voller Geschmack – dieses Gericht steht in wenigen Minuten auf dem Tisch.\""
+ },
+ {
+  "id": 159,
+  "slug": "schinken-nudeln-mit-schmand-cremig-schnell-immer-gut",
+  "title": "Schinken-Nudeln mit Schmand",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 96 Wörter."
+ },
+ {
+  "id": 160,
+  "slug": "hackfleisch-roellchen-aus-dem-ofen-knusprig-saftig-schnell-gemacht",
+  "title": "Hackfleisch-Röllchen aus dem Ofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 33 Wörter."
+ },
+ {
+  "id": 160,
+  "slug": "hackfleisch-roellchen-aus-dem-ofen-knusprig-saftig-schnell-gemacht",
+  "title": "Hackfleisch-Röllchen aus dem Ofen",
+  "severity": "low",
+  "type": "faq-few",
+  "msg": "Nur 2 FAQ."
+ },
+ {
+  "id": 161,
+  "slug": "dieser-kokos-schoko-kuchen-macht-suechtig-saftig-schokoladig-exotisch-gut",
+  "title": "Kokos-Schoko-Kuchen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 162,
+  "slug": "dieser-ofenlachs-macht-alle-verrueckt-saftig-voller-geschmack",
+  "title": "Ofenlachs mit Gemüse und Honig-Senf-Dressing",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 92 Wörter."
+ },
+ {
+  "id": 163,
+  "slug": "dieses-pfannen-rezept-macht-alle-verrueckt-knusprig-einfach-genial",
+  "title": "Bratkartoffeln mit Leberkäse und Spiegelei aus der Pfanne",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 85 Wörter."
+ },
+ {
+  "id": 165,
+  "slug": "zitronen-joghurt-torte-mit-zitronenspiegel",
+  "title": "Zitronen-Joghurt-Torte mit Zitronenspiegel",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (1–2 Stunden, 2–3 Stunden) ist länger als die Gesamtzeit (60 Min.)."
+ },
+ {
+  "id": 165,
+  "slug": "zitronen-joghurt-torte-mit-zitronenspiegel",
+  "title": "Zitronen-Joghurt-Torte mit Zitronenspiegel",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 166,
+  "slug": "diese-hackfleisch-gemuese-pfanne-lieben-alle-schnell-wuerzig-unglaublich-lecker",
+  "title": "Hackfleisch-Gemüse-Pfanne",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 166,
+  "slug": "diese-hackfleisch-gemuese-pfanne-lieben-alle-schnell-wuerzig-unglaublich-lecker",
+  "title": "Hackfleisch-Gemüse-Pfanne",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 167,
+  "slug": "ein-blech-und-alle-sind-gluecklich-das-beste-hackfleisch-rezept-ever",
+  "title": "Hackfleisch-Schnecken vom Blech mit Pizzateig",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 167,
+  "slug": "ein-blech-und-alle-sind-gluecklich-das-beste-hackfleisch-rezept-ever",
+  "title": "Hackfleisch-Schnecken vom Blech mit Pizzateig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 34 Wörter."
+ },
+ {
+  "id": 167,
+  "slug": "ein-blech-und-alle-sind-gluecklich-das-beste-hackfleisch-rezept-ever",
+  "title": "Hackfleisch-Schnecken vom Blech mit Pizzateig",
+  "severity": "low",
+  "type": "faq-few",
+  "msg": "Nur 2 FAQ."
+ },
+ {
+  "id": 167,
+  "slug": "ein-blech-und-alle-sind-gluecklich-das-beste-hackfleisch-rezept-ever",
+  "title": "Hackfleisch-Schnecken vom Blech mit Pizzateig",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 68 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 169,
+  "slug": "nusszopf-mit-zuckerguss",
+  "title": "Nusszopf mit Zuckerguss",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 297 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 171,
+  "slug": "trilece-milchkuchen-mit-karamellschicht",
+  "title": "Trilece: Milchkuchen mit Karamellschicht",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 172,
+  "slug": "maulwurf-muffins",
+  "title": "Maulwurf-Muffins",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [maulwurf, muffin] kommen in der Beschreibung nicht vor: \"Der Klassiker in Mini: saftiger Schokoteig, süße Banane und eine luftige Sahnehaube – genau wie das Original, nur noch b\""
+ },
+ {
+  "id": 176,
+  "slug": "kartoffelknoedel-aus-gekochten-kartoffeln",
+  "title": "Kartoffelknödel aus gekochten Kartoffeln",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 96 Wörter."
+ },
+ {
+  "id": 177,
+  "slug": "diese-blaetterteig-schinken-kaese-haeppchen-sind-sofort-weg-knusprig-kaesig-perfekt-fuer-gaeste",
+  "title": "Blätterteig-Schinken-Käse-Häppchen für Gäste",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [blätterteig, schink] kommen in der Beschreibung nicht vor: \"Goldbraun gebacken, außen knusprig und innen herrlich geschmolzen – ideal als Fingerfood für Gäste.\""
+ },
+ {
+  "id": 177,
+  "slug": "diese-blaetterteig-schinken-kaese-haeppchen-sind-sofort-weg-knusprig-kaesig-perfekt-fuer-gaeste",
+  "title": "Blätterteig-Schinken-Käse-Häppchen für Gäste",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 177,
+  "slug": "diese-blaetterteig-schinken-kaese-haeppchen-sind-sofort-weg-knusprig-kaesig-perfekt-fuer-gaeste",
+  "title": "Blätterteig-Schinken-Käse-Häppchen für Gäste",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 75 Wörter."
+ },
+ {
+  "id": 178,
+  "slug": "diese-berliner-schrippen-sind-wie-vom-baecker-knusprig-luftig-einfach-genial",
+  "title": "Berliner Schrippen",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [berlin, schripp] kommen in der Beschreibung nicht vor: \"Außen goldbraun und knusprig, innen weich und locker – so wie Brötchen vom Bäcker sein sollen.\""
+ },
+ {
+  "id": 178,
+  "slug": "diese-berliner-schrippen-sind-wie-vom-baecker-knusprig-luftig-einfach-genial",
+  "title": "Berliner Schrippen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 179,
+  "slug": "kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "title": "Kartoffel-Hackfleisch-Auflauf mit Käsekruste",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 179,
+  "slug": "kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "title": "Kartoffel-Hackfleisch-Auflauf mit Käsekruste",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 179,
+  "slug": "kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "title": "Kartoffel-Hackfleisch-Auflauf mit Käsekruste",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 179,
+  "slug": "kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "title": "Kartoffel-Hackfleisch-Auflauf mit Käsekruste",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 180,
+  "slug": "selterskuchen-vom-blech-unfassbar-locker-saftig-immer-wieder-gebacken",
+  "title": "Selterskuchen vom Blech",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 83 Wörter."
+ },
+ {
+  "id": 181,
+  "slug": "mini-fruchttoertchen-knusprig-cremig-einfach-unwiderstehlich",
+  "title": "Mini-Fruchttörtchen mit Vanillecreme",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 182,
+  "slug": "thunfisch-blaetterteigtaschen-mit-kaese-knusprig-cremig-voller-geschmack",
+  "title": "Thunfisch-Blätterteigtaschen mit Käse",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 182,
+  "slug": "thunfisch-blaetterteigtaschen-mit-kaese-knusprig-cremig-voller-geschmack",
+  "title": "Thunfisch-Blätterteigtaschen mit Käse",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 182,
+  "slug": "thunfisch-blaetterteigtaschen-mit-kaese-knusprig-cremig-voller-geschmack",
+  "title": "Thunfisch-Blätterteigtaschen mit Käse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 257 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 183,
+  "slug": "schokokuchen-in-kurzer-zeit-fertig-unglaublich-saftig",
+  "title": "Schneller Schokokuchen mit Sahne",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 85 Wörter."
+ },
+ {
+  "id": 184,
+  "slug": "pistazien-schokoladen-torte-cremig-samtig-wie-vom-konditor",
+  "title": "Pistazien-Schokoladen-Torte",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 184,
+  "slug": "pistazien-schokoladen-torte-cremig-samtig-wie-vom-konditor",
+  "title": "Pistazien-Schokoladen-Torte",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 80 Wörter."
+ },
+ {
+  "id": 185,
+  "slug": "mafia-topf-wuerzig-cremig-perfekt-zum-vorbereiten",
+  "title": "Mafia-Topf mit Hackfleisch",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 187,
+  "slug": "cremige-tortellini-mit-haehnchen-schmand-in-nur-10-minuten-fertig",
+  "title": "Tortellini mit Hähnchen, Paprika und Schmand",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 187,
+  "slug": "cremige-tortellini-mit-haehnchen-schmand-in-nur-10-minuten-fertig",
+  "title": "Tortellini mit Hähnchen, Paprika und Schmand",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 266 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 189,
+  "slug": "indianer-mit-schlag",
+  "title": "Indianer mit Schlag",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Milch\", Zutatenliste nicht."
+ },
+ {
+  "id": 189,
+  "slug": "indianer-mit-schlag",
+  "title": "Indianer mit Schlag",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 253 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 194,
+  "slug": "moehrenkuchen-mit-frischkaese-frosting-saftig-wuerzig-herrlich-cremig",
+  "title": "Möhrenkuchen mit Frischkäse-Frosting",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 96 Wörter."
+ },
+ {
+  "id": 194,
+  "slug": "moehrenkuchen-mit-frischkaese-frosting-saftig-wuerzig-herrlich-cremig",
+  "title": "Möhrenkuchen mit Frischkäse-Frosting",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 305 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 195,
+  "slug": "hackfleisch-kaese-suppe-cremig-wuerzig-herzhaft-mit-tomaten",
+  "title": "Hackfleisch-Käse-Suppe mit Tomaten",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Suppen."
+ },
+ {
+  "id": 195,
+  "slug": "hackfleisch-kaese-suppe-cremig-wuerzig-herzhaft-mit-tomaten",
+  "title": "Hackfleisch-Käse-Suppe mit Tomaten",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 65 Wörter."
+ },
+ {
+  "id": 195,
+  "slug": "hackfleisch-kaese-suppe-cremig-wuerzig-herzhaft-mit-tomaten",
+  "title": "Hackfleisch-Käse-Suppe mit Tomaten",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 286 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 196,
+  "slug": "ofenpfannkuchen-mit-gemuese-feta-herzhaft-locker-goldbraun-gebacken",
+  "title": "Ofenpfannkuchen mit Gemüse und Feta",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 196,
+  "slug": "ofenpfannkuchen-mit-gemuese-feta-herzhaft-locker-goldbraun-gebacken",
+  "title": "Ofenpfannkuchen mit Gemüse und Feta",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 196,
+  "slug": "ofenpfannkuchen-mit-gemuese-feta-herzhaft-locker-goldbraun-gebacken",
+  "title": "Ofenpfannkuchen mit Gemüse und Feta",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 85 Wörter."
+ },
+ {
+  "id": 196,
+  "slug": "ofenpfannkuchen-mit-gemuese-feta-herzhaft-locker-goldbraun-gebacken",
+  "title": "Ofenpfannkuchen mit Gemüse und Feta",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 289 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 197,
+  "slug": "tomatiges-lammragout-mit-pasta-herzhaft-aromatisch-butterzart-geschmort",
+  "title": "Lammragout mit Tomaten und Pasta",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 322 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 198,
+  "slug": "ofenspargel-mit-haehnchenschnitzel-schwarzwaelder-sahnesosse-cremig-knusprig-ein-echtes-festessen",
+  "title": "Ofenspargel mit Hähnchenschnitzel und Schwarzwälder Sahnesoße",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 198,
+  "slug": "ofenspargel-mit-haehnchenschnitzel-schwarzwaelder-sahnesosse-cremig-knusprig-ein-echtes-festessen",
+  "title": "Ofenspargel mit Hähnchenschnitzel und Schwarzwälder Sahnesoße",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 311 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 199,
+  "slug": "hexensuppe-wuerzig-cremig-einfach-magisch-lecker",
+  "title": "Hexensuppe mit Hackfleisch",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Suppen."
+ },
+ {
+  "id": 199,
+  "slug": "hexensuppe-wuerzig-cremig-einfach-magisch-lecker",
+  "title": "Hexensuppe mit Hackfleisch",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 74 Wörter."
+ },
+ {
+  "id": 199,
+  "slug": "hexensuppe-wuerzig-cremig-einfach-magisch-lecker",
+  "title": "Hexensuppe mit Hackfleisch",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 293 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 200,
+  "slug": "apfel-quark-pfannkuchen",
+  "title": "Apfel-Quark-Pfannkuchen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 307 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 201,
+  "slug": "kaese-lauch-suppe-mit-hackfleisch-cremig-wuerzig-echter-suchtfaktor",
+  "title": "Käse-Lauch-Suppe mit Hackfleisch",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Suppen."
+ },
+ {
+  "id": 201,
+  "slug": "kaese-lauch-suppe-mit-hackfleisch-cremig-wuerzig-echter-suchtfaktor",
+  "title": "Käse-Lauch-Suppe mit Hackfleisch",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 201,
+  "slug": "kaese-lauch-suppe-mit-hackfleisch-cremig-wuerzig-echter-suchtfaktor",
+  "title": "Käse-Lauch-Suppe mit Hackfleisch",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 291 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 202,
+  "slug": "uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "title": "Chinakohl-Salat über Nacht",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 202,
+  "slug": "uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "title": "Chinakohl-Salat über Nacht",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 87 Wörter."
+ },
+ {
+  "id": 202,
+  "slug": "uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "title": "Chinakohl-Salat über Nacht",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 278 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 204,
+  "slug": "waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "title": "Waffelkuchen ohne Backen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (2–3 Stunden) ist länger als die Gesamtzeit (25 Min.)."
+ },
+ {
+  "id": 204,
+  "slug": "waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "title": "Waffelkuchen ohne Backen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 204,
+  "slug": "waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "title": "Waffelkuchen ohne Backen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 88 Wörter."
+ },
+ {
+  "id": 205,
+  "slug": "ueberbackenes-kartoffelgratin-wie-bei-mama-cremig-herzhaft-goldbraun",
+  "title": "Überbackenes Kartoffelgratin mit Schinken",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 265 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 206,
+  "slug": "brokkoli-kartoffel-auflauf-cremig-herzhaft-einfach-unglaublich-lecker",
+  "title": "Brokkoli-Kartoffel-Auflauf",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 206,
+  "slug": "brokkoli-kartoffel-auflauf-cremig-herzhaft-einfach-unglaublich-lecker",
+  "title": "Brokkoli-Kartoffel-Auflauf",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 79 Wörter."
+ },
+ {
+  "id": 206,
+  "slug": "brokkoli-kartoffel-auflauf-cremig-herzhaft-einfach-unglaublich-lecker",
+  "title": "Brokkoli-Kartoffel-Auflauf",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 286 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 207,
+  "slug": "quark-oel-teig-hasen-fluffig-zart-herrlich-locker-gebacken",
+  "title": "Quark-Öl-Teig-Hasen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 207,
+  "slug": "quark-oel-teig-hasen-fluffig-zart-herrlich-locker-gebacken",
+  "title": "Quark-Öl-Teig-Hasen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 320 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 208,
+  "slug": "peking-suppe-mit-haehnchen-wuerzig-leicht-scharf-wunderbar-waermend",
+  "title": "Peking-Suppe mit Hähnchen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 272 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 209,
+  "slug": "schnitzelpizza-vom-blech-saftig-herzhaft-ein-echter-partyklassiker",
+  "title": "Schnitzelpizza vom Blech",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [schnitzelpizza, blech] kommen in der Beschreibung nicht vor: \"Diese besondere Ofenpizza kommt ganz ohne klassischen Teig aus. Zarte Hähnchenschnitzel bilden die Basis und werden mit \""
+ },
+ {
+  "id": 209,
+  "slug": "schnitzelpizza-vom-blech-saftig-herzhaft-ein-echter-partyklassiker",
+  "title": "Schnitzelpizza vom Blech",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 209,
+  "slug": "schnitzelpizza-vom-blech-saftig-herzhaft-ein-echter-partyklassiker",
+  "title": "Schnitzelpizza vom Blech",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 209,
+  "slug": "schnitzelpizza-vom-blech-saftig-herzhaft-ein-echter-partyklassiker",
+  "title": "Schnitzelpizza vom Blech",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 68 Wörter."
+ },
+ {
+  "id": 209,
+  "slug": "schnitzelpizza-vom-blech-saftig-herzhaft-ein-echter-partyklassiker",
+  "title": "Schnitzelpizza vom Blech",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 273 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 210,
+  "slug": "brokkoli-parmesan-taler-knusprig-wuerzig-ein-gesunder-snack",
+  "title": "Brokkoli-Parmesan-Taler",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 210,
+  "slug": "brokkoli-parmesan-taler-knusprig-wuerzig-ein-gesunder-snack",
+  "title": "Brokkoli-Parmesan-Taler",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 210,
+  "slug": "brokkoli-parmesan-taler-knusprig-wuerzig-ein-gesunder-snack",
+  "title": "Brokkoli-Parmesan-Taler",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 290 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 211,
+  "slug": "gemuese-strudel-mit-kresse-b-chamel-knusprig-cremig-voller-fruehlingsaromen",
+  "title": "Gemüse-Strudel mit Kresse-Béchamel",
+  "severity": "low",
+  "type": "category-suspect",
+  "msg": "Zutaten wirken herzhaft, Kategorie ist Backen."
+ },
+ {
+  "id": 211,
+  "slug": "gemuese-strudel-mit-kresse-b-chamel-knusprig-cremig-voller-fruehlingsaromen",
+  "title": "Gemüse-Strudel mit Kresse-Béchamel",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 279 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 212,
+  "slug": "moussaka-wuerzig-herzhaft-ein-griechischer-klassiker",
+  "title": "Moussaka mit Kartoffeln und Auberginen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 327 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 213,
+  "slug": "huettenkaese-taler-mit-haferflocken-knusprig-saftig-ein-leichter-snack",
+  "title": "Hüttenkäse-Taler mit Haferflocken",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 213,
+  "slug": "huettenkaese-taler-mit-haferflocken-knusprig-saftig-ein-leichter-snack",
+  "title": "Hüttenkäse-Taler mit Haferflocken",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 284 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 214,
+  "slug": "polnische-pilzsuppe-cremig-herzhaft-pure-gemuetlichkeit-im-loeffel",
+  "title": "Polnische Pilzsuppe",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 214,
+  "slug": "polnische-pilzsuppe-cremig-herzhaft-pure-gemuetlichkeit-im-loeffel",
+  "title": "Polnische Pilzsuppe",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 245 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 215,
+  "slug": "blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "title": "Kühlschrankkuchen ohne Backen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (10 Minuten, 3 Stunden) ist länger als die Gesamtzeit (35 Min.)."
+ },
+ {
+  "id": 215,
+  "slug": "blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "title": "Kühlschrankkuchen ohne Backen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 215,
+  "slug": "blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "title": "Kühlschrankkuchen ohne Backen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 215,
+  "slug": "blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "title": "Kühlschrankkuchen ohne Backen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 243 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 216,
+  "slug": "huehner-mais-eintopf-aus-dem-schmortopf-cremig-herzhaft-pure-gemuetlichkeit",
+  "title": "Hühner-Mais-Eintopf aus dem Schmortopf",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 216,
+  "slug": "huehner-mais-eintopf-aus-dem-schmortopf-cremig-herzhaft-pure-gemuetlichkeit",
+  "title": "Hühner-Mais-Eintopf aus dem Schmortopf",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 244 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 217,
+  "slug": "curry-hack-pfanne-mit-nudeln-cremig-wuerzig-echtes-familienessen",
+  "title": "Curry-Hack-Pfanne mit Nudeln",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 259 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 219,
+  "slug": "apfel-haferflocken-kuchen-ohne-zucker-natuerlich-suess-herrlich-saftig",
+  "title": "Apfel-Haferflocken-Kuchen ohne Zucker",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Öl\", Zutatenliste nicht."
+ },
+ {
+  "id": 219,
+  "slug": "apfel-haferflocken-kuchen-ohne-zucker-natuerlich-suess-herrlich-saftig",
+  "title": "Apfel-Haferflocken-Kuchen ohne Zucker",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 306 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 220,
+  "slug": "fettverbrennende-gemuesesuppe-leicht-saettigend-voller-geschmack",
+  "title": "Kohlsuppe mit Gemüse",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 220,
+  "slug": "fettverbrennende-gemuesesuppe-leicht-saettigend-voller-geschmack",
+  "title": "Kohlsuppe mit Gemüse",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 304 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 221,
+  "slug": "rosenkohl-auflauf-mit-hackfleisch-cremig-herzhaft-selbst-muffel-werden-schwach",
+  "title": "Rosenkohl-Auflauf mit Hackfleisch",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 221,
+  "slug": "rosenkohl-auflauf-mit-hackfleisch-cremig-herzhaft-selbst-muffel-werden-schwach",
+  "title": "Rosenkohl-Auflauf mit Hackfleisch",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 221,
+  "slug": "rosenkohl-auflauf-mit-hackfleisch-cremig-herzhaft-selbst-muffel-werden-schwach",
+  "title": "Rosenkohl-Auflauf mit Hackfleisch",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 300 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 222,
+  "slug": "thunfisch-knoblauch-spaghetti-in-sahnesosse",
+  "title": "Thunfisch-Knoblauch-Spaghetti in Sahnesoße",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [thunfisch, knoblauch, spaghetti, sahnesoß] kommen in der Beschreibung nicht vor: \"Ein einfaches, sättigendes Pastagericht mit wenigen Zutaten – perfekt für die schnelle Küche.\""
+ },
+ {
+  "id": 223,
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "title": "Orangen-Schmandkuchen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (3 Stunden) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 223,
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "title": "Orangen-Schmandkuchen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 223,
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "title": "Orangen-Schmandkuchen",
+  "severity": "medium",
+  "type": "cooktime-zero",
+  "msg": "Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten."
+ },
+ {
+  "id": 223,
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "title": "Orangen-Schmandkuchen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 62 Wörter."
+ },
+ {
+  "id": 223,
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "title": "Orangen-Schmandkuchen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 272 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 224,
+  "slug": "makkaroni-mit-jagdwurst-wie-frueher-herzhaft-schnell-echtes-ddr-feeling",
+  "title": "Makkaroni mit Jagdwurst nach DDR-Art",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 224,
+  "slug": "makkaroni-mit-jagdwurst-wie-frueher-herzhaft-schnell-echtes-ddr-feeling",
+  "title": "Makkaroni mit Jagdwurst nach DDR-Art",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 313 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 225,
+  "slug": "leber-mit-aepfeln-und-zwiebeln",
+  "title": "Gebratene Leber mit Äpfeln und Zwiebeln – zart aus der Pfanne",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 61 Wörter."
+ },
+ {
+  "id": 226,
+  "slug": "spekulatiuskuchen-ohne-backen",
+  "title": "Spekulatiuskuchen ohne Backen mit Frischkäsecreme",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 226,
+  "slug": "spekulatiuskuchen-ohne-backen",
+  "title": "Spekulatiuskuchen ohne Backen mit Frischkäsecreme",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 227,
+  "slug": "soljanka-mit-gulasch-und-wuerstchen",
+  "title": "Soljanka mit Gulasch und Würstchen – deftiger Eintopf",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 229,
+  "slug": "kiesgrubenkuchen-mit-mandarinen-und-schokolade",
+  "title": "Kiesgrubenkuchen mit Mandarinen und Schokoladenguss",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Schokolade\", Zutatenliste nicht."
+ },
+ {
+  "id": 230,
+  "slug": "bananentorte-mit-puddingcreme",
+  "title": "Bananentorte mit Puddingcreme auf Mürbeteig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 61 Wörter."
+ },
+ {
+  "id": 231,
+  "slug": "fladenbrot-mit-sesam-und-mehlglasur",
+  "title": "Fladenbrot mit Sesam und Mehlglasur",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 231,
+  "slug": "fladenbrot-mit-sesam-und-mehlglasur",
+  "title": "Fladenbrot mit Sesam und Mehlglasur",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 204 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 232,
+  "slug": "knoblauchcreme-ohne-ei-mit-milch",
+  "title": "Knoblauchcreme ohne Ei",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Vorspeisen."
+ },
+ {
+  "id": 233,
+  "slug": "schokokeks-kuchen-ohne-backen-mit-selbstgemachter-vanillecreme",
+  "title": "Schokokeks-Kuchen ohne Backen mit selbstgemachter Vanillecreme",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 234,
+  "slug": "mini-pizzen-in-herzform-ohne-hefe",
+  "title": "Mini-Pizzen in Herzform ohne Hefe",
+  "severity": "medium",
+  "type": "description-foreign-dish",
+  "msg": "Beschreibung nennt \"pizza\", das weder im Titel noch in Zutaten/Schritten vorkommt."
+ },
+ {
+  "id": 234,
+  "slug": "mini-pizzen-in-herzform-ohne-hefe",
+  "title": "Mini-Pizzen in Herzform ohne Hefe",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 234,
+  "slug": "mini-pizzen-in-herzform-ohne-hefe",
+  "title": "Mini-Pizzen in Herzform ohne Hefe",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 81 Wörter."
+ },
+ {
+  "id": 234,
+  "slug": "mini-pizzen-in-herzform-ohne-hefe",
+  "title": "Mini-Pizzen in Herzform ohne Hefe",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 202 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 235,
+  "slug": "angel-pie-ohne-backen-mit-ricotta-und-kokos",
+  "title": "Angel Pie ohne Backen mit Ricotta und Kokos",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (3–4 Stunden) ist länger als die Gesamtzeit (20 Min.)."
+ },
+ {
+  "id": 235,
+  "slug": "angel-pie-ohne-backen-mit-ricotta-und-kokos",
+  "title": "Angel Pie ohne Backen mit Ricotta und Kokos",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 204 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 236,
+  "slug": "apfelkuchen-ohne-butter-mit-sahne-und-schokotropfen",
+  "title": "Apfelkuchen ohne Butter – saftig mit Sahne und Schokotropfen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 237,
+  "slug": "kartoffel-roesti-mit-kraeutern-und-fruehlingszwiebeln",
+  "title": "Kartoffel-Rösti mit Kräutern und Frühlingszwiebeln",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 207 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 238,
+  "slug": "chili-con-carne-mit-rinderhack-bohnen-und-mais",
+  "title": "Chili con Carne mit Rinderhack, Bohnen und Mais",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 239,
+  "slug": "schokotorte-mit-mascarpone-creme-und-ganache",
+  "title": "Schokotorte mit Mascarpone-Creme und Ganache",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 239,
+  "slug": "schokotorte-mit-mascarpone-creme-und-ganache",
+  "title": "Schokotorte mit Mascarpone-Creme und Ganache",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 78 Wörter."
+ },
+ {
+  "id": 240,
+  "slug": "bauernbrot-mit-roggen-und-weizenmehl-und-brotgewuerz",
+  "title": "Bauernbrot mit Roggen- und Weizenmehl und Brotgewürz",
+  "severity": "medium",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeiten im Text (60 Minuten, 25 Minuten) ≈ 85 Min., Gesamtzeit 75 Min."
+ },
+ {
+  "id": 240,
+  "slug": "bauernbrot-mit-roggen-und-weizenmehl-und-brotgewuerz",
+  "title": "Bauernbrot mit Roggen- und Weizenmehl und Brotgewürz",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 74 Wörter."
+ },
+ {
+  "id": 241,
+  "slug": "flaedlesuppe-mit-pfannkuchenstreifen-und-gemuese",
+  "title": "Flädlesuppe mit Pfannkuchenstreifen und Gemüse",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Suppen."
+ },
+ {
+  "id": 242,
+  "slug": "berliner-pfannkuchen-mit-erdbeermarmelade",
+  "title": "Berliner Pfannkuchen mit Erdbeermarmelade",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 85 Wörter."
+ },
+ {
+  "id": 242,
+  "slug": "berliner-pfannkuchen-mit-erdbeermarmelade",
+  "title": "Berliner Pfannkuchen mit Erdbeermarmelade",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 205 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 244,
+  "slug": "eierlikoer-tiramisu-mit-mascarpone",
+  "title": "Eierlikör-Tiramisu mit Mascarpone",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.)."
+ },
+ {
+  "id": 244,
+  "slug": "eierlikoer-tiramisu-mit-mascarpone",
+  "title": "Eierlikör-Tiramisu mit Mascarpone",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 244,
+  "slug": "eierlikoer-tiramisu-mit-mascarpone",
+  "title": "Eierlikör-Tiramisu mit Mascarpone",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 77 Wörter."
+ },
+ {
+  "id": 244,
+  "slug": "eierlikoer-tiramisu-mit-mascarpone",
+  "title": "Eierlikör-Tiramisu mit Mascarpone",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 207 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 245,
+  "slug": "bratkartoffeln-mit-wuerstchen-und-spiegelei",
+  "title": "Bratkartoffeln mit Würstchen und Spiegelei",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 62 Wörter."
+ },
+ {
+  "id": 247,
+  "slug": "geflochtenes-briochebrot-aus-fuenf-straengen",
+  "title": "Geflochtenes Briochebrot aus fünf Strängen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (5 Minuten, 4 Minuten, 8 Stunden, 3 Tage, 30–60 Minuten) ist länger als die Gesamtzeit (80 Min.)."
+ },
+ {
+  "id": 247,
+  "slug": "geflochtenes-briochebrot-aus-fuenf-straengen",
+  "title": "Geflochtenes Briochebrot aus fünf Strängen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 247,
+  "slug": "geflochtenes-briochebrot-aus-fuenf-straengen",
+  "title": "Geflochtenes Briochebrot aus fünf Strängen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 89 Wörter."
+ },
+ {
+  "id": 248,
+  "slug": "kartoffelsuppe-mit-lauch-speck-und-wuerstchen",
+  "title": "Kartoffelsuppe mit Lauch, Speck und Würstchen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 61 Wörter."
+ },
+ {
+  "id": 249,
+  "slug": "hackfleisch-pizzarolle-aus-dem-ofen",
+  "title": "Hackfleisch-Pizzarolle aus dem Ofen",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 249,
+  "slug": "hackfleisch-pizzarolle-aus-dem-ofen",
+  "title": "Hackfleisch-Pizzarolle aus dem Ofen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 272 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 250,
+  "slug": "knuspriger-blumenkohl-aus-dem-ofen-mit-kaesepanade",
+  "title": "Knuspriger Blumenkohl aus dem Ofen mit Käsepanade",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 75 Wörter."
+ },
+ {
+  "id": 250,
+  "slug": "knuspriger-blumenkohl-aus-dem-ofen-mit-kaesepanade",
+  "title": "Knuspriger Blumenkohl aus dem Ofen mit Käsepanade",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 241 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 251,
+  "slug": "schokowolke-mit-mascarpone-und-quark",
+  "title": "Luftige Schokowolke mit Mascarpone und Nutella",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (1 bis 2 Stunden) ist länger als die Gesamtzeit (15 Min.)."
+ },
+ {
+  "id": 251,
+  "slug": "schokowolke-mit-mascarpone-und-quark",
+  "title": "Luftige Schokowolke mit Mascarpone und Nutella",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 203 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 252,
+  "slug": "saftiger-nusskuchen-mit-haselnussglasur",
+  "title": "Saftiger Nusskuchen mit Haselnussglasur",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 252,
+  "slug": "saftiger-nusskuchen-mit-haselnussglasur",
+  "title": "Saftiger Nusskuchen mit Haselnussglasur",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 233 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 253,
+  "slug": "kartoffel-mozzarella-sticks-aus-dem-ofen",
+  "title": "Kartoffel-Mozzarella-Sticks aus dem Ofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 62 Wörter."
+ },
+ {
+  "id": 253,
+  "slug": "kartoffel-mozzarella-sticks-aus-dem-ofen",
+  "title": "Kartoffel-Mozzarella-Sticks aus dem Ofen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 256 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 254,
+  "slug": "hausgemachter-big-burger-mit-cheddar-und-burger-sauce",
+  "title": "Hausgemachter Big Burger mit Cheddar und Burger-Sauce",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 254,
+  "slug": "hausgemachter-big-burger-mit-cheddar-und-burger-sauce",
+  "title": "Hausgemachter Big Burger mit Cheddar und Burger-Sauce",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 254,
+  "slug": "hausgemachter-big-burger-mit-cheddar-und-burger-sauce",
+  "title": "Hausgemachter Big Burger mit Cheddar und Burger-Sauce",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 253 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 255,
+  "slug": "mandarinen-biskuitrolle-mit-quark-sahne-creme",
+  "title": "Mandarinen-Biskuitrolle mit Quark-Sahne-Creme",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 79 Wörter."
+ },
+ {
+  "id": 255,
+  "slug": "mandarinen-biskuitrolle-mit-quark-sahne-creme",
+  "title": "Mandarinen-Biskuitrolle mit Quark-Sahne-Creme",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 270 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 256,
+  "slug": "streuselbroetchen-mit-vanillepudding-fuellung",
+  "title": "Streuselbrötchen mit Vanillepudding-Füllung",
+  "severity": "medium",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeiten im Text (60 Minuten, 15 Minuten, 18–22 Minuten) ≈ 97 Min., Gesamtzeit 60 Min."
+ },
+ {
+  "id": 256,
+  "slug": "streuselbroetchen-mit-vanillepudding-fuellung",
+  "title": "Streuselbrötchen mit Vanillepudding-Füllung",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 85 Wörter."
+ },
+ {
+  "id": 256,
+  "slug": "streuselbroetchen-mit-vanillepudding-fuellung",
+  "title": "Streuselbrötchen mit Vanillepudding-Füllung",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 221 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 257,
+  "slug": "stollenkonfekt-mit-quark",
+  "title": "Saftiges Stollenkonfekt mit Quark",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 233 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 258,
+  "slug": "schaschlik-wie-vom-imbiss",
+  "title": "Saftiges Schaschlik wie vom Imbiss",
+  "severity": "medium",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeiten im Text (1–2 Stunden, 20–30 Minuten) ≈ 150 Min., Gesamtzeit 135 Min."
+ },
+ {
+  "id": 258,
+  "slug": "schaschlik-wie-vom-imbiss",
+  "title": "Saftiges Schaschlik wie vom Imbiss",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 258,
+  "slug": "schaschlik-wie-vom-imbiss",
+  "title": "Saftiges Schaschlik wie vom Imbiss",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 91 Wörter."
+ },
+ {
+  "id": 258,
+  "slug": "schaschlik-wie-vom-imbiss",
+  "title": "Saftiges Schaschlik wie vom Imbiss",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 209 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 259,
+  "slug": "mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "title": "Mohnkuchen mit Vanillecreme und Schokoglasur",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (30 Minuten, 3 Stunden) ist länger als die Gesamtzeit (75 Min.)."
+ },
+ {
+  "id": 259,
+  "slug": "mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "title": "Mohnkuchen mit Vanillecreme und Schokoglasur",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 259,
+  "slug": "mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "title": "Mohnkuchen mit Vanillecreme und Schokoglasur",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 84 Wörter."
+ },
+ {
+  "id": 260,
+  "slug": "leberkaese-aus-dem-backofen",
+  "title": "Hausgemachter Leberkäse aus dem Backofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 92 Wörter."
+ },
+ {
+  "id": 260,
+  "slug": "leberkaese-aus-dem-backofen",
+  "title": "Hausgemachter Leberkäse aus dem Backofen",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 226 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 261,
+  "slug": "klassischer-fleischsalat",
+  "title": "Klassischer Fleischsalat wie vom Metzger",
+  "severity": "high",
+  "type": "title-description-mismatch",
+  "msg": "Titel-Schlüsselwörter [fleischsalat, metzg] kommen in der Beschreibung nicht vor: \"Fleischwurststreifen, knackige Gewürzgurken und ein cremiges Senf-Mayonnaise-Dressing: Der Klassiker ist in 15 Minuten z\""
+ },
+ {
+  "id": 261,
+  "slug": "klassischer-fleischsalat",
+  "title": "Klassischer Fleischsalat wie vom Metzger",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Salate."
+ },
+ {
+  "id": 263,
+  "slug": "schinken-kaese-kroketten-aus-dem-airfryer",
+  "title": "Schinken-Käse-Kroketten aus dem Airfryer",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (3 Stunden, 15–20 Minuten) ist länger als die Gesamtzeit (59 Min.)."
+ },
+ {
+  "id": 263,
+  "slug": "schinken-kaese-kroketten-aus-dem-airfryer",
+  "title": "Schinken-Käse-Kroketten aus dem Airfryer",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 263,
+  "slug": "schinken-kaese-kroketten-aus-dem-airfryer",
+  "title": "Schinken-Käse-Kroketten aus dem Airfryer",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 263,
+  "slug": "schinken-kaese-kroketten-aus-dem-airfryer",
+  "title": "Schinken-Käse-Kroketten aus dem Airfryer",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 272 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 264,
+  "slug": "klassischer-bohnensalat",
+  "title": "Klassischer Bohnensalat mit Zwiebeln und Essig-Öl-Dressing",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 265,
+  "slug": "baguette-selber-backen-ohne-knetmaschine",
+  "title": "Baguette selber backen ohne Knetmaschine",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Butter\", Zutatenliste nicht."
+ },
+ {
+  "id": 265,
+  "slug": "baguette-selber-backen-ohne-knetmaschine",
+  "title": "Baguette selber backen ohne Knetmaschine",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 265,
+  "slug": "baguette-selber-backen-ohne-knetmaschine",
+  "title": "Baguette selber backen ohne Knetmaschine",
+  "severity": "medium",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeiten im Text (60 Minuten, 30 Minuten) ≈ 90 Min., Gesamtzeit 60 Min."
+ },
+ {
+  "id": 265,
+  "slug": "baguette-selber-backen-ohne-knetmaschine",
+  "title": "Baguette selber backen ohne Knetmaschine",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 266,
+  "slug": "knoblauch-kraeuter-kaesebrot-ohne-hefe",
+  "title": "Knoblauch-Kräuter-Käsebrot ohne Hefe",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Frischkäse\", Zutatenliste nicht."
+ },
+ {
+  "id": 267,
+  "slug": "rouladentopf-mit-zwiebeln-und-speck",
+  "title": "Herzhafter Rouladentopf mit Zwiebeln und Speck",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 65 Wörter."
+ },
+ {
+  "id": 268,
+  "slug": "bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "title": "Bananenschnitten mit Vanillecreme und Schokoglasur",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (1–2 Stunden) ist länger als die Gesamtzeit (70 Min.)."
+ },
+ {
+  "id": 268,
+  "slug": "bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "title": "Bananenschnitten mit Vanillecreme und Schokoglasur",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 268,
+  "slug": "bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "title": "Bananenschnitten mit Vanillecreme und Schokoglasur",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 269,
+  "slug": "cremiger-blumenkohl-schinken-salat",
+  "title": "Cremiger Blumenkohl-Schinken-Salat",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (30–60 Minuten) ist länger als die Gesamtzeit (35 Min.)."
+ },
+ {
+  "id": 269,
+  "slug": "cremiger-blumenkohl-schinken-salat",
+  "title": "Cremiger Blumenkohl-Schinken-Salat",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 71 Wörter."
+ },
+ {
+  "id": 270,
+  "slug": "quark-mohnkuchen-vom-blech-mit-zitronenguss",
+  "title": "Quark-Mohnkuchen vom Blech mit Zitronenguss",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 66 Wörter."
+ },
+ {
+  "id": 272,
+  "slug": "franzoesischer-zwiebelhackbraten-mit-kaese",
+  "title": "Französischer Zwiebelhackbraten mit Käse überbacken",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 273,
+  "slug": "luftiges-zitronen-quarkdessert-ohne-backen",
+  "title": "Luftiges Zitronen-Quarkdessert ohne Backen",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (30–60 Minuten) ist länger als die Gesamtzeit (45 Min.)."
+ },
+ {
+  "id": 275,
+  "slug": "saftiger-mandarinen-quarkkuchen-ohne-boden",
+  "title": "Saftiger Mandarinen-Quarkkuchen ohne Boden",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 275,
+  "slug": "saftiger-mandarinen-quarkkuchen-ohne-boden",
+  "title": "Saftiger Mandarinen-Quarkkuchen ohne Boden",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 276,
+  "slug": "schnelle-sandwich-lasagne-mit-schinken-und-mozzarella",
+  "title": "Schnelle Sandwich-Lasagne mit Schinken und Mozzarella",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 279,
+  "slug": "apfel-pudding-schnitten-mit-blaetterteig",
+  "title": "Apfel-Pudding-Schnitten mit Blätterteig",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 78 Wörter."
+ },
+ {
+  "id": 280,
+  "slug": "haehnchenpfanne-in-cremiger-honig-senf-sosse",
+  "title": "Hähnchenpfanne in cremiger Honig-Senf-Soße",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 76 Wörter."
+ },
+ {
+  "id": 281,
+  "slug": "kokos-schoko-pralinen-mit-joghurt",
+  "title": "Kokos-Schoko-Pralinen mit Joghurt",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (1–2 Stunden, 20–30 Minuten) ist länger als die Gesamtzeit (25 Min.)."
+ },
+ {
+  "id": 282,
+  "slug": "kaese-lauch-pasta-mit-hackfleisch",
+  "title": "Käse-Lauch-Pasta mit Hackfleisch",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 282,
+  "slug": "kaese-lauch-pasta-mit-hackfleisch",
+  "title": "Käse-Lauch-Pasta mit Hackfleisch",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 70 Wörter."
+ },
+ {
+  "id": 283,
+  "slug": "donauwellen-muffins-mit-vanillecreme",
+  "title": "Donauwellen-Muffins mit Vanillecreme",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 73 Wörter."
+ },
+ {
+  "id": 284,
+  "slug": "eggs-benedict-mit-sauce-hollandaise",
+  "title": "Eggs Benedict mit Sauce Hollandaise",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 285,
+  "slug": "apfelringe-im-quarkteig-aus-der-pfanne",
+  "title": "Apfelringe im Quarkteig aus der Pfanne",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 69 Wörter."
+ },
+ {
+  "id": 286,
+  "slug": "schoko-crepe-torte-mit-pfirsichen-und-kirschen",
+  "title": "Schoko-Crêpe-Torte mit Pfirsichen und Kirschen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 286,
+  "slug": "schoko-crepe-torte-mit-pfirsichen-und-kirschen",
+  "title": "Schoko-Crêpe-Torte mit Pfirsichen und Kirschen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 98 Wörter."
+ },
+ {
+  "id": 287,
+  "slug": "honig-knoblauch-rippchen-aus-dem-ofen",
+  "title": "Honig-Knoblauch-Rippchen aus dem Ofen",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 287,
+  "slug": "honig-knoblauch-rippchen-aus-dem-ofen",
+  "title": "Honig-Knoblauch-Rippchen aus dem Ofen",
+  "severity": "medium",
+  "type": "story-short",
+  "msg": "Wissenswertes nur 91 Wörter."
+ },
+ {
+  "id": 288,
+  "slug": "toast-mozzarella-auflauf-mit-tomaten-und-schinken",
+  "title": "Toast-Mozzarella-Auflauf mit Tomaten und Schinken",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 289,
+  "slug": "tiramisu-pralinen-mit-mascarpone-und-espresso",
+  "title": "Tiramisu-Pralinen mit Mascarpone und Espresso",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Schokolade\", Zutatenliste nicht."
+ },
+ {
+  "id": 290,
+  "slug": "wildschweingulasch-in-rotwein-und-buttermilch",
+  "title": "Wildschweingulasch in Rotwein und Buttermilch",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (24 bis 48 Stunden) ist länger als die Gesamtzeit (190 Min.)."
+ },
+ {
+  "id": 293,
+  "slug": "kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "title": "Käse-Sahne-Schnitten mit Mandarinen und Waffeln",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (3 Stunden) ist länger als die Gesamtzeit (40 Min.)."
+ },
+ {
+  "id": 293,
+  "slug": "kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "title": "Käse-Sahne-Schnitten mit Mandarinen und Waffeln",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 293,
+  "slug": "kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "title": "Käse-Sahne-Schnitten mit Mandarinen und Waffeln",
+  "severity": "medium",
+  "type": "cooktime-zero",
+  "msg": "Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten."
+ },
+ {
+  "id": 296,
+  "slug": "tuerkische-fake-manti-mit-hackfleisch",
+  "title": "Türkische Fake Mantı mit Hackfleisch und Knoblauchjoghurt",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 297,
+  "slug": "iss-mich-doof-kuchen-mit-griessboden",
+  "title": "Iss-mich-doof-Kuchen mit Grießboden, Vanillecreme und Schokolade",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 297,
+  "slug": "iss-mich-doof-kuchen-mit-griessboden",
+  "title": "Iss-mich-doof-Kuchen mit Grießboden, Vanillecreme und Schokolade",
+  "severity": "medium",
+  "type": "cooktime-zero",
+  "msg": "Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten."
+ },
+ {
+  "id": 299,
+  "slug": "hackrouladen-schwarzwaelder-art-in-jaegersosse",
+  "title": "Hackrouladen Schwarzwälder Art in cremiger Jägersoße",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 300,
+  "slug": "bratapfel-im-blaetterteigmantel",
+  "title": "Knusprige Bratäpfel im Blätterteigmantel",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 213 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 304,
+  "slug": "gefuellte-zucchini-mit-champignons-und-kaese",
+  "title": "Gefüllte Zucchini mit Champignons, Paprika und Käse überbacken",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 215 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 305,
+  "slug": "klassischer-wurstsalat-mit-senfdressing",
+  "title": "Klassischer Wurstsalat mit Gewürzgurken und Senfdressing",
+  "severity": "medium",
+  "type": "step-ingredient-missing",
+  "msg": "Schritte erwähnen \"Käse\", Zutatenliste nicht."
+ },
+ {
+  "id": 305,
+  "slug": "klassischer-wurstsalat-mit-senfdressing",
+  "title": "Klassischer Wurstsalat mit Gewürzgurken und Senfdressing",
+  "severity": "high",
+  "type": "time-wait-not-in-total",
+  "msg": "Wartezeit im Text (20 bis 30 Minuten) ist länger als die Gesamtzeit (20 Min.)."
+ },
+ {
+  "id": 305,
+  "slug": "klassischer-wurstsalat-mit-senfdressing",
+  "title": "Klassischer Wurstsalat mit Gewürzgurken und Senfdressing",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 212 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 308,
+  "slug": "chinesisches-rindfleisch-mit-zwiebeln-und-sojasosse",
+  "title": "Chinesisches Rindfleisch mit Zwiebeln und Sojasoße wie im Restaurant",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 309,
+  "slug": "apfel-zimt-nuss-kuchen-nach-omas-rezept",
+  "title": "Saftiger Apfel-Zimt-Nuss-Kuchen nach Omas Rezept",
+  "severity": "medium",
+  "type": "time-overnight",
+  "msg": "Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht."
+ },
+ {
+  "id": 310,
+  "slug": "bauerntopf-mit-hackfleisch-kartoffeln-und-paprika",
+  "title": "Deftiger Bauerntopf mit Hackfleisch, Kartoffeln und Paprika",
+  "severity": "medium",
+  "type": "category-suspect",
+  "msg": "Titel wirkt süß, Kategorie ist Hauptgerichte."
+ },
+ {
+  "id": 310,
+  "slug": "bauerntopf-mit-hackfleisch-kartoffeln-und-paprika",
+  "title": "Deftiger Bauerntopf mit Hackfleisch, Kartoffeln und Paprika",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 216 Zeichen (Meta-Description ideal 80–160)."
+ },
+ {
+  "id": 311,
+  "slug": "thai-kokossuppe-mit-gemuese-und-rotem-curry",
+  "title": "Cremige Thai-Kokossuppe mit Gemüse, rotem Curry und Limette",
+  "severity": "low",
+  "type": "description-length",
+  "msg": "Beschreibung 211 Zeichen (Meta-Description ideal 80–160)."
+ }
+]

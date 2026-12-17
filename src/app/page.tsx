@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { prisma } from "@/lib/prisma";
-import { formatMinutes } from "@/lib/utils";
 import NavBar from "@/components/NavBar";
+import RecipeCard from "@/components/RecipeCard";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
 import ImageNote from "@/components/ImageNote";
+import { isQuick, seasonalPicks, type HomeRecipe } from "@/lib/home";
 
-export const revalidate = 60;
+export const revalidate = 600;
 
 export const metadata: Metadata = {
   title: "Goldene Rezepte für jeden Tag",
@@ -37,64 +38,66 @@ export const metadata: Metadata = {
   },
 };
 
-const CATEGORIES = ["Alle", "Hauptgerichte", "Vorspeisen", "Desserts", "Suppen", "Salate", "Backen"];
+const CATEGORIES = ["Hauptgerichte", "Vorspeisen", "Desserts", "Suppen", "Salate", "Backen"];
+const CAT_ICON: Record<string, string> = { Hauptgerichte: "🥩", Vorspeisen: "🥗", Desserts: "🍰", Suppen: "🍲", Salate: "🥬", Backen: "🥐" };
+
+function Section({ title, subtitle, href, linkLabel, children, alt }: { title: string; subtitle?: string; href?: string; linkLabel?: string; children: React.ReactNode; alt?: boolean }) {
+  return (
+    <section className={alt ? "home-section home-section-alt" : "home-section"}>
+      <div className="container">
+        <div className="home-section-head">
+          <div>
+            <h2 className="section-title">{title}</h2>
+            {subtitle && <p className="section-subtitle">{subtitle}</p>}
+          </div>
+          {href && <Link href={href} className="home-section-link">{linkLabel ?? "Alle ansehen"} →</Link>}
+        </div>
+        {children}
+      </div>
+    </section>
+  );
+}
 
 export default async function HomePage() {
-  const recipes = await prisma.recipe.findMany({
+  const all = (await prisma.recipe.findMany({
     where: { published: true },
     orderBy: { createdAt: "desc" },
-    take: 8,
-  });
+    select: { id: true, slug: true, title: true, description: true, category: true, prepTime: true, cookTime: true, imageUrl: true, views: true, steps: true },
+  })) as HomeRecipe[];
+
+  const popular = [...all].sort((a, b) => b.views - a.views).slice(0, 4);
+  const quick = all.filter(isQuick).slice(0, 4);
+  const seasonal = seasonalPicks(all);
+  const newest = all.slice(0, 8);
+
+  const readerPhotos = await prisma.readerPhoto
+    .findMany({ where: { status: "approved" }, orderBy: { createdAt: "desc" }, take: 6 })
+    .catch(() => []);
+  const photoRecipes = readerPhotos.length
+    ? await prisma.recipe.findMany({ where: { id: { in: readerPhotos.map((p) => p.recipeId) }, published: true }, select: { id: true, slug: true, title: true } })
+    : [];
+  const photoRecipeById = new Map(photoRecipes.map((r) => [r.id, r]));
 
   return (
     <>
       <NavBar />
 
-      <section className="hero">
+      <header className="hero hero-compact">
         <h1>Goldene <em>Rezepte</em> für jeden Tag</h1>
-        <p>Schnell, einfach und zum Verlieben – Rezepte, die wirklich gelingen.</p>
-        <Link href="/rezepte" className="btn btn-primary">Jetzt kochen →</Link>
-      </section>
+        <p>{all.length} Rezepte mit genauen Mengen, Zeiten und Tipps – damit sie dir sicher gelingen.</p>
+        <form action="/rezepte" method="get" className="hero-search" role="search">
+          <label htmlFor="home-search" className="sr-only">Rezept suchen</label>
+          <input id="home-search" type="search" name="suche" placeholder="Rezept suchen, z. B. Apfelkuchen" autoComplete="off" />
+          <button type="submit" className="btn btn-primary">Suchen</button>
+        </form>
+      </header>
 
-      {/* Intro */}
-      <div className="container section" style={{ maxWidth: "760px", paddingTop: "3rem", paddingBottom: "3rem", textAlign: "center" }}>
-        <h2 className="section-title">Hallo, ich bin Seyhan!</h2>
-        <p style={{ fontFamily: "system-ui, sans-serif", color: "var(--muted)", lineHeight: 1.85, marginTop: "1.25rem", fontSize: "1rem" }}>
-          Kochen habe ich bei meiner Mutter gelernt, die deutsche Hausmannskost später für mich
-          entdeckt. Hier sammle ich alltagstaugliche Rezepte – von Aufläufen und Suppen bis zu Kuchen
-          und Desserts – mit genauen Mengen, Zeiten und Tipps, damit sie dir sicher gelingen.
-        </p>
-        <Link href="/ueber-uns" style={{ display: "inline-block", marginTop: "1rem", color: "var(--gold)", fontFamily: "system-ui, sans-serif" }}>
-          Mehr über mich →
-        </Link>
-      </div>
-
-      {/* Kategorien Section */}
-      <div style={{ background: "var(--bg2)", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
-        <div className="container section" style={{ paddingTop: "3rem", paddingBottom: "3rem" }}>
-          <h2 className="section-title">Kategorien</h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(130px, 1fr))", gap: "1rem", marginTop: "1.5rem" }}>
-            {CATEGORIES.slice(1).map((c) => (
-              <Link
-                key={c}
-                href={`/rezepte?kategorie=${encodeURIComponent(c)}`}
-                style={{
-                  background: "var(--card)",
-                  border: "1px solid var(--border)",
-                  borderRadius: "var(--radius)",
-                  padding: "1.25rem 1rem",
-                  textAlign: "center",
-                  fontFamily: "system-ui, sans-serif",
-                  fontSize: "0.9rem",
-                  color: "var(--muted)",
-                  transition: "all 0.2s",
-                  display: "block",
-                }}
-                className="cat-link"
-              >
-                <div style={{ fontSize: "1.75rem", marginBottom: "0.5rem" }}>
-                  {c === "Hauptgerichte" ? "🥩" : c === "Vorspeisen" ? "🥗" : c === "Desserts" ? "🍰" : c === "Suppen" ? "🍲" : c === "Salate" ? "🥬" : "🥐"}
-                </div>
+      <div className="home-categories">
+        <div className="container">
+          <div className="home-cat-grid">
+            {CATEGORIES.map((c) => (
+              <Link key={c} href={`/rezepte?kategorie=${encodeURIComponent(c)}`} className="home-cat">
+                <span aria-hidden="true">{CAT_ICON[c]}</span>
                 {c}
               </Link>
             ))}
@@ -102,50 +105,66 @@ export default async function HomePage() {
         </div>
       </div>
 
-      <div className="container section">
-        <h2 className="section-title">Neueste Rezepte</h2>
-        <p className="section-subtitle">Frisch hinzugefügt aus meiner Sammlung</p>
+      <Section title="Beliebte Rezepte" subtitle="Die am häufigsten aufgerufenen Rezepte" href="/rezepte" linkLabel="Alle Rezepte">
+        <div className="recipes-grid">{popular.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
+      </Section>
 
-        {recipes.length === 0 ? (
-          <div className="empty-state">
-            <div className="empty-icon">🍽️</div>
-            <h3>Noch keine Rezepte vorhanden</h3>
-            <p>
-              <Link href="/admin" style={{ color: "var(--gold)" }}>Jetzt Rezepte hinzufügen →</Link>
-            </p>
-          </div>
-        ) : (
-          <div className="recipes-grid">
-            {recipes.map((r) => (
-              <Link href={`/rezepte/${r.slug}`} key={r.id}>
-                <div className="recipe-card">
-                  <div className="recipe-card-img">
-                    {r.imageUrl ? (
-                      <Image src={r.imageUrl} alt={r.title} fill sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw" style={{ objectFit: "cover" }} />
-                    ) : "🍽️"}
-                  </div>
-                  <div className="recipe-card-body">
-                    <div className="recipe-card-category">{r.category}</div>
-                    <div className="recipe-card-title">{r.title}</div>
-                    <div className="recipe-card-desc">{r.description}</div>
-                    {r.prepTime + r.cookTime > 0 && (
-                      <div className="recipe-meta">
-                        <span>⏱ {formatMinutes(r.prepTime + r.cookTime)}</span>
-                      </div>
-                    )}
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        )}
+      {quick.length >= 3 && (
+        <Section title="Schnelle Rezepte" subtitle="In maximal 30 Minuten fertig, ohne lange Wartezeit" alt>
+          <div className="recipes-grid">{quick.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
+        </Section>
+      )}
 
-        {recipes.length > 0 && (
-          <div style={{ textAlign: "center", marginTop: "3rem" }}>
-            <Link href="/rezepte" className="btn btn-outline">Alle Rezepte anzeigen</Link>
+      {seasonal && (
+        <Section title="Saisonale Rezepte" subtitle={`Passend zur Jahreszeit: ${seasonal.label}`}>
+          <div className="recipes-grid">{seasonal.items.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
+        </Section>
+      )}
+
+      <Section title="Neueste Rezepte" subtitle="Frisch hinzugefügt" href="/rezepte" linkLabel="Alle Rezepte" alt>
+        <div className="recipes-grid">{newest.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
+      </Section>
+
+      <Section title="Wochenplan" subtitle="Sieben Abendessen für die Woche – jede Woche neu zusammengestellt" href="/wochenplan" linkLabel="Zum Wochenplan">
+        <p className="home-teaser">Von Montag bis Sonntag ein Vorschlag aus meiner Sammlung, mit Zubereitungszeit und direktem Link zum Rezept.</p>
+      </Section>
+
+      <Section title="Küchenwissen" subtitle="Grundlagen, die beim Kochen und Backen helfen" href="/kuechenwissen" linkLabel="Zum Küchenwissen" alt>
+        <p className="home-teaser">Mehlsorten, Backpulver oder Natron, Hefe umrechnen, Temperaturen und Maße: kurz und verständlich erklärt.</p>
+      </Section>
+
+      <Section title="Über mich">
+        <div className="home-about">
+          <p>
+            Ich bin Seyhan. Kochen habe ich bei meiner Mutter gelernt, die deutsche Hausmannskost später für mich
+            entdeckt. Hier sammle ich alltagstaugliche Rezepte – von Aufläufen und Suppen bis zu Kuchen und
+            Desserts – mit genauen Mengen, Zeiten und Tipps, damit sie dir sicher gelingen.
+          </p>
+          <Link href="/ueber-uns" className="btn btn-outline">Mehr über mich</Link>
+        </div>
+      </Section>
+
+      {readerPhotos.length > 0 && (
+        <Section title="Leserfotos" subtitle="Nachgekocht von Besucherinnen und Besuchern dieser Seite" alt>
+          <div className="reader-photo-grid">
+            {readerPhotos.map((p) => {
+              const r = photoRecipeById.get(p.recipeId);
+              if (!r) return null;
+              return (
+                <figure key={p.id}>
+                  <Link href={`/rezepte/${r.slug}`}>
+                    <Image src={p.url} alt={`Nachgekocht${p.name ? ` von ${p.name}` : ""}: ${r.title}`} width={400} height={300} style={{ width: "100%", height: "auto" }} loading="lazy" />
+                  </Link>
+                  <figcaption>
+                    <strong>{p.name ?? "Ein Leser"}</strong>
+                    <span><Link href={`/rezepte/${r.slug}`}>{r.title}</Link></span>
+                  </figcaption>
+                </figure>
+              );
+            })}
           </div>
-        )}
-      </div>
+        </Section>
+      )}
 
       <footer>
         <div className="footer-grid">
@@ -156,7 +175,7 @@ export default async function HomePage() {
           <div>
             <div className="footer-title">Kategorien</div>
             <ul className="footer-links">
-              {CATEGORIES.slice(1).map((c) => (
+              {CATEGORIES.map((c) => (
                 <li key={c}>
                   <Link href={`/rezepte?kategorie=${encodeURIComponent(c)}`}>{c}</Link>
                 </li>
@@ -166,7 +185,7 @@ export default async function HomePage() {
           <div>
             <div className="footer-title">Info</div>
             <ul className="footer-links">
-              <li><Link href="/ueber-uns">Über uns</Link></li>
+              <li><Link href="/ueber-uns">Über mich</Link></li>
               <li><Link href="/kontakt">Kontakt</Link></li>
               <li><Link href="/impressum">Impressum</Link></li>
               <li><Link href="/datenschutz">Datenschutz</Link></li>

@@ -5,9 +5,12 @@ import Image from "next/image";
 import { notFound, permanentRedirect } from "next/navigation";
 import { slugRedirects } from "@/lib/slugRedirects";
 import ReaderPhotos from "@/components/ReaderPhotos";
+import RecipeActions from "@/components/RecipeActions";
+import RecipeIngredients from "@/components/RecipeIngredients";
 import NavBar from "@/components/NavBar";
 import ViewTracker from "@/components/ViewTracker";
 import { formatMinutes } from "@/lib/utils";
+import { findRelated } from "@/lib/related";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
 import ImageNote from "@/components/ImageNote";
 
@@ -55,21 +58,6 @@ function structureSteps(lines: string[]): { groups: StepGroup[]; notes: string[]
     groups[groups.length - 1].steps.push(line);
   }
   return { groups: groups.filter((g) => g.steps.length > 0), notes };
-}
-
-const STOP_WORDS = new Set([
-  "mit", "und", "ohne", "aus", "dem", "der", "die", "das", "den", "dieser", "dieses", "diese", "vom", "von", "wie", "für", "nur",
-  "ein", "eine", "einfach", "schnell", "saftig", "saftige", "saftiger", "cremig", "cremige", "cremiger", "knusprig", "knusprige",
-  "knuspriger", "herrlich", "lecker", "klassisch", "klassischer", "backofen", "ofen", "backen", "selber", "machen", "minuten", "zutaten",
-]);
-
-// Schlüsselwörter eines Rezepttitels, um thematisch verwandte Rezepte zu finden (z. B. "Apfel", "Haferflocken").
-function titleKeywords(title: string): string[] {
-  return title
-    .toLowerCase()
-    .replace(/[^a-zäöüß\s-]/g, " ")
-    .split(/[\s-]+/)
-    .filter((w) => w.length > 3 && !STOP_WORDS.has(w));
 }
 
 // Küche für das Recipe-Schema; Standard bleibt die deutsche Küche.
@@ -128,32 +116,15 @@ export default async function RezeptDetailPage({ params }: Props) {
   const products: { name: string; shop: string; url: string; note: string }[] =
     parseJson<{ name: string; shop: string; url: string; note: string }[]>(recipe.products) ?? [];
 
-  // Verwandte Rezepte: zuerst thematisch passende (gemeinsame Schlüsselwörter im Titel, gleiche Kategorie als Bonus),
-  // danach die nächsten Rezepte derselben Kategorie (zyklisch nach ID), damit jedes Rezept von anderen Seiten verlinkt wird.
+  // Ähnliche Rezepte: nach süß/herzhaft, Rezepttyp, Hauptzutaten und Titelwörtern (siehe src/lib/related.ts).
   const pool = await prisma.recipe.findMany({
-    where: { published: true, slug: { not: slug } },
+    where: { published: true },
     orderBy: { id: "asc" },
-    select: { id: true, slug: true, title: true, description: true, category: true, prepTime: true, cookTime: true, imageUrl: true },
+    select: { id: true, slug: true, title: true, description: true, category: true, ingredients: true, prepTime: true, cookTime: true, imageUrl: true },
   });
-  const ownWords = new Set(titleKeywords(recipe.title));
-  const similarRecipes = pool
-    .map((r) => ({
-      r,
-      score: titleKeywords(r.title).filter((w) => ownWords.has(w)).length * 2 + (r.category === recipe.category ? 1 : 0),
-    }))
-    .filter((x) => x.score >= 2)
-    .sort((a, b) => b.score - a.score || a.r.id - b.r.id)
-    .slice(0, 6)
-    .map((x) => x.r);
-  if (similarRecipes.length < 6) {
-    const sameCategory = pool.filter((r) => r.category === recipe.category && !similarRecipes.includes(r));
-    const start = Math.max(0, sameCategory.findIndex((r) => r.id > recipe.id));
-    for (let i = 0; i < sameCategory.length && similarRecipes.length < 6; i++) {
-      similarRecipes.push(sameCategory[(start + i) % sameCategory.length]);
-    }
-  }
-  const inlineRelated = similarRecipes.slice(0, 3);
+  const similarRecipes = findRelated(pool.find((r) => r.id === recipe.id) ?? { ...recipe, ingredients: recipe.ingredients }, pool, 6);
 
+  const publishedLabel = recipe.createdAt.toLocaleDateString("de-DE", { day: "2-digit", month: "long", year: "numeric", timeZone: "Europe/Berlin" });
   const recipeUrl = `${BASE_URL}/rezepte/${slug}`;
   const stepImage = recipe.imageUrl ? [{ "@type": "ImageObject", url: recipe.imageUrl }] : undefined;
   let stepNo = 0;
@@ -211,41 +182,39 @@ export default async function RezeptDetailPage({ params }: Props) {
       />
 
       <ViewTracker slug={slug} />
-      <div className="recipe-detail-hero">
-        {recipe.imageUrl ? (
-          <Image src={recipe.imageUrl} alt={recipe.title} fill priority sizes="100vw" style={{ objectFit: "contain", objectPosition: "center center" }} />
-        ) : (
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100%", fontSize: "5rem" }} aria-label="Kein Bild verfügbar">🍽️</div>
-        )}
-      </div>
-
       <div className="recipe-detail-body">
         <div className="recipe-card-category" style={{ marginBottom: "0.5rem" }}>{recipe.category}</div>
         <h1 style={{ marginBottom: "0.75rem" }}>{recipe.title}</h1>
-        <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: "var(--muted)", marginBottom: "1.5rem" }}>
+        <p className="recipe-byline">
           Von <Link href="/ueber-uns" style={{ color: "var(--gold)" }}>Seyhan</Link>
+          {" · "}Veröffentlicht am <time dateTime={recipe.createdAt.toISOString().split("T")[0]}>{publishedLabel}</time>
         </p>
         <p className="recipe-description">{recipe.description}</p>
 
+        <div className="recipe-image">
+          {recipe.imageUrl ? (
+            <Image src={recipe.imageUrl} alt={recipe.title} fill priority sizes="(max-width: 860px) 100vw, 820px" style={{ objectFit: "cover" }} />
+          ) : (
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100%", fontSize: "5rem" }} aria-label="Kein Bild verfügbar">🍽️</div>
+          )}
+        </div>
+
         {(recipe.prepTime > 0 || recipe.cookTime > 0 || recipe.servings > 0) && (
-          <div className="recipe-meta" style={{ marginBottom: "1.5rem" }}>
+          <div className="recipe-meta" style={{ marginBottom: "1rem" }}>
             {recipe.prepTime > 0 && <span>🔪 Vorbereitung: {formatMinutes(recipe.prepTime)}</span>}
             {recipe.cookTime > 0 && <span>⏱ Garzeit: {formatMinutes(recipe.cookTime)}</span>}
-            {recipe.servings > 0 && <span>🍽 {recipe.servings} Portionen</span>}          </div>
+            {recipe.servings > 0 && <span>🍽 {recipe.servings} Portionen</span>}
+          </div>
         )}
 
-        <h2 className="recipe-section-title">Zutaten</h2>
-        <ul className="ingredients-list">
-          {ingredients.map((ing, i) =>
-            isGroupHeading(ing) ? (
-              <li key={i} style={{ listStyle: "none", fontWeight: 700, marginTop: i > 0 ? "1rem" : 0 }}>
-                {ing.replace(/:$/, "")}
-              </li>
-            ) : (
-              <li key={i}>{ing}</li>
-            )
-          )}
-        </ul>
+        <RecipeActions />
+
+        <h2 className="recipe-section-title" id="zutaten">Zutaten</h2>
+        <RecipeIngredients
+          lines={ingredients.map((text) => ({ text, heading: isGroupHeading(text) }))}
+          baseServings={recipe.servings}
+          category={recipe.category}
+        />
 
         <h2 className="recipe-section-title">Zubereitung</h2>
         {howToSteps.map((g, gi) => (
@@ -267,17 +236,6 @@ export default async function RezeptDetailPage({ params }: Props) {
             <strong>Tipp</strong>
             {stepNotes.map((n, i) => <p key={i}>{n}</p>)}
           </div>
-        )}
-
-        {inlineRelated.length > 0 && (
-          <aside className="related-inline" aria-label="Weitere Rezepte">
-            <strong>Das könnte dir auch schmecken</strong>
-            <ul>
-              {inlineRelated.map((r) => (
-                <li key={r.slug}><Link href={`/rezepte/${r.slug}`}>{r.title}</Link></li>
-              ))}
-            </ul>
-          </aside>
         )}
 
         {products.length > 0 && (
@@ -340,7 +298,7 @@ export default async function RezeptDetailPage({ params }: Props) {
       </div>
 
       {similarRecipes.length > 0 && (
-        <div style={{ background: "var(--bg2)", borderTop: "1px solid var(--border)", padding: "3rem 0" }}>
+        <div className="similar-section" style={{ background: "var(--bg2)", borderTop: "1px solid var(--border)", padding: "3rem 0" }}>
           <div className="container">
             <h2 className="section-title" style={{ marginBottom: "0.5rem" }}>Ähnliche Rezepte</h2>
             <p className="section-subtitle">Weitere Rezepte, die dir gefallen könnten</p>

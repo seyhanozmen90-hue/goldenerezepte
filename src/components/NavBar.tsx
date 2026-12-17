@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 const FbIcon = () => (
@@ -8,12 +8,26 @@ const FbIcon = () => (
   </svg>
 );
 
+const CATEGORIES = ["Hauptgerichte", "Vorspeisen", "Desserts", "Suppen", "Salate", "Backen"];
+
 export default function NavBar() {
   const [open, setOpen] = useState(false);
-  const close = () => setOpen(false);
+  const [catOpen, setCatOpen] = useState(false);
+  const catRef = useRef<HTMLDivElement>(null);
+  const close = () => { setOpen(false); setCatOpen(false); };
+
+  // Dropdown schließt bei Klick außerhalb und mit Escape.
+  useEffect(() => {
+    if (!catOpen) return;
+    const onClick = (e: MouseEvent) => { if (catRef.current && !catRef.current.contains(e.target as Node)) setCatOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setCatOpen(false); };
+    document.addEventListener("mousedown", onClick);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("mousedown", onClick); document.removeEventListener("keydown", onKey); };
+  }, [catOpen]);
 
   return (
-    <nav>
+    <nav aria-label="Hauptnavigation">
       <Link href="/" className="nav-logo" onClick={close}>
         Goldene<span>Rezepte</span>
       </Link>
@@ -34,9 +48,30 @@ export default function NavBar() {
       <div className={`nav-links${open ? " nav-open" : ""}`}>
         <Link href="/" onClick={close}>Startseite</Link>
         <Link href="/rezepte" onClick={close}>Alle Rezepte</Link>
-        <Link href="/ueber-uns" onClick={close}>Über uns</Link>
+
+        <div className="nav-dropdown" ref={catRef}>
+          <button
+            type="button"
+            className="nav-dropdown-btn"
+            aria-expanded={catOpen}
+            aria-haspopup="true"
+            onClick={() => setCatOpen((v) => !v)}
+          >
+            Kategorien <span aria-hidden="true">{catOpen ? "▴" : "▾"}</span>
+          </button>
+          {catOpen && (
+            <div className="nav-dropdown-menu" role="menu">
+              {CATEGORIES.map((c) => (
+                <Link key={c} href={`/rezepte?kategorie=${encodeURIComponent(c)}`} onClick={close} role="menuitem">{c}</Link>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <Link href="/kuechenwissen" onClick={close}>Küchenwissen</Link>
+        <Link href="/wochenplan" onClick={close}>Wochenplan</Link>
+        <Link href="/ueber-uns" onClick={close}>Über mich</Link>
         <Link href="/kontakt" onClick={close}>Kontakt</Link>
-        <Link href="/impressum" onClick={close}>Impressum</Link>
       </div>
 
       <button

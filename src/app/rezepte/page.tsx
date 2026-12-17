@@ -12,9 +12,9 @@ const CATEGORIES = ["Hauptgerichte", "Vorspeisen", "Desserts", "Suppen", "Salate
 const PER_PAGE = 12;
 const BASE = "https://goldene-rezepte.com";
 
-type SearchParams = Promise<{ kategorie?: string; seite?: string }>;
+type SearchParams = Promise<{ kategorie?: string; seite?: string; suche?: string }>;
 
-function parse(params: { kategorie?: string; seite?: string }) {
+function parse(params: { kategorie?: string; seite?: string; suche?: string }) {
   const category = CATEGORIES.includes(params.kategorie ?? "") ? params.kategorie! : null;
   const page = Math.max(1, Number.parseInt(params.seite ?? "1", 10) || 1);
   return { category, page };
@@ -43,7 +43,9 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
 }
 
 export default async function RezeptePage({ searchParams }: { searchParams: SearchParams }) {
-  const { category, page } = parse(await searchParams);
+  const sp = await searchParams;
+  const { category, page } = parse(sp);
+  const initialSearch = (sp.suche ?? "").slice(0, 80);
 
   const recipes = await prisma.recipe.findMany({
     where: { published: true },
@@ -68,7 +70,7 @@ export default async function RezeptePage({ searchParams }: { searchParams: Sear
           {category ? `${filtered.length} Rezepte in dieser Kategorie` : `${recipes.length} Rezepte in meiner Sammlung`}
         </p>
 
-        <RezepteSearch recipes={recipes}>
+        <RezepteSearch recipes={recipes} initialSearch={initialSearch}>
           <div className="category-filter">
             {[null, ...CATEGORIES].map((c) => (
               <Link key={c ?? "Alle"} href={href(c)} className={`cat-btn ${category === c ? "active" : ""}`}>
