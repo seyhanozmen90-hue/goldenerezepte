@@ -21,3 +21,6 @@ npm-debug.log*
 
 # content-fix DB backups (local only)
 scripts/content-fixes-2026-10/backup-*.json
+
+# local test-schema credentials
+scripts/audit/.test-env.json

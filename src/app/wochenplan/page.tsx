@@ -5,7 +5,7 @@ import { prisma } from "@/lib/prisma";
 import NavBar from "@/components/NavBar";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
 import ImageNote from "@/components/ImageNote";
-import { formatMinutes } from "@/lib/utils";
+import { cardTimeLabel, totalMinutes } from "@/lib/times";
 import { profileOf, type RelatedInput } from "@/lib/related";
 
 export const revalidate = 3600;
@@ -44,14 +44,14 @@ function mulberry32(seed: number) {
 export default async function WochenplanPage() {
   const rows = await prisma.recipe.findMany({
     where: { published: true, category: { in: ["Hauptgerichte", "Suppen"] } },
-    select: { id: true, slug: true, title: true, description: true, category: true, ingredients: true, steps: true, prepTime: true, cookTime: true, imageUrl: true, servings: true },
+    select: { id: true, slug: true, title: true, description: true, category: true, ingredients: true, steps: true, prepTime: true, cookTime: true, imageUrl: true, servings: true, tips: true, bakeTime: true, chillTime: true, restTime: true, proofTime: true, marinateTime: true, freezeTime: true, totalTimeMinutes: true, timeNote: true, timesReviewed: true, timesEstimated: true, servingsUnit: true, },
   });
   const { year, week, monday } = isoWeek(new Date());
 
   // Nur herzhafte Gerichte mit überschaubarem Aufwand und ohne lange Wartezeit.
   const candidates = rows.filter((r) => {
-    const total = r.prepTime + r.cookTime;
-    return total > 0 && total <= 75 && !WAIT_RE.test(r.steps) && !profileOf(r as unknown as RelatedInput).sweet;
+    const total = totalMinutes(r);
+    return total > 0 && total <= 75 && !r.timeNote?.trim() && !WAIT_RE.test(r.steps) && !WAIT_RE.test(r.tips ?? "") && !profileOf(r as unknown as RelatedInput).sweet;
   });
 
   const rand = mulberry32(year * 100 + week);
@@ -92,8 +92,8 @@ export default async function WochenplanPage() {
                   <div className="recipe-card-category">{r.category}</div>
                   <div className="recipe-card-title">{r.title}</div>
                   <div className="recipe-meta">
-                    <span>⏱ {formatMinutes(r.prepTime + r.cookTime)}</span>
-                    {r.servings > 0 && <span>🍽 {r.servings} Portionen</span>}
+                    <span>⏱ {cardTimeLabel(r)}</span>
+                    {r.servings > 0 && <span>🍽 {r.servings} {r.servingsUnit === "Stück" ? "Stück" : "Portionen"}</span>}
                   </div>
                 </div>
               </Link>

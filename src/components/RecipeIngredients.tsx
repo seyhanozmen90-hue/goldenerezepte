@@ -9,10 +9,12 @@ export default function RecipeIngredients({
   lines,
   baseServings,
   category,
+  unit = "Portionen",
 }: {
   lines: IngredientLine[];
   baseServings: number;
   category: string;
+  unit?: "Portionen" | "Stück";
 }) {
   const [servings, setServings] = useState(baseServings);
   const [checked, setChecked] = useState<Set<number>>(new Set());
@@ -30,10 +32,10 @@ export default function RecipeIngredients({
   return (
     <div className="ingredients-block">
       {canScale && (
-        <div className="servings-control no-print" role="group" aria-label="Portionen anpassen">
-          <button type="button" onClick={() => setServings((s) => Math.max(1, s - 1))} aria-label="Eine Portion weniger" disabled={servings <= 1}>−</button>
-          <span aria-live="polite"><strong>{servings}</strong> {servings === 1 ? "Portion" : "Portionen"}</span>
-          <button type="button" onClick={() => setServings((s) => Math.min(max, s + 1))} aria-label="Eine Portion mehr" disabled={servings >= max}>+</button>
+        <div className="servings-control no-print" role="group" aria-label={`${unit} anpassen`}>
+          <button type="button" onClick={() => setServings((s) => Math.max(1, s - 1))} aria-label={unit === "Stück" ? "Ein Stück weniger" : "Eine Portion weniger"} disabled={servings <= 1}>−</button>
+          <span aria-live="polite"><strong>{servings}</strong> {unit === "Stück" ? "Stück" : servings === 1 ? "Portion" : "Portionen"}</span>
+          <button type="button" onClick={() => setServings((s) => Math.min(max, s + 1))} aria-label={unit === "Stück" ? "Ein Stück mehr" : "Eine Portion mehr"} disabled={servings >= max}>+</button>
           {servings !== baseServings && (
             <button type="button" className="servings-reset" onClick={() => setServings(baseServings)}>Zurücksetzen</button>
           )}

@@ -1,0 +1,2716 @@
+[
+ {
+  "id": 1,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 300
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taslak. 4–5 saat, en iyisi gece buzdolabı. Üst sınır alındı. prep/cook/porsiyon boş (taslak).",
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "url": "https://goldene-rezepte.com/rezepte/dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "published": false
+ },
+ {
+  "id": 4,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "dieser-nutella-schokokuchen-ist-unwiderstehlich-saftig-cremig-voller-schokolade",
+  "title": "Nutella-Schokokuchen mit Vanillecreme",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-nutella-schokokuchen-ist-unwiderstehlich-saftig-cremig-voller-schokolade",
+  "published": true
+ },
+ {
+  "id": 5,
+  "source": "geschätzt",
+  "fields": {
+   "freezeTime": 540
+  },
+  "timeNote": "über Nacht einfrieren",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Adım: gece dondurucu + 1 saat; ipucu: 2 saat anfrieren. Çelişki var, adımlar esas alındı (8 s + 1 s).",
+  "slug": "erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "title": "Erdbeer-Käsekuchen-Eiscreme-Sandwiches",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "published": true
+ },
+ {
+  "id": 11,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "eierlikoer-muffins-saftig-locker-herrlich-aromatisch",
+  "title": "Eierlikör-Muffins mit Schokoraspeln",
+  "url": "https://goldene-rezepte.com/rezepte/eierlikoer-muffins-saftig-locker-herrlich-aromatisch",
+  "published": true
+ },
+ {
+  "id": 12,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 180,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 1 s buzdolabı + son 2 s soğutma = 3 s; taban ve torta soğuması yaklaşık 60 dk.",
+  "slug": "schokoladen-baiser-torte",
+  "title": "Schokoladen-Baiser-Torte",
+  "url": "https://goldene-rezepte.com/rezepte/schokoladen-baiser-torte",
+  "published": true
+ },
+ {
+  "id": 13,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "diese-knusprigen-rindfleisch-empanadas-sind-unwiderstehlich-herzhaft-wuerzig-goldbraun-gebacken",
+  "title": "Rindfleisch-Empanadas aus dem Ofen",
+  "url": "https://goldene-rezepte.com/rezepte/diese-knusprigen-rindfleisch-empanadas-sind-unwiderstehlich-herzhaft-wuerzig-goldbraun-gebacken",
+  "published": true
+ },
+ {
+  "id": 14,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "diese-kartoffel-curry-paeckchen-sind-ein-genuss-wuerzig-knusprig-goldbraun-gebacken",
+  "title": "Kartoffel-Curry-Päckchen aus Mürbeteig",
+  "url": "https://goldene-rezepte.com/rezepte/diese-kartoffel-curry-paeckchen-sind-ein-genuss-wuerzig-knusprig-goldbraun-gebacken",
+  "published": true
+ },
+ {
+  "id": 15,
+  "source": "geschätzt",
+  "fields": {
+   "proofTime": 90
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "1. mayalanma 1 s + 2. 30 dk ardışık.",
+  "slug": "fluffige-dinner-rolls-weiche-broetchen-aus-hefeteig",
+  "title": "Dinner Rolls aus weichem Hefeteig",
+  "url": "https://goldene-rezepte.com/rezepte/fluffige-dinner-rolls-weiche-broetchen-aus-hefeteig",
+  "published": true
+ },
+ {
+  "id": 19,
+  "source": "aus Text",
+  "fields": {
+   "proofTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "diese-mini-pizzen-sind-ein-hit-knusprig-kaesig-einfach-gemacht",
+  "title": "Mini-Pizzen für Partys und Kindergeburtstage",
+  "url": "https://goldene-rezepte.com/rezepte/diese-mini-pizzen-sind-ein-hit-knusprig-kaesig-einfach-gemacht",
+  "published": true
+ },
+ {
+  "id": 20,
+  "source": "geschätzt",
+  "fields": {
+   "proofTime": 80
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "50 + 30 dk mayalanma ardışık. Gece buzdolabı seçeneği isteğe bağlı, hesaba katılmadı.",
+  "slug": "franzoesische-brioche-butterweich-locker-ein-echter-klassiker",
+  "title": "Französische Brioche aus der Kastenform",
+  "url": "https://goldene-rezepte.com/rezepte/franzoesische-brioche-butterweich-locker-ein-echter-klassiker",
+  "published": true
+ },
+ {
+  "id": 22,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 255
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban 15 dk + ana soğutma. Adım 3 s, ipucu 4 s; güvenli olan 4 s alındı.",
+  "slug": "dieser-himbeer-split-kuchen-ohne-backen-ist-himmlisch-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Himbeer-Split-Kuchen ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-himbeer-split-kuchen-ohne-backen-ist-himmlisch-cremig-fruchtig-herrlich-erfrischend",
+  "published": true
+ },
+ {
+  "id": 23,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırında yavaş soğuma ~1 s, sonra min. 4 s soğutma (en iyisi gece).",
+  "slug": "dieser-quark-puddingkuchen-ist-ein-klassiker-cremig-luftig-in-nur-10-minuten-vorbereitet",
+  "title": "Quark-Puddingkuchen mit Baiserhaube",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-quark-puddingkuchen-ist-ein-klassiker-cremig-luftig-in-nur-10-minuten-vorbereitet",
+  "published": true
+ },
+ {
+  "id": 25,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Puding tamamen soğumalı ~1 s, ardından min. 4 s soğutma (en iyisi gece).",
+  "slug": "dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "title": "Vanillecreme-Kuchen ohne Backen mit Sahnehaube",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "published": true
+ },
+ {
+  "id": 26,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 210,
+   "restTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kek soğuması ~45 dk, ardından 3–4 s soğutma (orta değer). Puding soğuması paralel.",
+  "slug": "erdbeerwellen-mit-pudding-sahne-creme",
+  "title": "Erdbeerwellen mit Pudding-Sahne-Creme",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeerwellen-mit-pudding-sahne-creme",
+  "published": true
+ },
+ {
+  "id": 28,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "cheeseburger-blaetterteigtaschen-knusprig-saftig-voller-geschmack",
+  "title": "Cheeseburger-Blätterteigtaschen",
+  "url": "https://goldene-rezepte.com/rezepte/cheeseburger-blaetterteigtaschen-knusprig-saftig-voller-geschmack",
+  "published": true
+ },
+ {
+  "id": 29,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 375
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban 15 dk + ana soğutma; adım 4 s, ipucu 6 s. Güvenli olan 6 s alındı.",
+  "slug": "regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "published": true
+ },
+ {
+  "id": 30,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 15 dk soğutma + çikolata sertleşmesi ~15 dk.",
+  "servingsUnit": "Stück",
+  "slug": "kokos-pralinen-nur-3-zutaten-in-10-minuten-fertig-absolut-suechtig-machend",
+  "title": "Kokos-Pralinen aus drei Zutaten",
+  "url": "https://goldene-rezepte.com/rezepte/kokos-pralinen-nur-3-zutaten-in-10-minuten-fertig-absolut-suechtig-machend",
+  "published": true
+ },
+ {
+  "id": 31,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "bananen-zimt-schnecken-aus-blaetterteig-suess-saftig-einfach-unwiderstehlich",
+  "title": "Bananen-Zimt-Schnecken aus Blätterteig",
+  "url": "https://goldene-rezepte.com/rezepte/bananen-zimt-schnecken-aus-blaetterteig-suess-saftig-einfach-unwiderstehlich",
+  "published": true
+ },
+ {
+  "id": 32,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Rulo soğuması ~30 dk, ardından min. 4 s soğutma (en iyisi gece).",
+  "slug": "kokos-pfirsich-biskuitrolle",
+  "title": "Kokos-Pfirsich-Biskuitrolle",
+  "url": "https://goldene-rezepte.com/rezepte/kokos-pfirsich-biskuitrolle",
+  "published": true
+ },
+ {
+  "id": 33,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 120
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "dieses-rote-gruetze-dessert-schmilzt-auf-der-zunge",
+  "title": "Rote Grütze mit Vanillesauce",
+  "url": "https://goldene-rezepte.com/rezepte/dieses-rote-gruetze-dessert-schmilzt-auf-der-zunge",
+  "published": true
+ },
+ {
+  "id": 37,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "İnce kek, soğuma ~30 dk; ardından min. 4 s soğutma (en iyisi gece).",
+  "slug": "zitronenkuchen-mit-kondensmilch-und-keksboden",
+  "title": "Zitronenkuchen mit Kondensmilch und Keksboden",
+  "url": "https://goldene-rezepte.com/rezepte/zitronenkuchen-mit-kondensmilch-und-keksboden",
+  "published": true
+ },
+ {
+  "id": 39,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Min. 3 s, beyaz çikolatalı daha uzun; 4 s alındı (en iyisi gece).",
+  "slug": "schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "title": "Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß",
+  "url": "https://goldene-rezepte.com/rezepte/schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "published": true
+ },
+ {
+  "id": 40,
+  "source": "geschätzt",
+  "fields": {
+   "proofTime": 90
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "1 s + 30 dk mayalanma ardışık. İpucundaki ek 20–30 dk ikinci mayalanma ile aynı.",
+  "servingsUnit": "Stück",
+  "slug": "diese-zimtschnecken-mit-frischkaese-frosting-schmecken-besser-als-vom-cinnabon",
+  "title": "Zimtschnecken mit Frischkäse-Frosting",
+  "url": "https://goldene-rezepte.com/rezepte/diese-zimtschnecken-mit-frischkaese-frosting-schmecken-besser-als-vom-cinnabon",
+  "published": true
+ },
+ {
+  "id": 42,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 250,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırında 1 s yavaş soğuma; taban 10 dk + min. 4 s soğutma (en iyisi gece).",
+  "slug": "dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "title": "Zitronen-Himbeer-Käsekuchen",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "published": true
+ },
+ {
+  "id": 43,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 120,
+   "restTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Tamamen soğuma ~45 dk, sonra min. 2 s soğutma.",
+  "slug": "lemon-bars-mit-muerbeteigboden",
+  "title": "Lemon Bars mit Mürbeteigboden",
+  "url": "https://goldene-rezepte.com/rezepte/lemon-bars-mit-muerbeteigboden",
+  "published": true
+ },
+ {
+  "id": 45,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30,
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur min. 30 dk soğutma; pişen kurabiyelerin soğuması ~20 dk. 'Birkaç saat/1 gün dinlendirme' isteğe bağlı.",
+  "servingsUnit": "Stück",
+  "slug": "diese-vanillekekse-mit-marmelade-werden-immer-als-erstes-vernascht-buttrig-zart-herrlich-fruchtig",
+  "title": "Vanillekekse mit Marmelade",
+  "url": "https://goldene-rezepte.com/rezepte/diese-vanillekekse-mit-marmelade-werden-immer-als-erstes-vernascht-buttrig-zart-herrlich-fruchtig",
+  "published": true
+ },
+ {
+  "id": 49,
+  "source": "aus Text",
+  "fields": {
+   "proofTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "einfaches-brot-aus-der-springform",
+  "title": "Einfaches Brot aus der Springform",
+  "url": "https://goldene-rezepte.com/rezepte/einfaches-brot-aus-der-springform",
+  "published": true
+ },
+ {
+  "id": 50,
+  "source": "aus Text",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "omas-quarkkuchen-in-5-minuten-vorbereitet-ultracremig-leicht-einfach-genial",
+  "title": "Schneller Quarkkuchen",
+  "url": "https://goldene-rezepte.com/rezepte/omas-quarkkuchen-in-5-minuten-vorbereitet-ultracremig-leicht-einfach-genial",
+  "published": true
+ },
+ {
+  "id": 51,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Bisküvi soğuması ~30 dk; ardından min. 4 s soğutma.",
+  "slug": "milch-schnitten-selbst-gemacht",
+  "title": "Milch-Schnitten selbst gemacht",
+  "url": "https://goldene-rezepte.com/rezepte/milch-schnitten-selbst-gemacht",
+  "published": true
+ },
+ {
+  "id": 52,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 720
+  },
+  "timeNote": "über Nacht abtropfen und kühlen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Süzme 12–24 s zorunlu; alt sınır 12 s alındı.",
+  "slug": "joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "url": "https://goldene-rezepte.com/rezepte/joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "published": true
+ },
+ {
+  "id": 53,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 150
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "2–3 s buzdolabı (orta değer).",
+  "slug": "baileys-kirsch-creme-cremig-fruchtig-ein-echter-desserttraum",
+  "title": "Baileys-Kirsch-Schichtdessert mit Mascarpone",
+  "url": "https://goldene-rezepte.com/rezepte/baileys-kirsch-creme-cremig-fruchtig-ein-echter-desserttraum",
+  "published": true
+ },
+ {
+  "id": 54,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırından sonra 5–10 dk dinlendirme.",
+  "slug": "hackfleisch-nudelauflauf-wuerzig-cremig-herrlich-ueberbacken",
+  "title": "Überbackener Hackfleisch-Nudelauflauf",
+  "url": "https://goldene-rezepte.com/rezepte/hackfleisch-nudelauflauf-wuerzig-cremig-herrlich-ueberbacken",
+  "published": true
+ },
+ {
+  "id": 55,
+  "source": "aus Text",
+  "fields": {
+   "freezeTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "philly-cheesesteak-sandwich-mit-cremiger-cheddar-sosse",
+  "title": "Philly Cheesesteak Sandwich mit cremiger Cheddar-Soße",
+  "url": "https://goldene-rezepte.com/rezepte/philly-cheesesteak-sandwich-mit-cremiger-cheddar-sosse",
+  "published": true
+ },
+ {
+  "id": 56,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 30 dk soğutma. Dolgu soğuması paralel.",
+  "slug": "kirsch-pfirsich-galette-knuspriger-muerbeteig-trifft-auf-fruchtige-kirschen-und-saftige-pfirsiche",
+  "title": "Kirsch-Pfirsich-Galette mit Mürbeteig",
+  "url": "https://goldene-rezepte.com/rezepte/kirsch-pfirsich-galette-knuspriger-muerbeteig-trifft-auf-fruchtige-kirschen-und-saftige-pfirsiche",
+  "published": true
+ },
+ {
+  "id": 57,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 90
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırında yavaş soğuma ve tamamen soğuma ~90 dk. 'Gece soğutma' isteğe bağlı.",
+  "slug": "himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "title": "Himbeer-Quark-Kuchen",
+  "url": "https://goldene-rezepte.com/rezepte/himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "published": true
+ },
+ {
+  "id": 59,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Oda sıcaklığına soğuma ~20 dk, sonra min. 4 s soğutma (ipucu).",
+  "slug": "cremiges-zitronendessert-mit-nur-drei-zutaten-frisch-samtig-und-das-perfekte-sommerdessert",
+  "title": "Zitronendessert mit nur drei Zutaten",
+  "url": "https://goldene-rezepte.com/rezepte/cremiges-zitronendessert-mit-nur-drei-zutaten-frisch-samtig-und-das-perfekte-sommerdessert",
+  "published": true
+ },
+ {
+  "id": 60,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 5
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Et kızarınca kısa süre dinlendirilir. Chimichurri 30 dk ve et oda sıcaklığı paralel.",
+  "slug": "zarte-rindersteak-wuerfel-mit-chimichurri-und-cremigem-kartoffelpueree-ein-aromatisches-hauptgericht-wie-aus-dem-restaurant",
+  "title": "Rindersteak-Würfel mit Chimichurri und Kartoffelpüree",
+  "url": "https://goldene-rezepte.com/rezepte/zarte-rindersteak-wuerfel-mit-chimichurri-und-cremigem-kartoffelpueree-ein-aromatisches-hauptgericht-wie-aus-dem-restaurant",
+  "published": true
+ },
+ {
+  "id": 61,
+  "source": "geschätzt",
+  "fields": {
+   "marinateTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Tavuk 15–20 dk marine.",
+  "slug": "haehnchen-in-cremiger-pilzrahmsauce-mit-kartoffelpueree-und-knoblauch-bohnen-ein-herzhaftes-wohlfuehlgericht-fuer-die-ganze-familie",
+  "title": "Hähnchen in Pilzrahmsauce mit Kartoffelpüree und Knoblauch-Bohnen",
+  "url": "https://goldene-rezepte.com/rezepte/haehnchen-in-cremiger-pilzrahmsauce-mit-kartoffelpueree-und-knoblauch-bohnen-ein-herzhaftes-wohlfuehlgericht-fuer-die-ganze-familie",
+  "published": true
+ },
+ {
+  "id": 62,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 420
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "6–7 s soğutma, en iyisi gece; üst sınır 7 s.",
+  "slug": "no-bake-heidelbeer-cheesecake-cremig-fruchtig-und-das-perfekte-dessert-fuer-warme-sommertage",
+  "title": "Heidelbeer-Cheesecake ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/no-bake-heidelbeer-cheesecake-cremig-fruchtig-und-das-perfekte-dessert-fuer-warme-sommertage",
+  "published": true
+ },
+ {
+  "id": 63,
+  "source": "geschätzt",
+  "fields": {
+   "marinateTime": 480
+  },
+  "timeNote": "über Nacht durchziehen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Gece boyunca (min. 8 s) sosta bekletme zorunlu.",
+  "slug": "so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "title": "Überbackene Schnitzel mit Champignons und Porree",
+  "url": "https://goldene-rezepte.com/rezepte/so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "published": true
+ },
+ {
+  "id": 64,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Servisten önce kısa soğutma; bardakları 30 dk soğutmak isteğe bağlı.",
+  "slug": "schneewittchens-zauber-cremiges-eierlikoer-dessert-mit-luftig-geschlagener-sahne-in-nur-wenigen-minuten",
+  "title": "Schneewittchen-Dessert mit Eierlikör und Sahne",
+  "url": "https://goldene-rezepte.com/rezepte/schneewittchens-zauber-cremiges-eierlikoer-dessert-mit-luftig-geschlagener-sahne-in-nur-wenigen-minuten",
+  "published": true
+ },
+ {
+  "id": 65,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 180
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Min. 3 s buzdolabı.",
+  "slug": "mascarpone-himbeer-quark-dessert",
+  "title": "Mascarpone-Himbeer-Quark-Dessert",
+  "url": "https://goldene-rezepte.com/rezepte/mascarpone-himbeer-quark-dessert",
+  "published": true
+ },
+ {
+  "id": 66,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 270
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban 30 dk + min. 4 s soğutma (en iyisi gece).",
+  "slug": "erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "title": "Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "published": true
+ },
+ {
+  "id": 71,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Salata 30 dk buzdolabında dinlenir (adım 30, ipucu 15 dk).",
+  "slug": "thunfisch-gurkensalat",
+  "title": "Thunfisch-Gurkensalat",
+  "url": "https://goldene-rezepte.com/rezepte/thunfisch-gurkensalat",
+  "published": true
+ },
+ {
+  "id": 72,
+  "source": "geschätzt",
+  "fields": {
+   "proofTime": 40
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "30–45 dk mayalanma.",
+  "slug": "knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "title": "Schinken-Käse-Calzones mit Tomatensauce",
+  "url": "https://goldene-rezepte.com/rezepte/knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "published": true
+ },
+ {
+  "id": 74,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 120
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Puding oda sıcaklığında ~2 s soğur, sonra min. 4 s soğutma (en iyisi gece).",
+  "slug": "cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "title": "Kokos-Kühlschrankkuchen mit Butterkeksen",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "published": true
+ },
+ {
+  "id": 75,
+  "source": "geschätzt",
+  "fields": {
+   "proofTime": 110
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "İlk mayalanma 60–90 dk + şekil verdikten sonra 30–40 dk.",
+  "slug": "himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "title": "Himbeer-Cheesecake-Donuts aus Hefeteig",
+  "url": "https://goldene-rezepte.com/rezepte/himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "published": true
+ },
+ {
+  "id": 77,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Pişen milföy soğuması ~30 dk; ardından ipucundaki min. 4 s soğutma (adım 1–2 s diyor, ipucu 4 s; kesme için güvenli olan alındı).",
+  "slug": "krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "title": "Krempita: Blätterteigschnitten mit Vanillecreme",
+  "url": "https://goldene-rezepte.com/rezepte/krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "published": true
+ },
+ {
+  "id": 79,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 60,
+   "proofTime": 480
+  },
+  "timeNote": "über Nacht im Kühlschrank gehen lassen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur min. 8 s (gece) buzdolabında mayalanır; 30 + 30 dk oda sıcaklığında dinlenme.",
+  "servingsUnit": "Stück",
+  "slug": "knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "title": "Übernacht-Brötchen",
+  "url": "https://goldene-rezepte.com/rezepte/knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "published": true
+ },
+ {
+  "id": 81,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 180
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Min. 3 s soğutma (adım 2–3 s, ipucu 3 s).",
+  "slug": "erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "title": "Erdbeer-Schmand-Schnitten vom Blech",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "published": true
+ },
+ {
+  "id": 82,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 60,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Tamamen soğuma ~60 dk + min. 1 s buzdolabı (en iyisi gece).",
+  "slug": "schneekuchen-mit-vanillecreme-locker-cremig-und-himmlisch-lecker",
+  "title": "Schneekuchen mit Vanillecreme",
+  "url": "https://goldene-rezepte.com/rezepte/schneekuchen-mit-vanillecreme-locker-cremig-und-himmlisch-lecker",
+  "published": true
+ },
+ {
+  "id": 83,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "ueberbackene-hackfleischbroetchen-knusprig-saftig-und-mit-goldbraunem-kaese",
+  "title": "Überbackene Hackfleischbrötchen mit Käse",
+  "url": "https://goldene-rezepte.com/rezepte/ueberbackene-hackfleischbroetchen-knusprig-saftig-und-mit-goldbraunem-kaese",
+  "published": true
+ },
+ {
+  "id": 85,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 60,
+   "proofTime": 50
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Maya aktivasyonu 10 dk + mayalanma 30–45 dk; tamamen soğuma ~60 dk.",
+  "slug": "sauerkirschkuchen-vom-blech-mit-nusshaube",
+  "title": "Sauerkirschkuchen vom Blech mit Nusshaube",
+  "url": "https://goldene-rezepte.com/rezepte/sauerkirschkuchen-vom-blech-mit-nusshaube",
+  "published": true
+ },
+ {
+  "id": 87,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "15–30 dk buzdolabında dinlenir. Yumurta soğuması paralel.",
+  "slug": "eiersalat-mit-schmand-und-senf",
+  "title": "Eiersalat mit Schmand und Senf",
+  "url": "https://goldene-rezepte.com/rezepte/eiersalat-mit-schmand-und-senf",
+  "published": true
+ },
+ {
+  "id": 90,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kalıpta 15–20 dk + ızgarada tamamen soğuma ~60 dk toplam.",
+  "slug": "biscoff-bananenbrot-mit-schokostueckchen",
+  "title": "Biscoff-Bananenbrot mit Schokostückchen",
+  "url": "https://goldene-rezepte.com/rezepte/biscoff-bananenbrot-mit-schokostueckchen",
+  "published": true
+ },
+ {
+  "id": 93,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 15,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 10–15 dk soğutma; kurabiyeler tamamen soğuyana kadar ~30 dk.",
+  "servingsUnit": "Stück",
+  "slug": "zarte-kokos-sahne-kipferl-muerbe-buttrig-und-einfach-himmlisch",
+  "title": "Kokos-Sahne-Kipferl",
+  "url": "https://goldene-rezepte.com/rezepte/zarte-kokos-sahne-kipferl-muerbe-buttrig-und-einfach-himmlisch",
+  "published": true
+ },
+ {
+  "id": 94,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Karışım soğur, şişelerde tamamen soğuması ~30 dk.",
+  "slug": "cremiges-salatdressing",
+  "title": "Cremiges Salatdressing",
+  "url": "https://goldene-rezepte.com/rezepte/cremiges-salatdressing",
+  "published": true
+ },
+ {
+  "id": 95,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 480
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Adım 'ertesi gün' diyor; karışım gece soğutulur.",
+  "slug": "nutella-likoer",
+  "title": "Nutella-Likör",
+  "url": "https://goldene-rezepte.com/rezepte/nutella-likoer",
+  "published": true
+ },
+ {
+  "id": 96,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "wiener-plaetzchen-mit-himbeerfuellung",
+  "title": "Wiener Plätzchen mit Himbeerfüllung",
+  "url": "https://goldene-rezepte.com/rezepte/wiener-plaetzchen-mit-himbeerfuellung",
+  "published": true
+ },
+ {
+  "id": 97,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 45,
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Tortellini soğuması ~20 dk; salata 30–60 dk dinlenir.",
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "published": true
+ },
+ {
+  "id": 98,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 300
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Min. 4–5 s, en iyisi gece; üst sınır 5 s alındı.",
+  "slug": "erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "title": "Erdbeer-Raffaello-Tiramisu mit Kokos",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "published": true
+ },
+ {
+  "id": 99,
+  "source": "aus Text",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "cremiger-zucchini-auflauf-mit-schinken-und-mozzarella-herzhaft-kaesig-und-unglaublich-cremig",
+  "title": "Zucchini-Auflauf mit Schinken und Mozzarella",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-zucchini-auflauf-mit-schinken-und-mozzarella-herzhaft-kaesig-und-unglaublich-cremig",
+  "published": true
+ },
+ {
+  "id": 104,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 480,
+   "restTime": 45
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Bisküvi tabanı soğuması ~45 dk; 'en az gece' buzdolabı zorunlu.",
+  "slug": "zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "title": "Zitronen-Joghurt-Torte ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "published": true
+ },
+ {
+  "id": 106,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 5
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Porridge hafif soğutulur. Soğuk versiyon (gece) isteğe bağlı.",
+  "slug": "zitronen-porridge-mit-cheesecake-geschmack-fruchtig-leicht-und-perfekt-zum-fruehstueck",
+  "title": "Zitronen-Porridge mit Cheesecake-Geschmack",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-porridge-mit-cheesecake-geschmack-fruchtig-leicht-und-perfekt-zum-fruehstueck",
+  "published": true
+ },
+ {
+  "id": 107,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 20,
+   "freezeTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Dondurucuda 10 dk + çikolata sertleşmesi ~20 dk.",
+  "slug": "fit-ricotta-kugeln-mit-schokolade-proteinreich-und-ohne-raffinierten-zucker",
+  "title": "Ricotta-Kugeln mit Schokolade",
+  "url": "https://goldene-rezepte.com/rezepte/fit-ricotta-kugeln-mit-schokolade-proteinreich-und-ohne-raffinierten-zucker",
+  "published": true
+ },
+ {
+  "id": 108,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 50
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırından sonra 15–20 dk soğuma + servisten önce 30 dk dinlenme.",
+  "slug": "schokoladiger-saftkuchen-mit-knusprigem-schoko-topping-unglaublich-saftig-und-unwiderstehlich",
+  "title": "Schokoladiger Saftkuchen mit knusprigem Schoko-Topping",
+  "url": "https://goldene-rezepte.com/rezepte/schokoladiger-saftkuchen-mit-knusprigem-schoko-topping-unglaublich-saftig-und-unwiderstehlich",
+  "published": true
+ },
+ {
+  "id": 109,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 270,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kek soğuması ~60 dk; ardından 4–5 s (en iyisi gece).",
+  "slug": "maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "title": "Maulwurfkuchen vom Blech",
+  "url": "https://goldene-rezepte.com/rezepte/maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "published": true
+ },
+ {
+  "id": 112,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 60,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kısa soğuma + süt şerbetinde 20–30 dk; servisten önce ~1 s buzdolabı.",
+  "servingsUnit": "Stück",
+  "slug": "zitronen-plaetzchen-mit-weisser-schokolade-herrlich-saftig-und-unwiderstehlich-cremig",
+  "title": "Zitronen-Plätzchen mit weißer Schokolade",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-plaetzchen-mit-weisser-schokolade-herrlich-saftig-und-unwiderstehlich-cremig",
+  "published": true
+ },
+ {
+  "id": 113,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 55,
+   "proofTime": 480
+  },
+  "timeNote": "über Nacht im Kühlschrank gehen lassen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Gece ≥8 s buzdolabı mayalanma; 10–15 + 30 + 10–15 dk dinlenme.",
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "url": "https://goldene-rezepte.com/rezepte/fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "published": true
+ },
+ {
+  "id": 114,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 15
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Karışım hafif soğur ~15 dk; ardından min. 4 s (en iyisi gece).",
+  "slug": "mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "title": "Himbeer-Mosaikkuchen mit Schokoladen-Ganache",
+  "url": "https://goldene-rezepte.com/rezepte/mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "published": true
+ },
+ {
+  "id": 115,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 480,
+   "restTime": 60
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırından sonra oda sıcaklığına ~60 dk; gece buzdolabı zorunlu.",
+  "slug": "san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "title": "San Sebastián Cheesecake",
+  "url": "https://goldene-rezepte.com/rezepte/san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "published": true
+ },
+ {
+  "id": 116,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "30–60 dk buzdolabı (orta değer).",
+  "slug": "pfirsich-cheesecake-im-glas-cremig-fruchtig-und-ganz-ohne-backen",
+  "title": "Pfirsich-Cheesecake im Glas ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/pfirsich-cheesecake-im-glas-cremig-fruchtig-und-ganz-ohne-backen",
+  "published": true
+ },
+ {
+  "id": 118,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Et önce ~20 dk oda sıcaklığında bekletilir (ipucu).",
+  "slug": "ueberbackene-schweinemedaillons-auf-toast-mit-champignon-rahm-herzhaft-und-unwiderstehlich-lecker",
+  "title": "Überbackene Schweinemedaillons auf Toast mit Champignon-Rahm",
+  "url": "https://goldene-rezepte.com/rezepte/ueberbackene-schweinemedaillons-auf-toast-mit-champignon-rahm-herzhaft-und-unwiderstehlich-lecker",
+  "published": true
+ },
+ {
+  "id": 121,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 70
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Sıcak biber örtülü 20–30 dk; kavanozlarda tamamen soğuma ~45 dk.",
+  "slug": "geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "title": "Geröstete Paprika in Knoblauchmarinade",
+  "url": "https://goldene-rezepte.com/rezepte/geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "published": true
+ },
+ {
+  "id": 122,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "knusprige-blaetterteig-roellchen-mit-kaese-und-speck-einfach-herzhaft-und-unwiderstehlich",
+  "title": "Blätterteig-Röllchen mit Käse und Speck",
+  "url": "https://goldene-rezepte.com/rezepte/knusprige-blaetterteig-roellchen-mit-kaese-und-speck-einfach-herzhaft-und-unwiderstehlich",
+  "published": true
+ },
+ {
+  "id": 124,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Min. 4 s (adım) / 2 s (ipucu); adımdaki esas alındı, en iyisi gece.",
+  "servingsUnit": "Stück",
+  "slug": "weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "title": "Weiße Schokoladen-Pralinen mit Mandeln",
+  "url": "https://goldene-rezepte.com/rezepte/weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "published": true
+ },
+ {
+  "id": 125,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 480,
+   "restTime": 60
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırında yavaş soğuma ~60 dk; 'birkaç saat, en iyisi gece' (ipucu: gece). 8 s alındı.",
+  "slug": "zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "title": "Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping",
+  "url": "https://goldene-rezepte.com/rezepte/zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "published": true
+ },
+ {
+  "id": 126,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 10 dk dinlenir; pişen kurabiyeler ~10 dk soğur.",
+  "servingsUnit": "Stück",
+  "slug": "apfel-haferflocken-kekse-ohne-mehl-weich-saftig-und-in-15-minuten-fertig",
+  "title": "Apfel-Haferflocken-Kekse ohne Mehl",
+  "url": "https://goldene-rezepte.com/rezepte/apfel-haferflocken-kekse-ohne-mehl-weich-saftig-und-in-15-minuten-fertig",
+  "published": true
+ },
+ {
+  "id": 127,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 120
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "zimt-kaesekuchen-herrlich-cremig-mit-feinem-zimt-swirl",
+  "title": "Zimt-Käsekuchen mit Keksboden",
+  "url": "https://goldene-rezepte.com/rezepte/zimt-kaesekuchen-herrlich-cremig-mit-feinem-zimt-swirl",
+  "published": true
+ },
+ {
+  "id": 128,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 5–10 dk şişer.",
+  "servingsUnit": "Stück",
+  "slug": "quark-haferflocken-taler-aussen-goldbraun-innen-herrlich-weich",
+  "title": "Quark-Haferflocken-Taler",
+  "url": "https://goldene-rezepte.com/rezepte/quark-haferflocken-taler-aussen-goldbraun-innen-herrlich-weich",
+  "published": true
+ },
+ {
+  "id": 132,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Krema 20–30 dk buzdolabında sertleşir.",
+  "slug": "leichte-vanillecreme-ohne-butter-perfekt-fuer-cupcakes-und-torten",
+  "title": "Vanillecreme ohne Butter für Cupcakes und Torten",
+  "url": "https://goldene-rezepte.com/rezepte/leichte-vanillecreme-ohne-butter-perfekt-fuer-cupcakes-und-torten",
+  "published": true
+ },
+ {
+  "id": 134,
+  "source": "aus Text",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "beeren-cobbler-mit-knuspriger-kruste-nur-3-zutaten-und-ohne-butter",
+  "title": "Beeren-Cobbler mit knuspriger Kruste",
+  "url": "https://goldene-rezepte.com/rezepte/beeren-cobbler-mit-knuspriger-kruste-nur-3-zutaten-und-ohne-butter",
+  "published": true
+ },
+ {
+  "id": 136,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taslak. Min. 3–4 s, en iyisi gece; 4 s alındı.",
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "url": "https://goldene-rezepte.com/rezepte/weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "published": false
+ },
+ {
+  "id": 139,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "servingsUnit": "Stück",
+  "slug": "1-teig-5-plaetzchensorten-einfach-gemacht-und-fuer-jeden-geschmack",
+  "title": "Ein Teig, fünf Plätzchensorten",
+  "url": "https://goldene-rezepte.com/rezepte/1-teig-5-plaetzchensorten-einfach-gemacht-und-fuer-jeden-geschmack",
+  "published": true
+ },
+ {
+  "id": 141,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Adım 2–3 s (daha iyi 4–6 s), ipucu 4 s; 4 s alındı.",
+  "slug": "erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "title": "Erdbeer-Tiramisu",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "published": true
+ },
+ {
+  "id": 143,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 15
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Rulo kesmeden önce 15 dk soğutulur.",
+  "servingsUnit": "Stück",
+  "slug": "knusprige-flammkuchen-schnecken-mit-schinken-und-schmand-der-perfekte-party-snack",
+  "title": "Flammkuchen-Schnecken mit Schinken und Schmand",
+  "url": "https://goldene-rezepte.com/rezepte/knusprige-flammkuchen-schnecken-mit-schinken-und-schmand-der-perfekte-party-snack",
+  "published": true
+ },
+ {
+  "id": 146,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "cremiger-obstsalat-mit-joghurt-fruchtig-leicht-und-schnell-gemacht",
+  "title": "Obstsalat mit Joghurt",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-obstsalat-mit-joghurt-fruchtig-leicht-und-schnell-gemacht",
+  "published": true
+ },
+ {
+  "id": 150,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 120,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Patates ve yumurta soğuması ~30 dk; salata 'birkaç saat' (ipucu min. 2 s) dinlenir.",
+  "slug": "dieser-7-tassen-salat-hat-absoluten-suchtfaktor-besser-geht-s-nicht",
+  "title": "7-Tassen-Salat: geschichteter Partysalat",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-7-tassen-salat-hat-absoluten-suchtfaktor-besser-geht-s-nicht",
+  "published": true
+ },
+ {
+  "id": 152,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 30,
+   "proofTime": 720
+  },
+  "timeNote": "über Nacht gehen lassen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur gece oda sıcaklığında mayalanır (~12 s); pişen ekmek ~30 dk soğur.",
+  "slug": "dieses-faule-knoblauchbrot-gelingt-immer-aussen-knusprig-innen-herrlich-weich",
+  "title": "Faules Knoblauchbrot ohne Kneten",
+  "url": "https://goldene-rezepte.com/rezepte/dieses-faule-knoblauchbrot-gelingt-immer-aussen-knusprig-innen-herrlich-weich",
+  "published": true
+ },
+ {
+  "id": 153,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "dieser-paprika-gouda-salat-steht-in-15-minuten-auf-dem-tisch-cremig-herzhaft",
+  "title": "Paprika-Gouda-Salat mit Fleischwurst",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-paprika-gouda-salat-steht-in-15-minuten-auf-dem-tisch-cremig-herzhaft",
+  "published": true
+ },
+ {
+  "id": 154,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "diese-schnellen-pizza-baellchen-haben-garantierten-suchtfaktor-aussen-goldbraun-innen-saftig",
+  "title": "Pizza-Bällchen mit Quark-Öl-Teig, Schinken und Käse",
+  "url": "https://goldene-rezepte.com/rezepte/diese-schnellen-pizza-baellchen-haben-garantierten-suchtfaktor-aussen-goldbraun-innen-saftig",
+  "published": true
+ },
+ {
+  "id": 157,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 40
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Et pişmeden önce 30 dk oda sıcaklığı, sonra 5–10 dk dinlendirme. Önceki günden marine isteğe bağlı, hesaba katılmadı.",
+  "slug": "dieser-raeuberbraten-ist-so-zart-dass-er-auf-der-zunge-zergeht",
+  "title": "Räuberbraten mit Senf-Ketchup-Kruste und Rahmsoße",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-raeuberbraten-ist-so-zart-dass-er-auf-der-zunge-zergeht",
+  "published": true
+ },
+ {
+  "id": 158,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 270,
+   "restTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban soğuması ~45 dk; meyve katmanı 30 dk + min. 4 s soğutma (ipucu).",
+  "slug": "blaubeerkuchen-vom-blech-cremig-fruchtig-einfach-unwiderstehlich",
+  "title": "Blaubeerkuchen vom Blech mit Sahnehaube",
+  "url": "https://goldene-rezepte.com/rezepte/blaubeerkuchen-vom-blech-cremig-fruchtig-einfach-unwiderstehlich",
+  "published": true
+ },
+ {
+  "id": 160,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taslak. Rulo kesmeden önce 10 dk soğutulur.",
+  "slug": "hackfleisch-roellchen-aus-dem-ofen-knusprig-saftig-schnell-gemacht",
+  "title": "Hackfleisch-Röllchen aus dem Ofen",
+  "url": "https://goldene-rezepte.com/rezepte/hackfleisch-roellchen-aus-dem-ofen-knusprig-saftig-schnell-gemacht",
+  "published": false
+ },
+ {
+  "id": 165,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban soğuması ~45 dk; krema 1–2 s + ayna 2–3 s soğutma (toplam ~4 s).",
+  "slug": "zitronen-joghurt-torte-mit-zitronenspiegel",
+  "title": "Zitronen-Joghurt-Torte mit Zitronenspiegel",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-joghurt-torte-mit-zitronenspiegel",
+  "published": true
+ },
+ {
+  "id": 168,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 10 dk şişer; kurabiyeler tamamen soğur (~20 dk).",
+  "servingsUnit": "Stück",
+  "slug": "weiche-apfelplaetzchen-mit-haferflocken",
+  "title": "Weiche Apfelplätzchen mit Haferflocken",
+  "url": "https://goldene-rezepte.com/rezepte/weiche-apfelplaetzchen-mit-haferflocken",
+  "published": true
+ },
+ {
+  "id": 169,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 30,
+   "proofTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "İlk mayalanma 30 dk + ikinci 15 dk; glazür için soğuma ~30 dk.",
+  "slug": "nusszopf-mit-zuckerguss",
+  "title": "Nusszopf mit Zuckerguss",
+  "url": "https://goldene-rezepte.com/rezepte/nusszopf-mit-zuckerguss",
+  "published": true
+ },
+ {
+  "id": 171,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 180,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kek soğuması ~30 dk; süt karışımı sonrası min. 2–3 s soğutma (en iyisi gece).",
+  "slug": "trilece-milchkuchen-mit-karamellschicht",
+  "title": "Trilece: Milchkuchen mit Karamellschicht",
+  "url": "https://goldene-rezepte.com/rezepte/trilece-milchkuchen-mit-karamellschicht",
+  "published": true
+ },
+ {
+  "id": 172,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "maulwurf-muffins",
+  "title": "Maulwurf-Muffins",
+  "url": "https://goldene-rezepte.com/rezepte/maulwurf-muffins",
+  "published": true
+ },
+ {
+  "id": 175,
+  "source": "geschätzt",
+  "fields": {
+   "marinateTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Tavuk yoğurt ve baharatta 30 dk marine edilir.",
+  "slug": "butter-chicken-mit-knoblauchsauce-und-pommes",
+  "title": "Butter Chicken mit Knoblauchsauce und Pommes",
+  "url": "https://goldene-rezepte.com/rezepte/butter-chicken-mit-knoblauchsauce-und-pommes",
+  "published": true
+ },
+ {
+  "id": 176,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Patates hamuru tamamen soğur (~60 dk). 'Ziehen lassen' 20–25 dk zaten pişirme süresinde.",
+  "slug": "kartoffelknoedel-aus-gekochten-kartoffeln",
+  "title": "Kartoffelknödel aus gekochten Kartoffeln",
+  "url": "https://goldene-rezepte.com/rezepte/kartoffelknoedel-aus-gekochten-kartoffeln",
+  "published": true
+ },
+ {
+  "id": 177,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "diese-blaetterteig-schinken-kaese-haeppchen-sind-sofort-weg-knusprig-kaesig-perfekt-fuer-gaeste",
+  "title": "Blätterteig-Schinken-Käse-Häppchen für Gäste",
+  "url": "https://goldene-rezepte.com/rezepte/diese-blaetterteig-schinken-kaese-haeppchen-sind-sofort-weg-knusprig-kaesig-perfekt-fuer-gaeste",
+  "published": true
+ },
+ {
+  "id": 178,
+  "source": "aus Text",
+  "fields": {
+   "proofTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "servingsUnit": "Stück",
+  "slug": "diese-berliner-schrippen-sind-wie-vom-baecker-knusprig-luftig-einfach-genial",
+  "title": "Berliner Schrippen",
+  "url": "https://goldene-rezepte.com/rezepte/diese-berliner-schrippen-sind-wie-vom-baecker-knusprig-luftig-einfach-genial",
+  "published": true
+ },
+ {
+  "id": 179,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kesmeden önce 10 dk dinlendirme.",
+  "slug": "kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "title": "Kartoffel-Hackfleisch-Auflauf mit Käsekruste",
+  "url": "https://goldene-rezepte.com/rezepte/kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "published": true
+ },
+ {
+  "id": 181,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur min. 30 dk soğutma; tartlet tabanları ve krema soğuması ~30 dk.",
+  "servingsUnit": "Stück",
+  "slug": "mini-fruchttoertchen-knusprig-cremig-einfach-unwiderstehlich",
+  "title": "Mini-Fruchttörtchen mit Vanillecreme",
+  "url": "https://goldene-rezepte.com/rezepte/mini-fruchttoertchen-knusprig-cremig-einfach-unwiderstehlich",
+  "published": true
+ },
+ {
+  "id": 184,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 210,
+   "restTime": 15
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban 30 dk + torta 2–3 s + glazür sonrası kısa soğutma 30 dk; glazür soğuması ~15 dk.",
+  "slug": "pistazien-schokoladen-torte-cremig-samtig-wie-vom-konditor",
+  "title": "Pistazien-Schokoladen-Torte",
+  "url": "https://goldene-rezepte.com/rezepte/pistazien-schokoladen-torte-cremig-samtig-wie-vom-konditor",
+  "published": true
+ },
+ {
+  "id": 185,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor (önceden hazırlama isteğe bağlı, salatalık süzme paralel).",
+  "slug": "mafia-topf-wuerzig-cremig-perfekt-zum-vorbereiten",
+  "title": "Mafia-Topf mit Hackfleisch",
+  "url": "https://goldene-rezepte.com/rezepte/mafia-topf-wuerzig-cremig-perfekt-zum-vorbereiten",
+  "published": true
+ },
+ {
+  "id": 187,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor (yalnızca saklama notu).",
+  "slug": "cremige-tortellini-mit-haehnchen-schmand-in-nur-10-minuten-fertig",
+  "title": "Tortellini mit Hähnchen, Paprika und Schmand",
+  "url": "https://goldene-rezepte.com/rezepte/cremige-tortellini-mit-haehnchen-schmand-in-nur-10-minuten-fertig",
+  "published": true
+ },
+ {
+  "id": 195,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor (köpürme pişirme süresinde).",
+  "slug": "hackfleisch-kaese-suppe-cremig-wuerzig-herzhaft-mit-tomaten",
+  "title": "Hackfleisch-Käse-Suppe mit Tomaten",
+  "url": "https://goldene-rezepte.com/rezepte/hackfleisch-kaese-suppe-cremig-wuerzig-herzhaft-mit-tomaten",
+  "published": true
+ },
+ {
+  "id": 202,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 480
+  },
+  "timeNote": "über Nacht durchziehen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Salata gece buzdolabında dinlenmeli (başlıkta da 'über Nacht').",
+  "slug": "uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "title": "Chinakohl-Salat über Nacht",
+  "url": "https://goldene-rezepte.com/rezepte/uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "published": true
+ },
+ {
+  "id": 203,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor.",
+  "slug": "hexensuppe-cremig-wuerzig-herrlich-waermend",
+  "title": "Hexensuppe mit Hähnchen und Schmelzkäse",
+  "url": "https://goldene-rezepte.com/rezepte/hexensuppe-cremig-wuerzig-herrlich-waermend",
+  "published": true
+ },
+ {
+  "id": 204,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Adım 2–3 s, ipucu 4 s (en iyisi gece); 4 s alındı.",
+  "slug": "waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "title": "Waffelkuchen ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "published": true
+ },
+ {
+  "id": 205,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırından sonra 5–10 dk dinlendirme.",
+  "slug": "ueberbackenes-kartoffelgratin-wie-bei-mama-cremig-herzhaft-goldbraun",
+  "title": "Überbackenes Kartoffelgratin mit Schinken",
+  "url": "https://goldene-rezepte.com/rezepte/ueberbackenes-kartoffelgratin-wie-bei-mama-cremig-herzhaft-goldbraun",
+  "published": true
+ },
+ {
+  "id": 206,
+  "source": "aus Text",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "brokkoli-kartoffel-auflauf-cremig-herzhaft-einfach-unglaublich-lecker",
+  "title": "Brokkoli-Kartoffel-Auflauf",
+  "url": "https://goldene-rezepte.com/rezepte/brokkoli-kartoffel-auflauf-cremig-herzhaft-einfach-unglaublich-lecker",
+  "published": true
+ },
+ {
+  "id": 208,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor.",
+  "slug": "peking-suppe-mit-haehnchen-wuerzig-leicht-scharf-wunderbar-waermend",
+  "title": "Peking-Suppe mit Hähnchen",
+  "url": "https://goldene-rezepte.com/rezepte/peking-suppe-mit-haehnchen-wuerzig-leicht-scharf-wunderbar-waermend",
+  "published": true
+ },
+ {
+  "id": 212,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 35
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Patlıcan 15 dk su çeker; fırından sonra 20 dk dinlenir (adım 5, ipucu 20 dk; uzun olan alındı).",
+  "slug": "moussaka-wuerzig-herzhaft-ein-griechischer-klassiker",
+  "title": "Moussaka mit Kartoffeln und Auberginen",
+  "url": "https://goldene-rezepte.com/rezepte/moussaka-wuerzig-herzhaft-ein-griechischer-klassiker",
+  "published": true
+ },
+ {
+  "id": 213,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 10 dk dinlenir.",
+  "slug": "huettenkaese-taler-mit-haferflocken-knusprig-saftig-ein-leichter-snack",
+  "title": "Hüttenkäse-Taler mit Haferflocken",
+  "url": "https://goldene-rezepte.com/rezepte/huettenkaese-taler-mit-haferflocken-knusprig-saftig-ein-leichter-snack",
+  "published": true
+ },
+ {
+  "id": 215,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Puding ~10 dk soğur; min. 3–4 s soğutma (en iyisi gece).",
+  "slug": "blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "title": "Kühlschrankkuchen ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "published": true
+ },
+ {
+  "id": 217,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor.",
+  "slug": "curry-hack-pfanne-mit-nudeln-cremig-wuerzig-echtes-familienessen",
+  "title": "Curry-Hack-Pfanne mit Nudeln",
+  "url": "https://goldene-rezepte.com/rezepte/curry-hack-pfanne-mit-nudeln-cremig-wuerzig-echtes-familienessen",
+  "published": true
+ },
+ {
+  "id": 219,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kalıpta tamamen soğumalı (~60 dk).",
+  "slug": "apfel-haferflocken-kuchen-ohne-zucker-natuerlich-suess-herrlich-saftig",
+  "title": "Apfel-Haferflocken-Kuchen ohne Zucker",
+  "url": "https://goldene-rezepte.com/rezepte/apfel-haferflocken-kuchen-ohne-zucker-natuerlich-suess-herrlich-saftig",
+  "published": true
+ },
+ {
+  "id": 223,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240,
+   "restTime": 15
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Jelatin hafif soğur; krema min. 3 s + ardından Guss sertleşmesi (~1 s).",
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "title": "Orangen-Schmandkuchen",
+  "url": "https://goldene-rezepte.com/rezepte/orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "published": true
+ },
+ {
+  "id": 226,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 270
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban 20–30 dk + min. 4 s soğutma (en iyisi gece).",
+  "slug": "spekulatiuskuchen-ohne-backen",
+  "title": "Spekulatiuskuchen ohne Backen mit Frischkäsecreme",
+  "url": "https://goldene-rezepte.com/rezepte/spekulatiuskuchen-ohne-backen",
+  "published": true
+ },
+ {
+  "id": 227,
+  "source": "aus Text",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "soljanka-mit-gulasch-und-wuerstchen",
+  "title": "Soljanka mit Gulasch und Würstchen – deftiger Eintopf",
+  "url": "https://goldene-rezepte.com/rezepte/soljanka-mit-gulasch-und-wuerstchen",
+  "published": true
+ },
+ {
+  "id": 229,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 210,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kek soğuması ~60 dk; kubbe 30 dk + 'birkaç saat' çikolata sertleşmesi (~3 s).",
+  "slug": "kiesgrubenkuchen-mit-mandarinen-und-schokolade",
+  "title": "Kiesgrubenkuchen mit Mandarinen und Schokoladenguss",
+  "url": "https://goldene-rezepte.com/rezepte/kiesgrubenkuchen-mit-mandarinen-und-schokolade",
+  "published": true
+ },
+ {
+  "id": 230,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "bananentorte-mit-puddingcreme",
+  "title": "Bananentorte mit Puddingcreme auf Mürbeteig",
+  "url": "https://goldene-rezepte.com/rezepte/bananentorte-mit-puddingcreme",
+  "published": true
+ },
+ {
+  "id": 231,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 15,
+   "proofTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Maya aktivasyonu 10–15 dk; mayalanma 1 s; glazür soğuması kısa.",
+  "slug": "fladenbrot-mit-sesam-und-mehlglasur",
+  "title": "Fladenbrot mit Sesam und Mehlglasur",
+  "url": "https://goldene-rezepte.com/rezepte/fladenbrot-mit-sesam-und-mehlglasur",
+  "published": true
+ },
+ {
+  "id": 233,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 120
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Krema 1 s + glazür sonrası 1 s soğutma.",
+  "slug": "schokokeks-kuchen-ohne-backen-mit-selbstgemachter-vanillecreme",
+  "title": "Schokokeks-Kuchen ohne Backen mit selbstgemachter Vanillecreme",
+  "url": "https://goldene-rezepte.com/rezepte/schokokeks-kuchen-ohne-backen-mit-selbstgemachter-vanillecreme",
+  "published": true
+ },
+ {
+  "id": 235,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban 30 dk + 1 s (daha iyi 3–4 s) soğutma. Ricotta süzme paralel.",
+  "slug": "angel-pie-ohne-backen-mit-ricotta-und-kokos",
+  "title": "Angel Pie ohne Backen mit Ricotta und Kokos",
+  "url": "https://goldene-rezepte.com/rezepte/angel-pie-ohne-backen-mit-ricotta-und-kokos",
+  "published": true
+ },
+ {
+  "id": 239,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 90,
+   "restTime": 140
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Taban tamamen soğumalı (2 s; 'birkaç saat/gece' isteğe bağlı); ganaj soğuması ~20 dk; torta 30 dk + 1 s soğutma.",
+  "slug": "schokotorte-mit-mascarpone-creme-und-ganache",
+  "title": "Schokotorte mit Mascarpone-Creme und Ganache",
+  "url": "https://goldene-rezepte.com/rezepte/schokotorte-mit-mascarpone-creme-und-ganache",
+  "published": true
+ },
+ {
+  "id": 240,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 70,
+   "proofTime": 85
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Maya 10 dk; mayalanma 60 + 25 dk; ekmek tamamen soğur (~60 dk).",
+  "slug": "bauernbrot-mit-roggen-und-weizenmehl-und-brotgewuerz",
+  "title": "Bauernbrot mit Roggen- und Weizenmehl und Brotgewürz",
+  "url": "https://goldene-rezepte.com/rezepte/bauernbrot-mit-roggen-und-weizenmehl-und-brotgewuerz",
+  "published": true
+ },
+ {
+  "id": 241,
+  "source": "aus Text",
+  "fields": {
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "flaedlesuppe-mit-pfannkuchenstreifen-und-gemuese",
+  "title": "Flädlesuppe mit Pfannkuchenstreifen und Gemüse",
+  "url": "https://goldene-rezepte.com/rezepte/flaedlesuppe-mit-pfannkuchenstreifen-und-gemuese",
+  "published": true
+ },
+ {
+  "id": 242,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 10,
+   "proofTime": 95
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Maya 15 dk + 1 s + 15–20 dk mayalanma; kızaran berlinerlerin süzülüp soğuması.",
+  "slug": "berliner-pfannkuchen-mit-erdbeermarmelade",
+  "title": "Berliner Pfannkuchen mit Erdbeermarmelade",
+  "url": "https://goldene-rezepte.com/rezepte/berliner-pfannkuchen-mit-erdbeermarmelade",
+  "published": true
+ },
+ {
+  "id": 244,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Min. 4 s (en iyisi gece).",
+  "slug": "eierlikoer-tiramisu-mit-mascarpone",
+  "title": "Eierlikör-Tiramisu mit Mascarpone",
+  "url": "https://goldene-rezepte.com/rezepte/eierlikoer-tiramisu-mit-mascarpone",
+  "published": true
+ },
+ {
+  "id": 246,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30,
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Yumurta soğuması ~20 dk; röllchen min. 30 dk soğutulur.",
+  "slug": "schinkenroellchen-mit-eiersalat-fuellung",
+  "title": "Schinkenröllchen mit Eiersalat-Füllung",
+  "url": "https://goldene-rezepte.com/rezepte/schinkenroellchen-mit-eiersalat-fuellung",
+  "published": true
+ },
+ {
+  "id": 247,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 65,
+   "proofTime": 585
+  },
+  "timeNote": "über Nacht im Kühlschrank reifen lassen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur gece buzdolabında (min. 8 s); sonra 1 s + 30–60 dk mayalanma; soğuma ~60 dk.",
+  "slug": "geflochtenes-briochebrot-aus-fuenf-straengen",
+  "title": "Geflochtenes Briochebrot aus fünf Strängen",
+  "url": "https://goldene-rezepte.com/rezepte/geflochtenes-briochebrot-aus-fuenf-straengen",
+  "published": true
+ },
+ {
+  "id": 251,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 90
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "1–2 s buzdolabı.",
+  "slug": "schokowolke-mit-mascarpone-und-quark",
+  "title": "Luftige Schokowolke mit Mascarpone und Nutella",
+  "url": "https://goldene-rezepte.com/rezepte/schokowolke-mit-mascarpone-und-quark",
+  "published": true
+ },
+ {
+  "id": 252,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 100
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kalıpta 10 dk + tamamen soğuma ~60 dk + glazür sertleşmesi ~30 dk.",
+  "slug": "saftiger-nusskuchen-mit-haselnussglasur",
+  "title": "Saftiger Nusskuchen mit Haselnussglasur",
+  "url": "https://goldene-rezepte.com/rezepte/saftiger-nusskuchen-mit-haselnussglasur",
+  "published": true
+ },
+ {
+  "id": 253,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "kartoffel-mozzarella-sticks-aus-dem-ofen",
+  "title": "Kartoffel-Mozzarella-Sticks aus dem Ofen",
+  "url": "https://goldene-rezepte.com/rezepte/kartoffel-mozzarella-sticks-aus-dem-ofen",
+  "published": true
+ },
+ {
+  "id": 254,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 15
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Sos 15–30 dk dinlendirilir (köfte hazırlanırken paralel; alt sınır).",
+  "slug": "hausgemachter-big-burger-mit-cheddar-und-burger-sauce",
+  "title": "Hausgemachter Big Burger mit Cheddar und Burger-Sauce",
+  "url": "https://goldene-rezepte.com/rezepte/hausgemachter-big-burger-mit-cheddar-und-burger-sauce",
+  "published": true
+ },
+ {
+  "id": 255,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "mandarinen-biskuitrolle-mit-quark-sahne-creme",
+  "title": "Mandarinen-Biskuitrolle mit Quark-Sahne-Creme",
+  "url": "https://goldene-rezepte.com/rezepte/mandarinen-biskuitrolle-mit-quark-sahne-creme",
+  "published": true
+ },
+ {
+  "id": 256,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 30,
+   "proofTime": 75
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 60 dk + şekil verdikten sonra 15 dk mayalanma; pişen çörekler tamamen soğur (~30 dk). Puding soğuması paralel.",
+  "servingsUnit": "Stück",
+  "slug": "streuselbroetchen-mit-vanillepudding-fuellung",
+  "title": "Streuselbrötchen mit Vanillepudding-Füllung",
+  "url": "https://goldene-rezepte.com/rezepte/streuselbroetchen-mit-vanillepudding-fuellung",
+  "published": true
+ },
+ {
+  "id": 257,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "stollenkonfekt-mit-quark",
+  "title": "Saftiges Stollenkonfekt mit Quark",
+  "url": "https://goldene-rezepte.com/rezepte/stollenkonfekt-mit-quark",
+  "published": true
+ },
+ {
+  "id": 258,
+  "source": "geschätzt",
+  "fields": {
+   "marinateTime": 120
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Et min. 1–2 s marine edilir (en iyisi gece); üst sınır 2 s. Kürdan ıslatma paralel.",
+  "slug": "schaschlik-wie-vom-imbiss",
+  "title": "Saftiges Schaschlik wie vom Imbiss",
+  "url": "https://goldene-rezepte.com/rezepte/schaschlik-wie-vom-imbiss",
+  "published": true
+ },
+ {
+  "id": 259,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 210,
+   "restTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kek tabanı soğuması ~60 dk; krema sonrası 30 dk + min. 3 s soğutma (en iyisi gece).",
+  "slug": "mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "title": "Mohnkuchen mit Vanillecreme und Schokoglasur",
+  "url": "https://goldene-rezepte.com/rezepte/mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "published": true
+ },
+ {
+  "id": 260,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30,
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Et 30 dk önceden soğutulur; fırından sonra 5–10 dk dinlenir.",
+  "slug": "leberkaese-aus-dem-backofen",
+  "title": "Hausgemachter Leberkäse aus dem Backofen",
+  "url": "https://goldene-rezepte.com/rezepte/leberkaese-aus-dem-backofen",
+  "published": true
+ },
+ {
+  "id": 261,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "15–30 dk buzdolabında dinlenir.",
+  "slug": "klassischer-fleischsalat",
+  "title": "Klassischer Fleischsalat wie vom Metzger",
+  "url": "https://goldene-rezepte.com/rezepte/klassischer-fleischsalat",
+  "published": true
+ },
+ {
+  "id": 263,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 200,
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Beşamel hafif soğur; min. 3 s (en iyisi gece) + paneleme sonrası 15–20 dk soğutma.",
+  "slug": "schinken-kaese-kroketten-aus-dem-airfryer",
+  "title": "Schinken-Käse-Kroketten aus dem Airfryer",
+  "url": "https://goldene-rezepte.com/rezepte/schinken-kaese-kroketten-aus-dem-airfryer",
+  "published": true
+ },
+ {
+  "id": 264,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 480
+  },
+  "timeNote": "über Nacht durchziehen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Salata gece buzdolabında dinlenmeli (adım).",
+  "slug": "klassischer-bohnensalat",
+  "title": "Klassischer Bohnensalat mit Zwiebeln und Essig-Öl-Dressing",
+  "url": "https://goldene-rezepte.com/rezepte/klassischer-bohnensalat",
+  "published": true
+ },
+ {
+  "id": 265,
+  "source": "aus Text",
+  "fields": {
+   "proofTime": 60,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "baguette-selber-backen-ohne-knetmaschine",
+  "title": "Baguette selber backen ohne Knetmaschine",
+  "url": "https://goldene-rezepte.com/rezepte/baguette-selber-backen-ohne-knetmaschine",
+  "published": true
+ },
+ {
+  "id": 266,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "knoblauch-kraeuter-kaesebrot-ohne-hefe",
+  "title": "Knoblauch-Kräuter-Käsebrot ohne Hefe",
+  "url": "https://goldene-rezepte.com/rezepte/knoblauch-kraeuter-kaesebrot-ohne-hefe",
+  "published": true
+ },
+ {
+  "id": 267,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor (güveç süresi cook içinde).",
+  "slug": "rouladentopf-mit-zwiebeln-und-speck",
+  "title": "Herzhafter Rouladentopf mit Zwiebeln und Speck",
+  "url": "https://goldene-rezepte.com/rezepte/rouladentopf-mit-zwiebeln-und-speck",
+  "published": true
+ },
+ {
+  "id": 268,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 90,
+   "restTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Tabanın soğuması ~45 dk; krema 1–2 s sertleşme (en iyisi önceden gece).",
+  "slug": "bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "title": "Bananenschnitten mit Vanillecreme und Schokoglasur",
+  "url": "https://goldene-rezepte.com/rezepte/bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "published": true
+ },
+ {
+  "id": 269,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 45,
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Karnabahar tamamen soğur (~30 dk); salata 30–60 dk dinlenir.",
+  "slug": "cremiger-blumenkohl-schinken-salat",
+  "title": "Cremiger Blumenkohl-Schinken-Salat",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-blumenkohl-schinken-salat",
+  "published": true
+ },
+ {
+  "id": 270,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 90
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Tepside tamamen soğuma ~60 dk + Guss sertleşmesi ~30 dk.",
+  "slug": "quark-mohnkuchen-vom-blech-mit-zitronenguss",
+  "title": "Quark-Mohnkuchen vom Blech mit Zitronenguss",
+  "url": "https://goldene-rezepte.com/rezepte/quark-mohnkuchen-vom-blech-mit-zitronenguss",
+  "published": true
+ },
+ {
+  "id": 271,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 90
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Dolgu ılığa soğur (~20 dk); kalıpta 10 dk + tamamen soğuma ~60 dk.",
+  "slug": "mohnkuchen-mit-streuseln",
+  "title": "Mohnkuchen mit Streuseln aus der Springform",
+  "url": "https://goldene-rezepte.com/rezepte/mohnkuchen-mit-streuseln",
+  "published": true
+ },
+ {
+  "id": 272,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Fırından sonra 5–10 dk dinlenir.",
+  "slug": "franzoesischer-zwiebelhackbraten-mit-kaese",
+  "title": "Französischer Zwiebelhackbraten mit Käse überbacken",
+  "url": "https://goldene-rezepte.com/rezepte/franzoesischer-zwiebelhackbraten-mit-kaese",
+  "published": true
+ },
+ {
+  "id": 273,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 45
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "30–60 dk buzdolabı.",
+  "slug": "luftiges-zitronen-quarkdessert-ohne-backen",
+  "title": "Luftiges Zitronen-Quarkdessert ohne Backen",
+  "url": "https://goldene-rezepte.com/rezepte/luftiges-zitronen-quarkdessert-ohne-backen",
+  "published": true
+ },
+ {
+  "id": 275,
+  "source": "aus Text",
+  "fields": {
+   "restTime": 10
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "saftiger-mandarinen-quarkkuchen-ohne-boden",
+  "title": "Saftiger Mandarinen-Quarkkuchen ohne Boden",
+  "url": "https://goldene-rezepte.com/rezepte/saftiger-mandarinen-quarkkuchen-ohne-boden",
+  "published": true
+ },
+ {
+  "id": 277,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor.",
+  "slug": "braune-sosse-selber-machen-wie-bei-oma",
+  "title": "Braune Soße selber machen wie bei Oma",
+  "url": "https://goldene-rezepte.com/rezepte/braune-sosse-selber-machen-wie-bei-oma",
+  "published": true
+ },
+ {
+  "id": 281,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 25,
+   "freezeTime": 90
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Toplar dondurucuda 1–2 s; çikolata sertleşmesi 20–30 dk buzdolabı.",
+  "servingsUnit": "Stück",
+  "slug": "kokos-schoko-pralinen-mit-joghurt",
+  "title": "Kokos-Schoko-Pralinen mit Joghurt",
+  "url": "https://goldene-rezepte.com/rezepte/kokos-schoko-pralinen-mit-joghurt",
+  "published": true
+ },
+ {
+  "id": 283,
+  "source": "nur Einheit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": false,
+  "timesEstimated": false,
+  "why": "Adet birimi (Stück) önerisi.",
+  "servingsUnit": "Stück",
+  "slug": "donauwellen-muffins-mit-vanillecreme",
+  "title": "Donauwellen-Muffins mit Vanillecreme",
+  "url": "https://goldene-rezepte.com/rezepte/donauwellen-muffins-mit-vanillecreme",
+  "published": true
+ },
+ {
+  "id": 286,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 510,
+   "restTime": 50
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Krep hamuru 20 dk + krepler soğur (~30 dk); torta gece buzdolabı + ganaj sertleşmesi ~30 dk.",
+  "slug": "schoko-crepe-torte-mit-pfirsichen-und-kirschen",
+  "title": "Schoko-Crêpe-Torte mit Pfirsichen und Kirschen",
+  "url": "https://goldene-rezepte.com/rezepte/schoko-crepe-torte-mit-pfirsichen-und-kirschen",
+  "published": true
+ },
+ {
+  "id": 287,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 5,
+   "marinateTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "'Birkaç saat, en iyisi gece' marine; en az 4 s alındı. Pişince 5 dk dinlenir.",
+  "slug": "honig-knoblauch-rippchen-aus-dem-ofen",
+  "title": "Honig-Knoblauch-Rippchen aus dem Ofen",
+  "url": "https://goldene-rezepte.com/rezepte/honig-knoblauch-rippchen-aus-dem-ofen",
+  "published": true
+ },
+ {
+  "id": 289,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Toplar min. 1 s soğutulur.",
+  "servingsUnit": "Stück",
+  "slug": "tiramisu-pralinen-mit-mascarpone-und-espresso",
+  "title": "Tiramisu-Pralinen mit Mascarpone und Espresso",
+  "url": "https://goldene-rezepte.com/rezepte/tiramisu-pralinen-mit-mascarpone-und-espresso",
+  "published": true
+ },
+ {
+  "id": 290,
+  "source": "geschätzt",
+  "fields": {
+   "marinateTime": 1440
+  },
+  "timeNote": "24 bis 48 Stunden beizen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Et rotvein-buttermilch içinde 24–48 s bekler (en az 24 s alındı).",
+  "slug": "wildschweingulasch-in-rotwein-und-buttermilch",
+  "title": "Wildschweingulasch in Rotwein und Buttermilch",
+  "url": "https://goldene-rezepte.com/rezepte/wildschweingulasch-in-rotwein-und-buttermilch",
+  "published": true
+ },
+ {
+  "id": 291,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 180,
+   "restTime": 70
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Bisküvi soğuması ~60 dk, jelatin ~10 dk; torta min. 2 s + ayna sertleşmesi ~1 s.",
+  "slug": "nuss-eierlikoer-torte",
+  "title": "Nuss-Eierlikör-Torte mit Haselnussbiskuit",
+  "url": "https://goldene-rezepte.com/rezepte/nuss-eierlikoer-torte",
+  "published": true
+ },
+ {
+  "id": 292,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 20
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Hamur 5–10 dk şişer; kurabiyeler ~10 dk soğur.",
+  "servingsUnit": "Stück",
+  "slug": "apfel-haferflocken-kekse-mit-quark",
+  "title": "Apfel-Haferflocken-Kekse mit Quark",
+  "url": "https://goldene-rezepte.com/rezepte/apfel-haferflocken-kekse-mit-quark",
+  "published": true
+ },
+ {
+  "id": 293,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 180
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Min. 3 s (en iyisi gece).",
+  "slug": "kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "title": "Käse-Sahne-Schnitten mit Mandarinen und Waffeln",
+  "url": "https://goldene-rezepte.com/rezepte/kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "published": true
+ },
+ {
+  "id": 295,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 125,
+   "proofTime": 75,
+   "marinateTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kuru üzüm min. 30 dk rom'da; maya 10 dk; mayalanma 60–90 dk; 20–30 dk dinlenme; stollen tamamen soğuması ~90 dk.",
+  "slug": "weihnachts-butterstollen-nach-omas-art",
+  "title": "Saftiger Weihnachts-Butterstollen nach Omas Art",
+  "url": "https://goldene-rezepte.com/rezepte/weihnachts-butterstollen-nach-omas-art",
+  "published": true
+ },
+ {
+  "id": 296,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor (patlıcan seçeneği isteğe bağlı).",
+  "slug": "tuerkische-fake-manti-mit-hackfleisch",
+  "title": "Türkische Fake Mantı mit Hackfleisch und Knoblauchjoghurt",
+  "url": "https://goldene-rezepte.com/rezepte/tuerkische-fake-manti-mit-hackfleisch",
+  "published": true
+ },
+ {
+  "id": 297,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 480,
+   "restTime": 60
+  },
+  "timeNote": "über Nacht kühlen",
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "İrmik tabanı soğuması ~60 dk; gece buzdolabı zorunlu (adım).",
+  "slug": "iss-mich-doof-kuchen-mit-griessboden",
+  "title": "Iss-mich-doof-Kuchen mit Grießboden, Vanillecreme und Schokolade",
+  "url": "https://goldene-rezepte.com/rezepte/iss-mich-doof-kuchen-mit-griessboden",
+  "published": true
+ },
+ {
+  "id": 301,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "orangen-spekulatius-dessert-mit-mascarponecreme",
+  "title": "Orangen-Spekulatius-Dessert mit Mascarponecreme im Glas",
+  "url": "https://goldene-rezepte.com/rezepte/orangen-spekulatius-dessert-mit-mascarponecreme",
+  "published": true
+ },
+ {
+  "id": 303,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor.",
+  "slug": "cremige-zucchinisuppe-mit-kartoffeln-und-sahne",
+  "title": "Cremige Zucchinisuppe mit Kartoffeln und Sahne",
+  "url": "https://goldene-rezepte.com/rezepte/cremige-zucchinisuppe-mit-kartoffeln-und-sahne",
+  "published": true
+ },
+ {
+  "id": 305,
+  "source": "geschätzt",
+  "fields": {
+   "chillTime": 25
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "20–30 dk buzdolabında dinlenir.",
+  "slug": "klassischer-wurstsalat-mit-senfdressing",
+  "title": "Klassischer Wurstsalat mit Gewürzgurken und Senfdressing",
+  "url": "https://goldene-rezepte.com/rezepte/klassischer-wurstsalat-mit-senfdressing",
+  "published": true
+ },
+ {
+  "id": 307,
+  "source": "geschätzt",
+  "fields": {
+   "restTime": 30
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": true,
+  "why": "Kalıpta birkaç dk + ızgarada tamamen soğuma.",
+  "servingsUnit": "Stück",
+  "slug": "kaesekuchen-muffins-mit-mandarinen",
+  "title": "Saftige Käsekuchen-Muffins mit Mandarinen",
+  "url": "https://goldene-rezepte.com/rezepte/kaesekuchen-muffins-mit-mandarinen",
+  "published": true
+ },
+ {
+  "id": 308,
+  "source": "aus Text",
+  "fields": {
+   "marinateTime": 240
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "slug": "chinesisches-rindfleisch-mit-zwiebeln-und-sojasosse",
+  "title": "Chinesisches Rindfleisch mit Zwiebeln und Sojasoße wie im Restaurant",
+  "url": "https://goldene-rezepte.com/rezepte/chinesisches-rindfleisch-mit-zwiebeln-und-sojasosse",
+  "published": true
+ },
+ {
+  "id": 310,
+  "source": "keine Wartezeit",
+  "fields": {},
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Bekleme gerekmiyor.",
+  "slug": "bauerntopf-mit-hackfleisch-kartoffeln-und-paprika",
+  "title": "Deftiger Bauerntopf mit Hackfleisch, Kartoffeln und Paprika",
+  "url": "https://goldene-rezepte.com/rezepte/bauerntopf-mit-hackfleisch-kartoffeln-und-paprika",
+  "published": true
+ },
+ {
+  "id": 312,
+  "source": "aus Text",
+  "fields": {
+   "chillTime": 60
+  },
+  "timeNote": null,
+  "timesReviewed": true,
+  "timesEstimated": false,
+  "why": "Süre metinde net yazıyor (tek ve kesin değer).",
+  "servingsUnit": "Stück",
+  "slug": "nougatmuetzchen-mit-schokoladenglasur",
+  "title": "Zarte Nougatmützchen mit Nüssen und Schokoladenglasur",
+  "url": "https://goldene-rezepte.com/rezepte/nougatmuetzchen-mit-schokoladenglasur",
+  "published": true
+ }
+]

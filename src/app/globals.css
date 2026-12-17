@@ -1183,6 +1183,29 @@ a.cat-btn { display: inline-block; text-decoration: none; }
   .recipe-image { aspect-ratio: auto; height: 220px; }
   .steps-list li { break-inside: avoid; }
   a { color: #000 !important; text-decoration: none; }
+  @page { size: A4; margin: 15mm; }
+  .recipe-image { break-inside: avoid; }
+  .recipe-section-title { break-after: avoid; }
 }
 .wissen-sources { font-family: system-ui, sans-serif; font-size: 0.8rem; color: var(--muted2); margin-top: 0.5rem; }
 .wissen-sources a { color: var(--muted); text-decoration: underline; }
+
+/* ── BLOG / KÜCHENWISSEN ── */
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+.blog-card { display: block; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: border-color 0.2s, transform 0.2s; height: 100%; }
+.blog-card:hover { border-color: var(--gold-dark); transform: translateY(-2px); }
+.blog-card-img { position: relative; aspect-ratio: 16 / 9; background: var(--bg3); display: flex; align-items: center; justify-content: center; font-size: 2.5rem; }
+.blog-card-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.blog-card-title { font-size: 1.1rem; font-weight: 700; line-height: 1.35; }
+.blog-card-excerpt { font-family: system-ui, sans-serif; font-size: 0.88rem; color: var(--muted); line-height: 1.6; }
+.blog-card-date { font-family: system-ui, sans-serif; font-size: 0.78rem; color: var(--muted2); }
+.blog-cats { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0.5rem; }
+.blog-list { font-family: system-ui, sans-serif; color: var(--muted); line-height: 1.8; margin: 0.5rem 0 1rem 1.4rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.blog-quote { border-left: 3px solid var(--gold); margin: 1rem 0; padding: 0.2rem 1rem; color: var(--muted); font-style: italic; font-family: system-ui, sans-serif; }
+.blog-article a { color: var(--gold); text-decoration: underline; }
+.blog-sources { font-family: system-ui, sans-serif; font-size: 0.88rem; color: var(--muted); }
+.blog-sources li { margin-bottom: 0.3rem; }
+
+
+/* Die globale nav-Regel (sticky, feste Höhe) gilt nur für die Hauptnavigation, nicht für Unter-Navigationen. */
+.pagination, .sidebar-nav { position: static; height: auto; padding-top: 0; padding-bottom: 0; background: none; backdrop-filter: none; border-bottom: 0; z-index: auto; }

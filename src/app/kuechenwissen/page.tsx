@@ -3,6 +3,10 @@ import Link from "next/link";
 import NavBar from "@/components/NavBar";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
 import ImageNote from "@/components/ImageNote";
+import BlogCard from "@/components/BlogCard";
+import { getCategoriesWithCounts, getPublishedPosts } from "@/lib/blog";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: "Küchenwissen: Backen und Kochen Grundlagen – GoldeneRezepte",
@@ -94,17 +98,30 @@ const ITEMS: Item[] = [
   },
 ];
 
-export default function KuechenwissenPage() {
+export default async function KuechenwissenPage() {
+  // Blog-Tabellen können vor der Migration noch fehlen: dann einfach nur die Grundlagen zeigen.
+  const posts = await getPublishedPosts().catch(() => []);
+  const cats = await getCategoriesWithCounts().catch(() => []);
   return (
     <>
       <NavBar />
       <div className="container section" style={{ maxWidth: "820px" }}>
         <h1 className="section-title">Küchenwissen</h1>
-        <p className="section-subtitle">Grundlagen für Backen und Kochen, kurz erklärt. Die Zahlen sind Richtwerte aus der Praxis.</p>
+        <p className="section-subtitle">Grundlagen und Hintergründe für Backen und Kochen.</p>
 
-        <nav aria-label="Inhalt" className="wissen-toc">
+        {cats.length > 0 && (
+          <div className="blog-cats">
+            {cats.map((c) => <Link key={c.id} href={`/kuechenwissen/kategorie/${c.slug}`} className="cat-btn">{c.name} ({c.count})</Link>)}
+          </div>
+        )}
+        {posts.length > 0 && <div className="blog-grid">{posts.map((p) => <BlogCard key={p.id} post={p} />)}</div>}
+
+        <h2 className="section-title" style={{ marginTop: posts.length ? "3rem" : "1.5rem" }}>Grundlagen kurz erklärt</h2>
+        <p className="section-subtitle">Die Zahlen sind Richtwerte aus der Praxis, die Quellen stehen jeweils darunter.</p>
+
+        <div role="navigation" aria-label="Inhalt" className="wissen-toc">
           {ITEMS.map((i) => <a key={i.id} href={`#${i.id}`}>{i.title}</a>)}
-        </nav>
+        </div>
 
         {ITEMS.map((i) => (
           <article key={i.id} id={i.id} className="wissen-item">

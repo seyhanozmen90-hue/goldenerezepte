@@ -1,0 +1,1796 @@
+[
+ {
+  "id": 1,
+  "title": "Erdbeer-Raffaello-Tiramisu",
+  "slug": "dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "url": "https://goldene-rezepte.com/rezepte/dieses-erdbeer-raffaello-tiramisu-macht-suechtig-cremig-fruchtig-einfach-himmlisch",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 4–5 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4–5 Stunden | Das Dessert mindestens 4–5 Stunden, am besten über Nacht, im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 5,
+  "title": "Erdbeer-Käsekuchen-Eiscreme-Sandwiches",
+  "slug": "erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-kaesekuchen-eiscreme-sandwiches",
+  "reasons": [
+   "freezeTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "freezeTime: mehrere Angaben (über Nacht, 1 Stunde), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "freezeTime: über Nacht | Die Mischung in eine Kastenform füllen, abdecken und über Nacht im Gefrierschrank fest werden lassen.",
+   "freezeTime: 1 Stunde | Anschließend die fertigen Eiscreme-Sandwiches für weitere 1 Stunde einfrieren."
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Schokoladen-Baiser-Torte",
+  "slug": "schokoladen-baiser-torte",
+  "url": "https://goldene-rezepte.com/rezepte/schokoladen-baiser-torte",
+  "reasons": [
+   "chillTime: mehrere Angaben (1 Stunde, 2 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 180,
+  "steps": [
+   "chillTime: 1 Stunde | Den Teig zu einer Scheibe formen, in Frischhaltefolie wickeln und mindestens 1 Stunde im Kühlschrank ruhen lassen.",
+   "chillTime: 2 Stunden | Vor dem Servieren mindestens 2 Stunden im Kühlschrank ruhen lassen, damit die Schokoladenfüllung perfekt fest wird."
+  ]
+ },
+ {
+  "id": 15,
+  "title": "Dinner Rolls aus weichem Hefeteig",
+  "slug": "fluffige-dinner-rolls-weiche-broetchen-aus-hefeteig",
+  "url": "https://goldene-rezepte.com/rezepte/fluffige-dinner-rolls-weiche-broetchen-aus-hefeteig",
+  "reasons": [
+   "proofTime: mehrere Angaben (1 Stunde, 30 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 90,
+  "steps": [
+   "proofTime: 1 Stunde | Den Teig abdecken und an einem warmen Ort etwa 1 Stunde gehen lassen, bis sich sein Volumen verdoppelt hat.",
+   "proofTime: 30 Minuten | Anschließend erneut abdecken und weitere 30 Minuten gehen lassen."
+  ]
+ },
+ {
+  "id": 20,
+  "title": "Französische Brioche aus der Kastenform",
+  "slug": "franzoesische-brioche-butterweich-locker-ein-echter-klassiker",
+  "url": "https://goldene-rezepte.com/rezepte/franzoesische-brioche-butterweich-locker-ein-echter-klassiker",
+  "reasons": [
+   "proofTime: mehrere Angaben (50 Minuten, 30 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 80,
+  "steps": [
+   "proofTime: 50 Minuten | Die Schüssel abdecken und den Teig an einem warmen Ort etwa 50 Minuten gehen lassen, bis sich das Volumen verdoppelt hat.",
+   "proofTime: 30 Minuten | Den Teig nochmals 30 Minuten gehen lassen."
+  ]
+ },
+ {
+  "id": 22,
+  "title": "Himbeer-Split-Kuchen ohne Backen",
+  "slug": "dieser-himbeer-split-kuchen-ohne-backen-ist-himmlisch-cremig-fruchtig-herrlich-erfrischend",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-himbeer-split-kuchen-ohne-backen-ist-himmlisch-cremig-fruchtig-herrlich-erfrischend",
+  "reasons": [
+   "chillTime: mehrere Angaben (15 Minuten, 3 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 195,
+  "steps": [
+   "chillTime: 15 Minuten | Anschließend den Boden für etwa 15 Minuten in den Kühlschrank stellen.",
+   "chillTime: 3 Stunden | Kühlen Den Kuchen mindestens 3 Stunden im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 23,
+  "title": "Quark-Puddingkuchen mit Baiserhaube",
+  "slug": "dieser-quark-puddingkuchen-ist-ein-klassiker-cremig-luftig-in-nur-10-minuten-vorbereitet",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-quark-puddingkuchen-ist-ein-klassiker-cremig-luftig-in-nur-10-minuten-vorbereitet",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 4 Stunden"
+  ],
+  "steps": []
+ },
+ {
+  "id": 25,
+  "title": "Vanillecreme-Kuchen ohne Backen mit Sahnehaube",
+  "slug": "dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-vanillecreme-kuchen-ohne-backen-ist-ein-traum-cremig-zart-herrlich-erfrischend",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4 Stunden | Mit Schokoraspeln oder Kakao bestreuen und mindestens 4 Stunden, besser über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 26,
+  "title": "Erdbeerwellen mit Pudding-Sahne-Creme",
+  "slug": "erdbeerwellen-mit-pudding-sahne-creme",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeerwellen-mit-pudding-sahne-creme",
+  "reasons": [
+   "chillTime: Zeitspanne 3–4 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 3–4 Stunden | Den Kuchen mindestens 3 bis 4 Stunden im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 29,
+  "title": "Regenbogen-Cheesecake ohne Backen",
+  "slug": "regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "url": "https://goldene-rezepte.com/rezepte/regenbogen-cheesecake-ohne-backen-cremig-verspielt-ein-echter-hingucker",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (15 Minuten, 4 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 15 Minuten | Für etwa 15 Minuten in den Kühlschrank stellen, damit er fest wird.",
+   "chillTime: 4 Stunden | Den Kuchen mindestens 4 Stunden, am besten über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 30,
+  "title": "Kokos-Pralinen aus drei Zutaten",
+  "slug": "kokos-pralinen-nur-3-zutaten-in-10-minuten-fertig-absolut-suechtig-machend",
+  "url": "https://goldene-rezepte.com/rezepte/kokos-pralinen-nur-3-zutaten-in-10-minuten-fertig-absolut-suechtig-machend",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 15 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 32,
+  "title": "Kokos-Pfirsich-Biskuitrolle",
+  "slug": "kokos-pfirsich-biskuitrolle",
+  "url": "https://goldene-rezepte.com/rezepte/kokos-pfirsich-biskuitrolle",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4 Stunden | Kühlen und Dekorieren Die Kokos-Pfirsich-Rolle mindestens 4 Stunden, am besten über Nacht, im Kühlschrank kalt stellen."
+  ]
+ },
+ {
+  "id": 37,
+  "title": "Zitronenkuchen mit Kondensmilch und Keksboden",
+  "slug": "zitronenkuchen-mit-kondensmilch-und-keksboden",
+  "url": "https://goldene-rezepte.com/rezepte/zitronenkuchen-mit-kondensmilch-und-keksboden",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4 Stunden | Danach mindestens 4 Stunden, am besten über Nacht, im Kühlschrank kalt stellen."
+  ]
+ },
+ {
+  "id": 39,
+  "title": "Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß",
+  "slug": "schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "url": "https://goldene-rezepte.com/rezepte/schokoladen-fudge-wie-vom-confiserie-einfach-selbst-gemacht",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 3 Stunden | Kühlen und schneiden Den Fudge mindestens 3 Stunden, am besten über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 40,
+  "title": "Zimtschnecken mit Frischkäse-Frosting",
+  "slug": "diese-zimtschnecken-mit-frischkaese-frosting-schmecken-besser-als-vom-cinnabon",
+  "url": "https://goldene-rezepte.com/rezepte/diese-zimtschnecken-mit-frischkaese-frosting-schmecken-besser-als-vom-cinnabon",
+  "reasons": [
+   "proofTime: mehrere Angaben (1 Stunde, 30 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 90,
+  "steps": [
+   "proofTime: 1 Stunde | Den Teig abdecken und an einem warmen Ort etwa 1 Stunde gehen lassen, bis sich sein Volumen verdoppelt hat.",
+   "proofTime: 30 Minuten | Den Teig nochmals etwa 30 Minuten gehen lassen."
+  ]
+ },
+ {
+  "id": 42,
+  "title": "Zitronen-Himbeer-Käsekuchen",
+  "slug": "dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-zitronen-himbeer-kaesekuchen-bringt-alle-zum-schwaermen-cremig-fruchtig-herrlich-erfrischend",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (10 Minuten, 1 Stunde, 4 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 10 Minuten | Die Mischung gleichmäßig in die Springform drücken und etwa 10 Minuten im Kühlschrank kalt stellen.",
+   "chillTime: 1 Stunde | Den Backofen ausschalten, die Ofentür einen Spalt öffnen und den Käsekuchen etwa 1 Stunde langsam abkühlen lassen.",
+   "chillTime: 4 Stunden | Kühlen und Servieren Den Käsekuchen anschließend mindestens 4 Stunden, am besten über Nacht, im Kühlschrank durchkühlen lassen."
+  ]
+ },
+ {
+  "id": 43,
+  "title": "Lemon Bars mit Mürbeteigboden",
+  "slug": "lemon-bars-mit-muerbeteigboden",
+  "url": "https://goldene-rezepte.com/rezepte/lemon-bars-mit-muerbeteigboden",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 2 Stunden"
+  ],
+  "steps": []
+ },
+ {
+  "id": 45,
+  "title": "Vanillekekse mit Marmelade",
+  "slug": "diese-vanillekekse-mit-marmelade-werden-immer-als-erstes-vernascht-buttrig-zart-herrlich-fruchtig",
+  "url": "https://goldene-rezepte.com/rezepte/diese-vanillekekse-mit-marmelade-werden-immer-als-erstes-vernascht-buttrig-zart-herrlich-fruchtig",
+  "reasons": [
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 20–30 Minuten | Falls der Teig etwas zu weich ist, ihn für 20 bis 30 Minuten im Kühlschrank ruhen lassen."
+  ]
+ },
+ {
+  "id": 51,
+  "title": "Milch-Schnitten selbst gemacht",
+  "slug": "milch-schnitten-selbst-gemacht",
+  "url": "https://goldene-rezepte.com/rezepte/milch-schnitten-selbst-gemacht",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 4 Stunden"
+  ],
+  "steps": []
+ },
+ {
+  "id": 52,
+  "title": "Joghurt-Bombe mit Erdbeerspiegel",
+  "slug": "joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "url": "https://goldene-rezepte.com/rezepte/joghurt-bombe-mit-erdbeer-spiegel-cremig-leicht-perfekt-schnittfest",
+  "reasons": [
+   "chillTime: Zeitspanne 12–24 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 12–24 Stunden | Das Sieb auf eine Schüssel setzen und alles für mindestens 12–24 Stunden im Kühlschrank abtropfen lassen."
+  ]
+ },
+ {
+  "id": 53,
+  "title": "Baileys-Kirsch-Schichtdessert mit Mascarpone",
+  "slug": "baileys-kirsch-creme-cremig-fruchtig-ein-echter-desserttraum",
+  "url": "https://goldene-rezepte.com/rezepte/baileys-kirsch-creme-cremig-fruchtig-ein-echter-desserttraum",
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 2–3 Stunden | Anschließend mindestens 2–3 Stunden im Kühlschrank durchziehen lassen, damit sich die Aromen perfekt verbinden."
+  ]
+ },
+ {
+  "id": 54,
+  "title": "Überbackener Hackfleisch-Nudelauflauf",
+  "slug": "hackfleisch-nudelauflauf-wuerzig-cremig-herrlich-ueberbacken",
+  "url": "https://goldene-rezepte.com/rezepte/hackfleisch-nudelauflauf-wuerzig-cremig-herrlich-ueberbacken",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 5–10 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 56,
+  "title": "Kirsch-Pfirsich-Galette mit Mürbeteig",
+  "slug": "kirsch-pfirsich-galette-knuspriger-muerbeteig-trifft-auf-fruchtige-kirschen-und-saftige-pfirsiche",
+  "url": "https://goldene-rezepte.com/rezepte/kirsch-pfirsich-galette-knuspriger-muerbeteig-trifft-auf-fruchtige-kirschen-und-saftige-pfirsiche",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 30 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 57,
+  "title": "Himbeer-Quark-Kuchen",
+  "slug": "himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "url": "https://goldene-rezepte.com/rezepte/himbeer-quark-kuchen-luftig-cremig-und-mit-frischen-himbeeren-ein-sommerlicher-genuss",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime über Nacht"
+  ],
+  "steps": []
+ },
+ {
+  "id": 59,
+  "title": "Zitronendessert mit nur drei Zutaten",
+  "slug": "cremiges-zitronendessert-mit-nur-drei-zutaten-frisch-samtig-und-das-perfekte-sommerdessert",
+  "url": "https://goldene-rezepte.com/rezepte/cremiges-zitronendessert-mit-nur-drei-zutaten-frisch-samtig-und-das-perfekte-sommerdessert",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 4 Stunden"
+  ],
+  "steps": []
+ },
+ {
+  "id": 60,
+  "title": "Rindersteak-Würfel mit Chimichurri und Kartoffelpüree",
+  "slug": "zarte-rindersteak-wuerfel-mit-chimichurri-und-cremigem-kartoffelpueree-ein-aromatisches-hauptgericht-wie-aus-dem-restaurant",
+  "url": "https://goldene-rezepte.com/rezepte/zarte-rindersteak-wuerfel-mit-chimichurri-und-cremigem-kartoffelpueree-ein-aromatisches-hauptgericht-wie-aus-dem-restaurant",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 30 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 61,
+  "title": "Hähnchen in Pilzrahmsauce mit Kartoffelpüree und Knoblauch-Bohnen",
+  "slug": "haehnchen-in-cremiger-pilzrahmsauce-mit-kartoffelpueree-und-knoblauch-bohnen-ein-herzhaftes-wohlfuehlgericht-fuer-die-ganze-familie",
+  "url": "https://goldene-rezepte.com/rezepte/haehnchen-in-cremiger-pilzrahmsauce-mit-kartoffelpueree-und-knoblauch-bohnen-ein-herzhaftes-wohlfuehlgericht-fuer-die-ganze-familie",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 2 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 62,
+  "title": "Heidelbeer-Cheesecake ohne Backen",
+  "slug": "no-bake-heidelbeer-cheesecake-cremig-fruchtig-und-das-perfekte-dessert-fuer-warme-sommertage",
+  "url": "https://goldene-rezepte.com/rezepte/no-bake-heidelbeer-cheesecake-cremig-fruchtig-und-das-perfekte-dessert-fuer-warme-sommertage",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (über Nacht, über Nacht), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Den Cheesecake anschließend mindestens sechs bis sieben Stunden, idealerweise über Nacht, im Kühlschrank fest werden lassen.",
+   "chillTime: über Nacht | Wird der Cheesecake über Nacht gekühlt, entwickelt er sein volles Aroma und lässt sich besonders sauber anschneiden."
+  ]
+ },
+ {
+  "id": 63,
+  "title": "Überbackene Schnitzel mit Champignons und Porree",
+  "slug": "so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "url": "https://goldene-rezepte.com/rezepte/so-hast-du-schnitzel-noch-nie-gegessen-einfach-genial",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 8 Stunden | Die Form abdecken und über Nacht (mindestens 8 Stunden) im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 64,
+  "title": "Schneewittchen-Dessert mit Eierlikör und Sahne",
+  "slug": "schneewittchens-zauber-cremiges-eierlikoer-dessert-mit-luftig-geschlagener-sahne-in-nur-wenigen-minuten",
+  "url": "https://goldene-rezepte.com/rezepte/schneewittchens-zauber-cremiges-eierlikoer-dessert-mit-luftig-geschlagener-sahne-in-nur-wenigen-minuten",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 30 Minuten; restTime 2 Stunden"
+  ],
+  "steps": []
+ },
+ {
+  "id": 65,
+  "title": "Mascarpone-Himbeer-Quark-Dessert",
+  "slug": "mascarpone-himbeer-quark-dessert",
+  "url": "https://goldene-rezepte.com/rezepte/mascarpone-himbeer-quark-dessert",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 2 Stunden; chillTime über Nacht"
+  ],
+  "steps": []
+ },
+ {
+  "id": 66,
+  "title": "Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden",
+  "slug": "erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeertraum-ohne-backen-cremiger-kuehlschrankkuchen-mit-frischen-erdbeeren-und-knusprigem-keksboden",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Tipp Der Kuchen schmeckt besonders aromatisch, wenn er über Nacht im Kühlschrank durchziehen kann."
+  ]
+ },
+ {
+  "id": 71,
+  "title": "Thunfisch-Gurkensalat",
+  "slug": "thunfisch-gurkensalat",
+  "url": "https://goldene-rezepte.com/rezepte/thunfisch-gurkensalat",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 15 Minuten; restTime 10 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 72,
+  "title": "Schinken-Käse-Calzones mit Tomatensauce",
+  "slug": "knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "url": "https://goldene-rezepte.com/rezepte/knusprige-schinken-kaese-calzones-goldbraun-gebacken-mit-wuerziger-tomatensauce-und-zart-schmelzendem-kaese",
+  "reasons": [
+   "proofTime: Zeitspanne 30–45 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "proofTime: 30–45 Minuten | Den Teig abdecken und an einem warmen Ort etwa 30 bis 45 Minuten gehen lassen, bis sich sein Volumen deutlich vergrößert hat."
+  ]
+ },
+ {
+  "id": 74,
+  "title": "Kokos-Kühlschrankkuchen mit Butterkeksen",
+  "slug": "cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-kokos-kuehlschrankkuchen-mit-butterkeksen-ohne-backen-und-herrlich-zart",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4 Stunden | Mindestens 4 Stunden, besser über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 75,
+  "title": "Himbeer-Cheesecake-Donuts aus Hefeteig",
+  "slug": "himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "url": "https://goldene-rezepte.com/rezepte/himbeer-cheesecake-donuts-luftige-hefedonuts-mit-cremiger-cheesecake-fuellung-und-fruchtigem-himbeerzucker",
+  "reasons": [
+   "proofTime: Zeitspanne 60–90 Minuten",
+   "proofTime: Zeitspanne 30–40 Minuten",
+   "proofTime: mehrere Angaben (60–90 Minuten, 30–40 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "proofTime: 60–90 Minuten | Den Teig abdecken und an einem warmen Ort etwa 60 bis 90 Minuten gehen lassen, bis er sein Volumen deutlich vergrößert hat.",
+   "proofTime: 30–40 Minuten | Auf ein Backpapier legen und nochmals etwa 30 bis 40 Minuten gehen lassen.",
+   "chillTime: 30 Minuten | Wer sie besonders cremig mag, stellt die gefüllten Donuts vor dem Servieren für etwa 30 Minuten in den Kühlschrank – dadurch erinnert die Füllung noch mehr an e"
+  ]
+ },
+ {
+  "id": 77,
+  "title": "Krempita: Blätterteigschnitten mit Vanillecreme",
+  "slug": "krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "url": "https://goldene-rezepte.com/rezepte/krempita-knusprige-blaetterteigschnitten-mit-samtiger-vanillecreme-nach-balkan-art",
+  "reasons": [
+   "chillTime: Zeitspanne 1–2 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 1–2 Stunden | Den Kuchen zunächst auf Raumtemperatur abkühlen lassen und anschließend 1 bis 2 Stunden im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 79,
+  "title": "Übernacht-Brötchen",
+  "slug": "knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "url": "https://goldene-rezepte.com/rezepte/knusprige-uebernacht-broetchen-einfach-vorbereitet-und-morgens-frisch-gebacken",
+  "reasons": [
+   "restTime: mehrere Angaben (30 Minuten, 30 Minuten), unklar ob nacheinander oder parallel",
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (8 Stunden, 12 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 30 Minuten | Die Schüssel abdecken und den Teig bei Raumtemperatur etwa 30 Minuten ruhen lassen.",
+   "chillTime: 8 Stunden | Anschließend den Teig gut abdecken und für mindestens 8 Stunden, am besten über Nacht, in den Kühlschrank stellen.",
+   "restTime: 30 Minuten | Die Brötchen nochmals etwa 30 Minuten ruhen lassen.",
+   "chillTime: 12 Stunden | Tipp Für besonders aromatische Brötchen kann der Teig bis zu 12 Stunden im Kühlschrank ruhen."
+  ]
+ },
+ {
+  "id": 81,
+  "title": "Erdbeer-Schmand-Schnitten vom Blech",
+  "slug": "erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-schmand-schnitten-cremiger-blechkuchen-mit-frischen-erdbeeren",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 2–3 Stunden | Den Kuchen mindestens 2–3 Stunden, am besten jedoch über Nacht, im Kühlschrank gut durchkühlen lassen."
+  ]
+ },
+ {
+  "id": 82,
+  "title": "Schneekuchen mit Vanillecreme",
+  "slug": "schneekuchen-mit-vanillecreme-locker-cremig-und-himmlisch-lecker",
+  "url": "https://goldene-rezepte.com/rezepte/schneekuchen-mit-vanillecreme-locker-cremig-und-himmlisch-lecker",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime über Nacht"
+  ],
+  "steps": []
+ },
+ {
+  "id": 85,
+  "title": "Sauerkirschkuchen vom Blech mit Nusshaube",
+  "slug": "sauerkirschkuchen-vom-blech-mit-nusshaube",
+  "url": "https://goldene-rezepte.com/rezepte/sauerkirschkuchen-vom-blech-mit-nusshaube",
+  "reasons": [
+   "proofTime: Zeitspanne 30–45 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 10 Minuten | Etwa 10 Minuten stehen lassen, bis die Mischung leicht schäumt.",
+   "proofTime: 30–45 Minuten | Den Teig abdecken und an einem warmen Ort etwa 30–45 Minuten gehen lassen, bis sich das Volumen deutlich vergrößert hat."
+  ]
+ },
+ {
+  "id": 87,
+  "title": "Eiersalat mit Schmand und Senf",
+  "slug": "eiersalat-mit-schmand-und-senf",
+  "url": "https://goldene-rezepte.com/rezepte/eiersalat-mit-schmand-und-senf",
+  "reasons": [
+   "chillTime: Zeitspanne 15–30 Minuten",
+   "chillTime: mehrere Angaben (15–30 Minuten, 2 Tage), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 15–30 Minuten | Den Eiersalat vor dem Servieren etwa 15–30 Minuten im Kühlschrank durchziehen lassen, damit sich die Aromen optimal entfalten.",
+   "chillTime: 2 Tage | Gut verschlossen im Kühlschrank aufbewahrt bleibt er bis zu 2 Tage frisch."
+  ]
+ },
+ {
+  "id": 90,
+  "title": "Biscoff-Bananenbrot mit Schokostückchen",
+  "slug": "biscoff-bananenbrot-mit-schokostueckchen",
+  "url": "https://goldene-rezepte.com/rezepte/biscoff-bananenbrot-mit-schokostueckchen",
+  "reasons": [
+   "chillTime: Zeitspanne 15–20 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 15–20 Minuten | Das Bananenbrot etwa 15–20 Minuten in der Form abkühlen lassen und anschließend auf einem Kuchengitter vollständig auskühlen lassen."
+  ]
+ },
+ {
+  "id": 93,
+  "title": "Kokos-Sahne-Kipferl",
+  "slug": "zarte-kokos-sahne-kipferl-muerbe-buttrig-und-einfach-himmlisch",
+  "url": "https://goldene-rezepte.com/rezepte/zarte-kokos-sahne-kipferl-muerbe-buttrig-und-einfach-himmlisch",
+  "reasons": [
+   "chillTime: Zeitspanne 10–15 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 10–15 Minuten | Den Teig 10–15 Minuten im Kühlschrank ruhen lassen."
+  ]
+ },
+ {
+  "id": 94,
+  "title": "Cremiges Salatdressing",
+  "slug": "cremiges-salatdressing",
+  "url": "https://goldene-rezepte.com/rezepte/cremiges-salatdressing",
+  "reasons": [
+   "chillTime: Zeitspanne 5–7 Tage"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 5–7 Tage | Tipp Gut verschlossen hält sich das Dressing im Kühlschrank etwa 5–7 Tage."
+  ]
+ },
+ {
+  "id": 95,
+  "title": "Nutella-Likör",
+  "slug": "nutella-likoer",
+  "url": "https://goldene-rezepte.com/rezepte/nutella-likoer",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 2–3 Tage",
+   "chillTime: mehrere Angaben (über Nacht, 2–3 Tage), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Die Mischung abdecken und für mehrere Stunden, am besten über Nacht, im Kühlschrank gut durchkühlen lassen.",
+   "chillTime: 2–3 Tage | Tipp Bewahren Sie den Nutella-Likör stets im Kühlschrank auf und verbrauchen Sie ihn innerhalb von 2–3 Tagen."
+  ]
+ },
+ {
+  "id": 97,
+  "title": "Tortellinisalat mit Schinken und Emmentaler",
+  "slug": "cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-tortellinisalat-mit-schinken-und-emmentaler-perfekt-fuer-grillabende",
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30–60 Minuten | Den Salat anschließend 30–60 Minuten im Kühlschrank durchziehen lassen, damit sich die Aromen optimal entfalten."
+  ]
+ },
+ {
+  "id": 98,
+  "title": "Erdbeer-Raffaello-Tiramisu mit Kokos",
+  "slug": "erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-raffaello-tiramisu-cremiges-sommerdessert-mit-kokos-und-frischen-erdbeeren",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 4–5 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4–5 Stunden | Das Tiramisu mindestens 4–5 Stunden, am besten jedoch über Nacht, im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 104,
+  "title": "Zitronen-Joghurt-Torte ohne Backen",
+  "slug": "zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-joghurt-torte-ohne-backen-cremig-frisch-und-herrlich-leicht",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Die Torte anschließend mindestens über Nacht im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 106,
+  "title": "Zitronen-Porridge mit Cheesecake-Geschmack",
+  "slug": "zitronen-porridge-mit-cheesecake-geschmack-fruchtig-leicht-und-perfekt-zum-fruehstueck",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-porridge-mit-cheesecake-geschmack-fruchtig-leicht-und-perfekt-zum-fruehstueck",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime über Nacht"
+  ],
+  "steps": []
+ },
+ {
+  "id": 107,
+  "title": "Ricotta-Kugeln mit Schokolade",
+  "slug": "fit-ricotta-kugeln-mit-schokolade-proteinreich-und-ohne-raffinierten-zucker",
+  "url": "https://goldene-rezepte.com/rezepte/fit-ricotta-kugeln-mit-schokolade-proteinreich-und-ohne-raffinierten-zucker",
+  "reasons": [
+   "freezeTime: Zeitspanne 2–3 Tage",
+   "freezeTime: mehrere Angaben (10 Minuten, 2–3 Tage), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "freezeTime: 10 Minuten | Die Masse anschließend 10 Minuten in den Gefrierschrank stellen, damit sie etwas fester wird und sich leichter formen lässt.",
+   "freezeTime: 2–3 Tage | Tipp Die Fit-Ricotta-Kugeln halten sich in einer gut verschlossenen Dose 2–3 Tage im Kühlschrank und schmecken leicht angefroren besonders erfrischend."
+  ]
+ },
+ {
+  "id": 108,
+  "title": "Schokoladiger Saftkuchen mit knusprigem Schoko-Topping",
+  "slug": "schokoladiger-saftkuchen-mit-knusprigem-schoko-topping-unglaublich-saftig-und-unwiderstehlich",
+  "url": "https://goldene-rezepte.com/rezepte/schokoladiger-saftkuchen-mit-knusprigem-schoko-topping-unglaublich-saftig-und-unwiderstehlich",
+  "reasons": [
+   "chillTime: Zeitspanne 15–20 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 15–20 Minuten | Den fertigen Kuchen nach dem Backen 15–20 Minuten abkühlen lassen und anschließend in Stücke schneiden.",
+   "restTime: 30 Minuten | Den Kuchen vor dem Servieren mindestens 30 Minuten ruhen lassen."
+  ]
+ },
+ {
+  "id": 109,
+  "title": "Maulwurfkuchen vom Blech",
+  "slug": "maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "url": "https://goldene-rezepte.com/rezepte/maulwurfkuchen-vom-blech-unglaublich-saftig-und-herrlich-cremig",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 4–5 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4–5 Stunden | Den Maulwurfkuchen mit Frischhaltefolie abdecken und mindestens 4–5 Stunden, am besten über Nacht, im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 112,
+  "title": "Zitronen-Plätzchen mit weißer Schokolade",
+  "slug": "zitronen-plaetzchen-mit-weisser-schokolade-herrlich-saftig-und-unwiderstehlich-cremig",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-plaetzchen-mit-weisser-schokolade-herrlich-saftig-und-unwiderstehlich-cremig",
+  "reasons": [
+   "restTime: Zeitspanne 20–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 20–30 Minuten | Den lauwarmen Milchsud gleichmäßig darüber gießen und die Plätzchen etwa 20–30 Minuten ruhen lassen, damit sie die Flüssigkeit vollständig aufnehmen."
+  ]
+ },
+ {
+  "id": 113,
+  "title": "Ballon-Pfannkuchen (Pişi) aus Hefeteig",
+  "slug": "fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "url": "https://goldene-rezepte.com/rezepte/fluffige-ballon-pfannkuchen-pi-i-aussen-knusprig-innen-luftig",
+  "reasons": [
+   "restTime: Zeitspanne 10–15 Minuten",
+   "restTime: Zeitspanne 10–15 Minuten",
+   "restTime: mehrere Angaben (10–15 Minuten, 10–15 Minuten), unklar ob nacheinander oder parallel",
+   "proofTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 10–15 Minuten | Den Teig 10–15 Minuten bei Raumtemperatur ruhen lassen.",
+   "proofTime: 8 Stunden | Danach die Schüssel gut abdecken und über Nacht oder mindestens 8 Stunden im Kühlschrank gehen lassen.",
+   "chillTime: 30 Minuten | Am nächsten Morgen den Teig aus dem Kühlschrank nehmen und etwa 30 Minuten bei Raumtemperatur stehen lassen.",
+   "restTime: 10–15 Minuten | Nun walnussgroße Teigstücke abteilen, zu Kugeln formen und mit einem leicht feuchten Küchentuch bedeckt weitere 10–15 Minuten ruhen lassen."
+  ]
+ },
+ {
+  "id": 114,
+  "title": "Himbeer-Mosaikkuchen mit Schokoladen-Ganache",
+  "slug": "mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "url": "https://goldene-rezepte.com/rezepte/mosaikkuchen-mit-himbeeren-und-schokoladen-ganache-ganz-ohne-backen",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4 Stunden | Den Kuchen mindestens 4 Stunden, besser über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 115,
+  "title": "San Sebastián Cheesecake",
+  "slug": "san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "url": "https://goldene-rezepte.com/rezepte/san-sebastian-cheesecake-cremig-einfach-und-wie-im-caf",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Anschließend die Springform nicht entfernen, sondern den Cheesecake über Nacht im Kühlschrank ruhen lassen."
+  ]
+ },
+ {
+  "id": 116,
+  "title": "Pfirsich-Cheesecake im Glas ohne Backen",
+  "slug": "pfirsich-cheesecake-im-glas-cremig-fruchtig-und-ganz-ohne-backen",
+  "url": "https://goldene-rezepte.com/rezepte/pfirsich-cheesecake-im-glas-cremig-fruchtig-und-ganz-ohne-backen",
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30–60 Minuten | Anschließend die Gläser für 30 bis 60 Minuten in den Kühlschrank stellen, damit die Cheesecake-Creme ihre perfekte Konsistenz erhält."
+  ]
+ },
+ {
+  "id": 118,
+  "title": "Überbackene Schweinemedaillons auf Toast mit Champignon-Rahm",
+  "slug": "ueberbackene-schweinemedaillons-auf-toast-mit-champignon-rahm-herzhaft-und-unwiderstehlich-lecker",
+  "url": "https://goldene-rezepte.com/rezepte/ueberbackene-schweinemedaillons-auf-toast-mit-champignon-rahm-herzhaft-und-unwiderstehlich-lecker",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 20 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 121,
+  "title": "Geröstete Paprika in Knoblauchmarinade",
+  "slug": "geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "url": "https://goldene-rezepte.com/rezepte/geroestete-paprika-in-knoblauchmarinade-aromatisch-saftig-und-vielseitig",
+  "reasons": [
+   "restTime: Zeitspanne 20–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 20–30 Minuten | Etwa 20–30 Minuten ruhen lassen, damit sich die Haut leichter entfernen lässt.",
+   "chillTime: 4 Tage | Im Kühlschrank halten sie sich bis zu **4 Tage** frisch."
+  ]
+ },
+ {
+  "id": 124,
+  "title": "Weiße Schokoladen-Pralinen mit Mandeln",
+  "slug": "weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "url": "https://goldene-rezepte.com/rezepte/weisse-schokoladen-pralinen-mit-mandeln-zart-cremig-und-einfach-gemacht",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4 Stunden | Danach die Schüssel abdecken und mindestens 4 Stunden, am besten über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 125,
+  "title": "Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping",
+  "slug": "zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "url": "https://goldene-rezepte.com/rezepte/zimtschnecken-kaesekuchen-unglaublich-cremig-mit-knusprigem-zimt-topping",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 15 Minuten | Anschließend den Backofen ausschalten, die Ofentür einen Spalt öffnen und den Kuchen weitere 15 Minuten darin ruhen lassen.",
+   "chillTime: über Nacht | Den Kuchen zunächst vollständig bei Raumtemperatur auskühlen lassen und anschließend für mehrere Stunden, am besten über Nacht, in den Kühlschrank stellen."
+  ]
+ },
+ {
+  "id": 126,
+  "title": "Apfel-Haferflocken-Kekse ohne Mehl",
+  "slug": "apfel-haferflocken-kekse-ohne-mehl-weich-saftig-und-in-15-minuten-fertig",
+  "url": "https://goldene-rezepte.com/rezepte/apfel-haferflocken-kekse-ohne-mehl-weich-saftig-und-in-15-minuten-fertig",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 10 Minuten; freezeTime 4–5 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 128,
+  "title": "Quark-Haferflocken-Taler",
+  "slug": "quark-haferflocken-taler-aussen-goldbraun-innen-herrlich-weich",
+  "url": "https://goldene-rezepte.com/rezepte/quark-haferflocken-taler-aussen-goldbraun-innen-herrlich-weich",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 10 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 132,
+  "title": "Vanillecreme ohne Butter für Cupcakes und Torten",
+  "slug": "leichte-vanillecreme-ohne-butter-perfekt-fuer-cupcakes-und-torten",
+  "url": "https://goldene-rezepte.com/rezepte/leichte-vanillecreme-ohne-butter-perfekt-fuer-cupcakes-und-torten",
+  "reasons": [
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 20–30 Minuten | Die Vanillecreme vor der Verwendung etwa 20–30 Minuten im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 136,
+  "title": "Weiße Schokoladen-Karamell-Fudge",
+  "slug": "weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "url": "https://goldene-rezepte.com/rezepte/weisse-schokoladen-karamell-fudge-cremig-zartschmelzend-und-ohne-backen",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 3–4 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 3–4 Stunden | Das Fudge mindestens 3–4 Stunden, am besten über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 141,
+  "title": "Erdbeer-Tiramisu",
+  "slug": "erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "url": "https://goldene-rezepte.com/rezepte/erdbeer-tiramisu-ohne-backen-herrlich-cremig-fruchtig-und-schnell-gemacht",
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden",
+   "chillTime: Zeitspanne 4–6 Stunden",
+   "chillTime: mehrere Angaben (2–3 Stunden, 4–6 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 2–3 Stunden | Das Erdbeer-Tiramisu mindestens 2–3 Stunden im Kühlschrank durchziehen lassen.",
+   "chillTime: 4–6 Stunden | Noch besser wird die Konsistenz, wenn es 4–6 Stunden gekühlt wird."
+  ]
+ },
+ {
+  "id": 143,
+  "title": "Flammkuchen-Schnecken mit Schinken und Schmand",
+  "slug": "knusprige-flammkuchen-schnecken-mit-schinken-und-schmand-der-perfekte-party-snack",
+  "url": "https://goldene-rezepte.com/rezepte/knusprige-flammkuchen-schnecken-mit-schinken-und-schmand-der-perfekte-party-snack",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 15 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 150,
+  "title": "7-Tassen-Salat: geschichteter Partysalat",
+  "slug": "dieser-7-tassen-salat-hat-absoluten-suchtfaktor-besser-geht-s-nicht",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-7-tassen-salat-hat-absoluten-suchtfaktor-besser-geht-s-nicht",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 2 Stunden"
+  ],
+  "steps": []
+ },
+ {
+  "id": 152,
+  "title": "Faules Knoblauchbrot ohne Kneten",
+  "slug": "dieses-faule-knoblauchbrot-gelingt-immer-aussen-knusprig-innen-herrlich-weich",
+  "url": "https://goldene-rezepte.com/rezepte/dieses-faule-knoblauchbrot-gelingt-immer-aussen-knusprig-innen-herrlich-weich",
+  "reasons": [
+   "proofTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "proofTime: über Nacht | Die Schüssel anschließend mit Frischhaltefolie abdecken und den Teig über Nacht bei Raumtemperatur ruhen lassen, damit er langsam gehen und Aroma entwickeln kan"
+  ]
+ },
+ {
+  "id": 157,
+  "title": "Räuberbraten mit Senf-Ketchup-Kruste und Rahmsoße",
+  "slug": "dieser-raeuberbraten-ist-so-zart-dass-er-auf-der-zunge-zergeht",
+  "url": "https://goldene-rezepte.com/rezepte/dieser-raeuberbraten-ist-so-zart-dass-er-auf-der-zunge-zergeht",
+  "reasons": [
+   "restTime: Zeitspanne 5–10 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 5–10 Minuten | Den Braten herausnehmen und 5–10 Minuten ruhen lassen."
+  ]
+ },
+ {
+  "id": 158,
+  "title": "Blaubeerkuchen vom Blech mit Sahnehaube",
+  "slug": "blaubeerkuchen-vom-blech-cremig-fruchtig-einfach-unwiderstehlich",
+  "url": "https://goldene-rezepte.com/rezepte/blaubeerkuchen-vom-blech-cremig-fruchtig-einfach-unwiderstehlich",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 4 Stunden"
+  ],
+  "steps": []
+ },
+ {
+  "id": 160,
+  "title": "Hackfleisch-Röllchen aus dem Ofen",
+  "slug": "hackfleisch-roellchen-aus-dem-ofen-knusprig-saftig-schnell-gemacht",
+  "url": "https://goldene-rezepte.com/rezepte/hackfleisch-roellchen-aus-dem-ofen-knusprig-saftig-schnell-gemacht",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 10 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 165,
+  "title": "Zitronen-Joghurt-Torte mit Zitronenspiegel",
+  "slug": "zitronen-joghurt-torte-mit-zitronenspiegel",
+  "url": "https://goldene-rezepte.com/rezepte/zitronen-joghurt-torte-mit-zitronenspiegel",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 1–2 Stunden",
+   "chillTime: Zeitspanne 2–3 Stunden",
+   "chillTime: mehrere Angaben (1–2 Stunden, 2–3 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 1–2 Stunden | Mindestens 1–2 Stunden kühlen, bis sie stabil ist.",
+   "chillTime: 2–3 Stunden | Die Torte erneut mindestens 2–3 Stunden, am besten über Nacht, kalt stellen."
+  ]
+ },
+ {
+  "id": 168,
+  "title": "Weiche Apfelplätzchen mit Haferflocken",
+  "slug": "weiche-apfelplaetzchen-mit-haferflocken",
+  "url": "https://goldene-rezepte.com/rezepte/weiche-apfelplaetzchen-mit-haferflocken",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 10 Minuten; chillTime 3–4 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 169,
+  "title": "Nusszopf mit Zuckerguss",
+  "slug": "nusszopf-mit-zuckerguss",
+  "url": "https://goldene-rezepte.com/rezepte/nusszopf-mit-zuckerguss",
+  "reasons": [
+   "Tipps nennen für proofTime andere Zeit (15 Minuten) als die Schritte (30 Minuten)"
+  ],
+  "suggestSumIfSequential": 30,
+  "steps": [
+   "proofTime: 30 Minuten | Den Teig abdecken und etwa 30 Minuten an einem warmen Ort gehen lassen, bis er sichtbar aufgegangen ist."
+  ]
+ },
+ {
+  "id": 171,
+  "title": "Trilece: Milchkuchen mit Karamellschicht",
+  "slug": "trilece-milchkuchen-mit-karamellschicht",
+  "url": "https://goldene-rezepte.com/rezepte/trilece-milchkuchen-mit-karamellschicht",
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 2–3 Stunden | Den Kuchen mindestens 2–3 Stunden kalt stellen."
+  ]
+ },
+ {
+  "id": 175,
+  "title": "Butter Chicken mit Knoblauchsauce und Pommes",
+  "slug": "butter-chicken-mit-knoblauchsauce-und-pommes",
+  "url": "https://goldene-rezepte.com/rezepte/butter-chicken-mit-knoblauchsauce-und-pommes",
+  "reasons": [
+   "Wartezeit nur in den Tipps: marinateTime 30 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 176,
+  "title": "Kartoffelknödel aus gekochten Kartoffeln",
+  "slug": "kartoffelknoedel-aus-gekochten-kartoffeln",
+  "url": "https://goldene-rezepte.com/rezepte/kartoffelknoedel-aus-gekochten-kartoffeln",
+  "reasons": [
+   "restTime: Zeitspanne 20–25 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 20–25 Minuten | Sobald das Wasser wieder leicht köchelt, die Knödel etwa 20–25 Minuten ziehen lassen (nicht sprudelnd kochen)."
+  ]
+ },
+ {
+  "id": 179,
+  "title": "Kartoffel-Hackfleisch-Auflauf mit Käsekruste",
+  "slug": "kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "url": "https://goldene-rezepte.com/rezepte/kartoffel-hackfleisch-auflauf-mit-kaesekruste",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 10 Minuten; chillTime über Nacht"
+  ],
+  "steps": []
+ },
+ {
+  "id": 181,
+  "title": "Mini-Fruchttörtchen mit Vanillecreme",
+  "slug": "mini-fruchttoertchen-knusprig-cremig-einfach-unwiderstehlich",
+  "url": "https://goldene-rezepte.com/rezepte/mini-fruchttoertchen-knusprig-cremig-einfach-unwiderstehlich",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 30 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 184,
+  "title": "Pistazien-Schokoladen-Torte",
+  "slug": "pistazien-schokoladen-torte-cremig-samtig-wie-vom-konditor",
+  "url": "https://goldene-rezepte.com/rezepte/pistazien-schokoladen-torte-cremig-samtig-wie-vom-konditor",
+  "reasons": [
+   "chillTime: Zeitspanne 2–3 Stunden",
+   "chillTime: mehrere Angaben (30 Minuten, 2–3 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30 Minuten | Die Masse in eine Springform drücken und etwa 30 Minuten kalt stellen.",
+   "chillTime: 2–3 Stunden | Die Torte mindestens 2–3 Stunden kalt stellen, damit sie fest wird."
+  ]
+ },
+ {
+  "id": 185,
+  "title": "Mafia-Topf mit Hackfleisch",
+  "slug": "mafia-topf-wuerzig-cremig-perfekt-zum-vorbereiten",
+  "url": "https://goldene-rezepte.com/rezepte/mafia-topf-wuerzig-cremig-perfekt-zum-vorbereiten",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 2 Tage; restTime 10 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 187,
+  "title": "Tortellini mit Hähnchen, Paprika und Schmand",
+  "slug": "cremige-tortellini-mit-haehnchen-schmand-in-nur-10-minuten-fertig",
+  "url": "https://goldene-rezepte.com/rezepte/cremige-tortellini-mit-haehnchen-schmand-in-nur-10-minuten-fertig",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 1–2 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 195,
+  "title": "Hackfleisch-Käse-Suppe mit Tomaten",
+  "slug": "hackfleisch-kaese-suppe-cremig-wuerzig-herzhaft-mit-tomaten",
+  "url": "https://goldene-rezepte.com/rezepte/hackfleisch-kaese-suppe-cremig-wuerzig-herzhaft-mit-tomaten",
+  "reasons": [
+   "Wartezeit nur in den Tipps: freezeTime 2–3 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 202,
+  "title": "Chinakohl-Salat über Nacht",
+  "slug": "uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "url": "https://goldene-rezepte.com/rezepte/uebernacht-chinakohl-salat-knackig-wuerzig-am-naechsten-tag-noch-besser",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Die Schüssel abdecken und über Nacht im Kühlschrank ziehen lassen, damit sich die Aromen gut verbinden."
+  ]
+ },
+ {
+  "id": 203,
+  "title": "Hexensuppe mit Hähnchen und Schmelzkäse",
+  "slug": "hexensuppe-cremig-wuerzig-herrlich-waermend",
+  "url": "https://goldene-rezepte.com/rezepte/hexensuppe-cremig-wuerzig-herrlich-waermend",
+  "reasons": [
+   "Wartezeit nur in den Tipps: freezeTime 2–3 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 204,
+  "title": "Waffelkuchen ohne Backen",
+  "slug": "waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "url": "https://goldene-rezepte.com/rezepte/waffelkuchen-ohne-backen-cremig-geschichtet-herrlich-frisch",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 2–3 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 2–3 Stunden | Mindestens 2–3 Stunden, idealerweise über Nacht, kühlen."
+  ]
+ },
+ {
+  "id": 205,
+  "title": "Überbackenes Kartoffelgratin mit Schinken",
+  "slug": "ueberbackenes-kartoffelgratin-wie-bei-mama-cremig-herzhaft-goldbraun",
+  "url": "https://goldene-rezepte.com/rezepte/ueberbackenes-kartoffelgratin-wie-bei-mama-cremig-herzhaft-goldbraun",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 10 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 208,
+  "title": "Peking-Suppe mit Hähnchen",
+  "slug": "peking-suppe-mit-haehnchen-wuerzig-leicht-scharf-wunderbar-waermend",
+  "url": "https://goldene-rezepte.com/rezepte/peking-suppe-mit-haehnchen-wuerzig-leicht-scharf-wunderbar-waermend",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 2–3 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 212,
+  "title": "Moussaka mit Kartoffeln und Auberginen",
+  "slug": "moussaka-wuerzig-herzhaft-ein-griechischer-klassiker",
+  "url": "https://goldene-rezepte.com/rezepte/moussaka-wuerzig-herzhaft-ein-griechischer-klassiker",
+  "reasons": [
+   "Tipps nennen für restTime andere Zeit (20 Minuten) als die Schritte (15 Minuten)"
+  ],
+  "suggestSumIfSequential": 15,
+  "steps": [
+   "restTime: 15 Minuten | Die Auberginen in etwa 4 mm dicke Scheiben schneiden, leicht salzen und etwa 15 Minuten Wasser ziehen lassen."
+  ]
+ },
+ {
+  "id": 213,
+  "title": "Hüttenkäse-Taler mit Haferflocken",
+  "slug": "huettenkaese-taler-mit-haferflocken-knusprig-saftig-ein-leichter-snack",
+  "url": "https://goldene-rezepte.com/rezepte/huettenkaese-taler-mit-haferflocken-knusprig-saftig-ein-leichter-snack",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 10 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 215,
+  "title": "Kühlschrankkuchen ohne Backen",
+  "slug": "blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "url": "https://goldene-rezepte.com/rezepte/blitz-kuehlschrankkuchen-in-15-minuten-ohne-backen-herrlich-cremig",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (10 Minuten, 3 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 10 Minuten | Vom Herd nehmen und etwa 10 Minuten abkühlen lassen, dabei gelegentlich umrühren.",
+   "chillTime: 3 Stunden | Den Kuchen mindestens 3 Stunden, besser über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 217,
+  "title": "Curry-Hack-Pfanne mit Nudeln",
+  "slug": "curry-hack-pfanne-mit-nudeln-cremig-wuerzig-echtes-familienessen",
+  "url": "https://goldene-rezepte.com/rezepte/curry-hack-pfanne-mit-nudeln-cremig-wuerzig-echtes-familienessen",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 2 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 219,
+  "title": "Apfel-Haferflocken-Kuchen ohne Zucker",
+  "slug": "apfel-haferflocken-kuchen-ohne-zucker-natuerlich-suess-herrlich-saftig",
+  "url": "https://goldene-rezepte.com/rezepte/apfel-haferflocken-kuchen-ohne-zucker-natuerlich-suess-herrlich-saftig",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 4–5 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 223,
+  "title": "Orangen-Schmandkuchen",
+  "slug": "orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "url": "https://goldene-rezepte.com/rezepte/orangen-schmandkuchen-mit-suchtfaktor-cremig-fruchtig-absolut-gelingsicher",
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (4 Stunden) als die Schritte (3 Stunden)"
+  ],
+  "suggestSumIfSequential": 180,
+  "steps": [
+   "chillTime: 3 Stunden | Den Kuchen mindestens 3 Stunden im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 226,
+  "title": "Spekulatiuskuchen ohne Backen mit Frischkäsecreme",
+  "slug": "spekulatiuskuchen-ohne-backen",
+  "url": "https://goldene-rezepte.com/rezepte/spekulatiuskuchen-ohne-backen",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 20–30 Minuten",
+   "chillTime: mehrere Angaben (20–30 Minuten, 4 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 20–30 Minuten | 20–30 Minuten kalt stellen.",
+   "chillTime: 4 Stunden | Den Kuchen mindestens 4 Stunden, am besten über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 229,
+  "title": "Kiesgrubenkuchen mit Mandarinen und Schokoladenguss",
+  "slug": "kiesgrubenkuchen-mit-mandarinen-und-schokolade",
+  "url": "https://goldene-rezepte.com/rezepte/kiesgrubenkuchen-mit-mandarinen-und-schokolade",
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (3 Stunden) als die Schritte (30 Minuten)"
+  ],
+  "suggestSumIfSequential": 30,
+  "steps": [
+   "chillTime: 30 Minuten | Die Masse kuppelförmig in den ausgehöhlten Boden füllen, glatt streichen und mindestens 30 Minuten kalt stellen."
+  ]
+ },
+ {
+  "id": 231,
+  "title": "Fladenbrot mit Sesam und Mehlglasur",
+  "slug": "fladenbrot-mit-sesam-und-mehlglasur",
+  "url": "https://goldene-rezepte.com/rezepte/fladenbrot-mit-sesam-und-mehlglasur",
+  "reasons": [
+   "restTime: Zeitspanne 10–15 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 10–15 Minuten | Trockenhefe, Zucker und die Hälfte des lauwarmen Wassers verrühren und 10–15 Minuten stehen lassen, bis sich Bläschen bilden.",
+   "proofTime: 1 Stunde | Den Teig in eine leicht geölte Schüssel legen, abdecken und an einem warmen Ort etwa 1 Stunde gehen lassen, bis er sich deutlich vergrößert hat."
+  ]
+ },
+ {
+  "id": 233,
+  "title": "Schokokeks-Kuchen ohne Backen mit selbstgemachter Vanillecreme",
+  "slug": "schokokeks-kuchen-ohne-backen-mit-selbstgemachter-vanillecreme",
+  "url": "https://goldene-rezepte.com/rezepte/schokokeks-kuchen-ohne-backen-mit-selbstgemachter-vanillecreme",
+  "reasons": [
+   "chillTime: mehrere Angaben (1 Stunde, 1 Stunde), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 120,
+  "steps": [
+   "chillTime: 1 Stunde | Den Kuchen abdecken und mindestens 1 Stunde kalt stellen.",
+   "chillTime: 1 Stunde | Die Glasur gleichmäßig über den gekühlten Kuchen gießen und noch einmal etwa 1 Stunde kalt stellen, bis sie fest ist."
+  ]
+ },
+ {
+  "id": 235,
+  "title": "Angel Pie ohne Backen mit Ricotta und Kokos",
+  "slug": "angel-pie-ohne-backen-mit-ricotta-und-kokos",
+  "url": "https://goldene-rezepte.com/rezepte/angel-pie-ohne-backen-mit-ricotta-und-kokos",
+  "reasons": [
+   "chillTime: Zeitspanne 3–4 Stunden",
+   "chillTime: mehrere Angaben (30 Minuten, 1 Stunde, 3–4 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30 Minuten | 30 Minuten kalt stellen.",
+   "chillTime: 1 Stunde | Mindestens 1 Stunde, besser 3–4 Stunden, im Kühlschrank fest werden lassen.",
+   "chillTime: 3–4 Stunden | Mindestens 1 Stunde, besser 3–4 Stunden, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 239,
+  "title": "Schokotorte mit Mascarpone-Creme und Ganache",
+  "slug": "schokotorte-mit-mascarpone-creme-und-ganache",
+  "url": "https://goldene-rezepte.com/rezepte/schokotorte-mit-mascarpone-creme-und-ganache",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (über Nacht, 30 Minuten, 1 Stunde), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Vollständig auskühlen lassen, am besten einige Stunden oder über Nacht.",
+   "chillTime: 30 Minuten | 30 Minuten kalt stellen.",
+   "chillTime: 1 Stunde | Die Torte rundherum gleichmäßig mit der Ganache überziehen und mindestens 1 Stunde kühlen."
+  ]
+ },
+ {
+  "id": 240,
+  "title": "Bauernbrot mit Roggen- und Weizenmehl und Brotgewürz",
+  "slug": "bauernbrot-mit-roggen-und-weizenmehl-und-brotgewuerz",
+  "url": "https://goldene-rezepte.com/rezepte/bauernbrot-mit-roggen-und-weizenmehl-und-brotgewuerz",
+  "reasons": [
+   "proofTime: mehrere Angaben (60 Minuten, 25 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 95,
+  "steps": [
+   "restTime: 10 Minuten | Die Hefe hineinbröseln, mit etwa 200 ml lauwarmem Wasser verrühren und 10 Minuten stehen lassen, bis sich Bläschen bilden.",
+   "proofTime: 60 Minuten | Abdecken und an einem warmen Ort etwa 60 Minuten gehen lassen, bis sich das Volumen deutlich vergrößert hat.",
+   "proofTime: 25 Minuten | Mit Mehl bestäuben und zugedeckt weitere 25 Minuten gehen lassen."
+  ]
+ },
+ {
+  "id": 242,
+  "title": "Berliner Pfannkuchen mit Erdbeermarmelade",
+  "slug": "berliner-pfannkuchen-mit-erdbeermarmelade",
+  "url": "https://goldene-rezepte.com/rezepte/berliner-pfannkuchen-mit-erdbeermarmelade",
+  "reasons": [
+   "proofTime: Zeitspanne 15–20 Minuten",
+   "proofTime: mehrere Angaben (15 Minuten, 1 Stunde, 15–20 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "proofTime: 15 Minuten | Die Hefe hineinbröseln, mit etwas lauwarmer Milch und 1 TL Zucker verrühren und etwa 15 Minuten gehen lassen, bis sich Bläschen bilden.",
+   "proofTime: 1 Stunde | Abdecken und an einem warmen Ort etwa 1 Stunde gehen lassen, bis sich das Volumen deutlich vergrößert hat.",
+   "proofTime: 15–20 Minuten | Auf ein bemehltes Tuch legen und zugedeckt weitere 15–20 Minuten gehen lassen."
+  ]
+ },
+ {
+  "id": 244,
+  "title": "Eierlikör-Tiramisu mit Mascarpone",
+  "slug": "eierlikoer-tiramisu-mit-mascarpone",
+  "url": "https://goldene-rezepte.com/rezepte/eierlikoer-tiramisu-mit-mascarpone",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 4 Stunden | Abgedeckt mindestens 4 Stunden, besser über Nacht, im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 246,
+  "title": "Schinkenröllchen mit Eiersalat-Füllung",
+  "slug": "schinkenroellchen-mit-eiersalat-fuellung",
+  "url": "https://goldene-rezepte.com/rezepte/schinkenroellchen-mit-eiersalat-fuellung",
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (2 Stunden) als die Schritte (30 Minuten)"
+  ],
+  "suggestSumIfSequential": 30,
+  "steps": [
+   "chillTime: 30 Minuten | Die Röllchen mit der Nahtseite nach unten auf eine Platte legen, abdecken und mindestens 30 Minuten kühlen, damit sie fest werden."
+  ]
+ },
+ {
+  "id": 247,
+  "title": "Geflochtenes Briochebrot aus fünf Strängen",
+  "slug": "geflochtenes-briochebrot-aus-fuenf-straengen",
+  "url": "https://goldene-rezepte.com/rezepte/geflochtenes-briochebrot-aus-fuenf-straengen",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (8 Stunden, 3 Tage), unklar ob nacheinander oder parallel",
+   "proofTime: Zeitspanne 30–60 Minuten",
+   "proofTime: mehrere Angaben (1 Stunde, 30–60 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 8 Stunden | Die Kugel in eine leicht geölte Schüssel legen, abdecken und über Nacht (mindestens 8 Stunden, bis zu 3 Tage) im Kühlschrank reifen lassen.",
+   "chillTime: 3 Tage | Die Kugel in eine leicht geölte Schüssel legen, abdecken und über Nacht (mindestens 8 Stunden, bis zu 3 Tage) im Kühlschrank reifen lassen.",
+   "proofTime: 1 Stunde | Abgedeckt etwa 1 Stunde an einem warmen, zugfreien Ort gehen lassen.",
+   "proofTime: 30–60 Minuten | Weitere 30–60 Minuten gehen lassen, bis die Zöpfe deutlich aufgegangen sind."
+  ]
+ },
+ {
+  "id": 251,
+  "title": "Luftige Schokowolke mit Mascarpone und Nutella",
+  "slug": "schokowolke-mit-mascarpone-und-quark",
+  "url": "https://goldene-rezepte.com/rezepte/schokowolke-mit-mascarpone-und-quark",
+  "reasons": [
+   "chillTime: Zeitspanne 1–2 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 1–2 Stunden | Mit den restlichen Schokostreuseln dekorieren und mindestens 1 bis 2 Stunden im Kühlschrank kalt stellen."
+  ]
+ },
+ {
+  "id": 252,
+  "title": "Saftiger Nusskuchen mit Haselnussglasur",
+  "slug": "saftiger-nusskuchen-mit-haselnussglasur",
+  "url": "https://goldene-rezepte.com/rezepte/saftiger-nusskuchen-mit-haselnussglasur",
+  "reasons": [
+   "chillTime: mehrere Angaben (10 Minuten, 30 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 40,
+  "steps": [
+   "chillTime: 10 Minuten | Den Kuchen 10 Minuten in der Form ruhen lassen, dann herauslösen und auf einem Gitter vollständig auskühlen lassen.",
+   "chillTime: 30 Minuten | Mit gehackten Haselnüssen bestreuen und etwa 30 Minuten fest werden lassen."
+  ]
+ },
+ {
+  "id": 254,
+  "title": "Hausgemachter Big Burger mit Cheddar und Burger-Sauce",
+  "slug": "hausgemachter-big-burger-mit-cheddar-und-burger-sauce",
+  "url": "https://goldene-rezepte.com/rezepte/hausgemachter-big-burger-mit-cheddar-und-burger-sauce",
+  "reasons": [
+   "Wartezeit nur in den Tipps: restTime 15–30 Minuten"
+  ],
+  "steps": []
+ },
+ {
+  "id": 256,
+  "title": "Streuselbrötchen mit Vanillepudding-Füllung",
+  "slug": "streuselbroetchen-mit-vanillepudding-fuellung",
+  "url": "https://goldene-rezepte.com/rezepte/streuselbroetchen-mit-vanillepudding-fuellung",
+  "reasons": [
+   "proofTime: mehrere Angaben (60 Minuten, 15 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 75,
+  "steps": [
+   "proofTime: 60 Minuten | Den Teig abgedeckt an einem warmen Ort etwa 60 Minuten gehen lassen, bis er sich deutlich vergrößert hat.",
+   "proofTime: 15 Minuten | Nochmals 15 Minuten gehen lassen."
+  ]
+ },
+ {
+  "id": 258,
+  "title": "Saftiges Schaschlik wie vom Imbiss",
+  "slug": "schaschlik-wie-vom-imbiss",
+  "url": "https://goldene-rezepte.com/rezepte/schaschlik-wie-vom-imbiss",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 1–2 Stunden",
+   "restTime: Zeitspanne 20–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 1–2 Stunden | Beide Paprikapulver, braunen Zucker, Salz, Pfeffer und Olivenöl verrühren, mit dem Fleisch gründlich vermengen und abgedeckt mindestens 1–2 Stunden (besser über",
+   "restTime: 20–30 Minuten | Die Holzspieße 20–30 Minuten in Wasser einweichen."
+  ]
+ },
+ {
+  "id": 259,
+  "title": "Mohnkuchen mit Vanillecreme und Schokoglasur",
+  "slug": "mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "url": "https://goldene-rezepte.com/rezepte/mohnkuchen-mit-vanillecreme-und-schokoglasur",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: mehrere Angaben (30 Minuten, 3 Stunden), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30 Minuten | Die Creme auf dem kalten Mohnboden verstreichen und den Kuchen 30 Minuten kühlen.",
+   "chillTime: 3 Stunden | Den Kuchen mindestens 3 Stunden, am besten über Nacht, im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 260,
+  "title": "Hausgemachter Leberkäse aus dem Backofen",
+  "slug": "leberkaese-aus-dem-backofen",
+  "url": "https://goldene-rezepte.com/rezepte/leberkaese-aus-dem-backofen",
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (2–3 Tage) als die Schritte (30 Minuten)",
+   "restTime: Zeitspanne 5–10 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30 Minuten | Schweinefleisch und Rinderhack etwa 30 Minuten im Kühlschrank gut durchkühlen lassen.",
+   "restTime: 5–10 Minuten | Den Leberkäse 5–10 Minuten in der Form ruhen lassen, vorsichtig herauslösen und in dicke Scheiben schneiden."
+  ]
+ },
+ {
+  "id": 261,
+  "title": "Klassischer Fleischsalat wie vom Metzger",
+  "slug": "klassischer-fleischsalat",
+  "url": "https://goldene-rezepte.com/rezepte/klassischer-fleischsalat",
+  "reasons": [
+   "chillTime: Zeitspanne 15–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 15–30 Minuten | Den Salat abdecken und mindestens 15–30 Minuten im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 263,
+  "title": "Schinken-Käse-Kroketten aus dem Airfryer",
+  "slug": "schinken-kaese-kroketten-aus-dem-airfryer",
+  "url": "https://goldene-rezepte.com/rezepte/schinken-kaese-kroketten-aus-dem-airfryer",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)",
+   "chillTime: Zeitspanne 15–20 Minuten",
+   "chillTime: mehrere Angaben (3 Stunden, 15–20 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 3 Stunden | Die Masse in eine flache, mit Frischhaltefolie ausgelegte Form streichen, etwas abkühlen lassen und mindestens 3 Stunden, am besten über Nacht, im Kühlschrank f",
+   "chillTime: 15–20 Minuten | Die panierten Kroketten 15–20 Minuten in den Kühlschrank stellen."
+  ]
+ },
+ {
+  "id": 264,
+  "title": "Klassischer Bohnensalat mit Zwiebeln und Essig-Öl-Dressing",
+  "slug": "klassischer-bohnensalat",
+  "url": "https://goldene-rezepte.com/rezepte/klassischer-bohnensalat",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Den Salat etwas abkühlen lassen, abdecken und über Nacht im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 267,
+  "title": "Herzhafter Rouladentopf mit Zwiebeln und Speck",
+  "slug": "rouladentopf-mit-zwiebeln-und-speck",
+  "url": "https://goldene-rezepte.com/rezepte/rouladentopf-mit-zwiebeln-und-speck",
+  "reasons": [
+   "Wartezeit nur in den Tipps: freezeTime 2–3 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 268,
+  "title": "Bananenschnitten mit Vanillecreme und Schokoglasur",
+  "slug": "bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "url": "https://goldene-rezepte.com/rezepte/bananenschnitten-mit-vanillecreme-und-schokoglasur",
+  "reasons": [
+   "chillTime: Zeitspanne 1–2 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 1–2 Stunden | Den Kuchen 1–2 Stunden in den Kühlschrank stellen, bis die Creme fest ist."
+  ]
+ },
+ {
+  "id": 269,
+  "title": "Cremiger Blumenkohl-Schinken-Salat",
+  "slug": "cremiger-blumenkohl-schinken-salat",
+  "url": "https://goldene-rezepte.com/rezepte/cremiger-blumenkohl-schinken-salat",
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30–60 Minuten | Abdecken und mindestens 30–60 Minuten im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 270,
+  "title": "Quark-Mohnkuchen vom Blech mit Zitronenguss",
+  "slug": "quark-mohnkuchen-vom-blech-mit-zitronenguss",
+  "url": "https://goldene-rezepte.com/rezepte/quark-mohnkuchen-vom-blech-mit-zitronenguss",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 3–4 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 271,
+  "title": "Mohnkuchen mit Streuseln aus der Springform",
+  "slug": "mohnkuchen-mit-streuseln",
+  "url": "https://goldene-rezepte.com/rezepte/mohnkuchen-mit-streuseln",
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (3–4 Tage) als die Schritte (10 Minuten)"
+  ],
+  "suggestSumIfSequential": 10,
+  "steps": [
+   "chillTime: 10 Minuten | Den Kuchen 10 Minuten in der Form ruhen lassen, dann den Rand lösen und auf einem Gitter vollständig auskühlen lassen."
+  ]
+ },
+ {
+  "id": 272,
+  "title": "Französischer Zwiebelhackbraten mit Käse überbacken",
+  "slug": "franzoesischer-zwiebelhackbraten-mit-kaese",
+  "url": "https://goldene-rezepte.com/rezepte/franzoesischer-zwiebelhackbraten-mit-kaese",
+  "reasons": [
+   "restTime: Zeitspanne 5–10 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 5–10 Minuten | Den Hackbraten 5–10 Minuten ruhen lassen, damit sich der Saft verteilt, dann in Scheiben schneiden."
+  ]
+ },
+ {
+  "id": 273,
+  "title": "Luftiges Zitronen-Quarkdessert ohne Backen",
+  "slug": "luftiges-zitronen-quarkdessert-ohne-backen",
+  "url": "https://goldene-rezepte.com/rezepte/luftiges-zitronen-quarkdessert-ohne-backen",
+  "reasons": [
+   "chillTime: Zeitspanne 30–60 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 30–60 Minuten | Abdecken und mindestens 30–60 Minuten im Kühlschrank durchkühlen lassen."
+  ]
+ },
+ {
+  "id": 277,
+  "title": "Braune Soße selber machen wie bei Oma",
+  "slug": "braune-sosse-selber-machen-wie-bei-oma",
+  "url": "https://goldene-rezepte.com/rezepte/braune-sosse-selber-machen-wie-bei-oma",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 3–4 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 281,
+  "title": "Kokos-Schoko-Pralinen mit Joghurt",
+  "slug": "kokos-schoko-pralinen-mit-joghurt",
+  "url": "https://goldene-rezepte.com/rezepte/kokos-schoko-pralinen-mit-joghurt",
+  "reasons": [
+   "freezeTime: Zeitspanne 1–2 Stunden",
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "freezeTime: 1–2 Stunden | Die Kugeln 1–2 Stunden ins Gefrierfach stellen, bis sie fest sind.",
+   "chillTime: 20–30 Minuten | Die Pralinen 20–30 Minuten in den Kühlschrank stellen, bis die Schokolade fest ist."
+  ]
+ },
+ {
+  "id": 286,
+  "title": "Schoko-Crêpe-Torte mit Pfirsichen und Kirschen",
+  "slug": "schoko-crepe-torte-mit-pfirsichen-und-kirschen",
+  "url": "https://goldene-rezepte.com/rezepte/schoko-crepe-torte-mit-pfirsichen-und-kirschen",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 20 Minuten | Etwa 20 Minuten ruhen lassen.",
+   "chillTime: über Nacht | Die Torte abdecken und über Nacht im Kühlschrank fest werden lassen."
+  ]
+ },
+ {
+  "id": 287,
+  "title": "Honig-Knoblauch-Rippchen aus dem Ofen",
+  "slug": "honig-knoblauch-rippchen-aus-dem-ofen",
+  "url": "https://goldene-rezepte.com/rezepte/honig-knoblauch-rippchen-aus-dem-ofen",
+  "reasons": [
+   "marinateTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "marinateTime: über Nacht | Die Rippchen in eine Schüssel legen, abdecken und mehrere Stunden, am besten über Nacht, im Kühlschrank marinieren."
+  ]
+ },
+ {
+  "id": 289,
+  "title": "Tiramisu-Pralinen mit Mascarpone und Espresso",
+  "slug": "tiramisu-pralinen-mit-mascarpone-und-espresso",
+  "url": "https://goldene-rezepte.com/rezepte/tiramisu-pralinen-mit-mascarpone-und-espresso",
+  "reasons": [
+   "Tipps nennen für chillTime andere Zeit (15 Minuten) als die Schritte (1 Stunde)"
+  ],
+  "suggestSumIfSequential": 60,
+  "steps": [
+   "chillTime: 1 Stunde | Die Kugeln auf einen Teller oder ein Brett mit Backpapier legen und mindestens 1 Stunde kalt stellen, bis sie fest geworden sind."
+  ]
+ },
+ {
+  "id": 290,
+  "title": "Wildschweingulasch in Rotwein und Buttermilch",
+  "slug": "wildschweingulasch-in-rotwein-und-buttermilch",
+  "url": "https://goldene-rezepte.com/rezepte/wildschweingulasch-in-rotwein-und-buttermilch",
+  "reasons": [
+   "chillTime: Zeitspanne 24–48 Stunden"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 24–48 Stunden | Abgedeckt 24 bis 48 Stunden im Kühlschrank beizen."
+  ]
+ },
+ {
+  "id": 291,
+  "title": "Nuss-Eierlikör-Torte mit Haselnussbiskuit",
+  "slug": "nuss-eierlikoer-torte",
+  "url": "https://goldene-rezepte.com/rezepte/nuss-eierlikoer-torte",
+  "reasons": [
+   "chillTime: mehrere Angaben (2 Stunden, 30 Minuten), unklar ob nacheinander oder parallel"
+  ],
+  "suggestSumIfSequential": 150,
+  "steps": [
+   "chillTime: 2 Stunden | Die Torte mindestens 2 Stunden kalt stellen.",
+   "chillTime: 30 Minuten | Etwas abkühlen lassen, in die Mitte der Torte gießen und 30 Minuten kalt stellen."
+  ]
+ },
+ {
+  "id": 292,
+  "title": "Apfel-Haferflocken-Kekse mit Quark",
+  "slug": "apfel-haferflocken-kekse-mit-quark",
+  "url": "https://goldene-rezepte.com/rezepte/apfel-haferflocken-kekse-mit-quark",
+  "reasons": [
+   "restTime: Zeitspanne 5–10 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 5–10 Minuten | Ist der Teig durch den Apfel zu flüssig, die Masse 5 bis 10 Minuten quellen lassen."
+  ]
+ },
+ {
+  "id": 293,
+  "title": "Käse-Sahne-Schnitten mit Mandarinen und Waffeln",
+  "slug": "kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "url": "https://goldene-rezepte.com/rezepte/kaese-sahne-schnitten-mit-mandarinen-und-waffeln",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 3 Stunden | Mindestens 3 Stunden, am besten über Nacht, kalt stellen, bis die Creme vollständig fest ist."
+  ]
+ },
+ {
+  "id": 295,
+  "title": "Saftiger Weihnachts-Butterstollen nach Omas Art",
+  "slug": "weihnachts-butterstollen-nach-omas-art",
+  "url": "https://goldene-rezepte.com/rezepte/weihnachts-butterstollen-nach-omas-art",
+  "reasons": [
+   "restTime: Zeitspanne 20–30 Minuten",
+   "restTime: mehrere Angaben (30 Minuten, 10 Minuten, 20–30 Minuten), unklar ob nacheinander oder parallel",
+   "proofTime: Zeitspanne 60–90 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 30 Minuten | Die Rosinen mit dem Rum (oder Orangensaft) mischen und mindestens 30 Minuten ziehen lassen, am besten schon am Vorabend.",
+   "restTime: 10 Minuten | Etwa 10 Minuten ruhen lassen, bis die Mischung schäumt.",
+   "proofTime: 60–90 Minuten | Die Schüssel abdecken und den Teig an einem warmen, zugfreien Ort 60 bis 90 Minuten gehen lassen, bis sich das Volumen deutlich vergrößert hat.",
+   "restTime: 20–30 Minuten | Den Stollen auf ein mit Backpapier belegtes Backblech legen und 20 bis 30 Minuten ruhen lassen."
+  ]
+ },
+ {
+  "id": 296,
+  "title": "Türkische Fake Mantı mit Hackfleisch und Knoblauchjoghurt",
+  "slug": "tuerkische-fake-manti-mit-hackfleisch",
+  "url": "https://goldene-rezepte.com/rezepte/tuerkische-fake-manti-mit-hackfleisch",
+  "reasons": [
+   "restTime: Zeitspanne 10–15 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "restTime: 10–15 Minuten | Leicht salzen, 10 bis 15 Minuten ziehen lassen und die austretende Flüssigkeit mit Küchenpapier abtupfen."
+  ]
+ },
+ {
+  "id": 297,
+  "title": "Iss-mich-doof-Kuchen mit Grießboden, Vanillecreme und Schokolade",
+  "slug": "iss-mich-doof-kuchen-mit-griessboden",
+  "url": "https://goldene-rezepte.com/rezepte/iss-mich-doof-kuchen-mit-griessboden",
+  "reasons": [
+   "chillTime: \"über Nacht\" (keine Minutenangabe möglich)"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: über Nacht | Den Kuchen über Nacht im Kühlschrank fest werden lassen, dann lösen und in Rechtecke schneiden."
+  ]
+ },
+ {
+  "id": 303,
+  "title": "Cremige Zucchinisuppe mit Kartoffeln und Sahne",
+  "slug": "cremige-zucchinisuppe-mit-kartoffeln-und-sahne",
+  "url": "https://goldene-rezepte.com/rezepte/cremige-zucchinisuppe-mit-kartoffeln-und-sahne",
+  "reasons": [
+   "Wartezeit nur in den Tipps: proofTime 10 Minuten; chillTime 2–3 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 305,
+  "title": "Klassischer Wurstsalat mit Gewürzgurken und Senfdressing",
+  "slug": "klassischer-wurstsalat-mit-senfdressing",
+  "url": "https://goldene-rezepte.com/rezepte/klassischer-wurstsalat-mit-senfdressing",
+  "reasons": [
+   "chillTime: Zeitspanne 20–30 Minuten"
+  ],
+  "suggestSumIfSequential": null,
+  "steps": [
+   "chillTime: 20–30 Minuten | Den Wurstsalat abdecken und mindestens 20 bis 30 Minuten im Kühlschrank durchziehen lassen."
+  ]
+ },
+ {
+  "id": 307,
+  "title": "Saftige Käsekuchen-Muffins mit Mandarinen",
+  "slug": "kaesekuchen-muffins-mit-mandarinen",
+  "url": "https://goldene-rezepte.com/rezepte/kaesekuchen-muffins-mit-mandarinen",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 3 Tage"
+  ],
+  "steps": []
+ },
+ {
+  "id": 310,
+  "title": "Deftiger Bauerntopf mit Hackfleisch, Kartoffeln und Paprika",
+  "slug": "bauerntopf-mit-hackfleisch-kartoffeln-und-paprika",
+  "url": "https://goldene-rezepte.com/rezepte/bauerntopf-mit-hackfleisch-kartoffeln-und-paprika",
+  "reasons": [
+   "Wartezeit nur in den Tipps: chillTime 2–3 Tage"
+  ],
+  "steps": []
+ }
+]

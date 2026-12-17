@@ -23,6 +23,9 @@ type Recipe = {
   published: boolean;
   views: number;
   createdAt: string;
+  bakeTime: number | null; chillTime: number | null; restTime: number | null; proofTime: number | null;
+  marinateTime: number | null; freezeTime: number | null; totalTimeMinutes: number | null;
+  timeNote: string | null; timesReviewed: boolean; timesEstimated: boolean; servingsUnit: string | null;
 };
 
 const CATEGORIES = ["Hauptgerichte", "Vorspeisen", "Desserts", "Suppen", "Salate", "Backen"];
@@ -40,6 +43,9 @@ const EMPTY_FORM = {
   title: "", description: "", category: "Backen",
   prepTime: "0", cookTime: "0", servings: "4", difficulty: "Einfach",
   imageUrl: "", ingredients: "", steps: "", story: "", tips: "", faq: "", published: false,
+  // Optionale Zeiten (leer = unbekannt, nie 0 eintragen)
+  bakeTime: "", chillTime: "", restTime: "", proofTime: "", marinateTime: "", freezeTime: "", totalTimeMinutes: "",
+  timeNote: "", timesReviewed: false, timesEstimated: false, servingsUnit: "Portionen", touchUpdated: false,
 };
 
 // Tips are stored as a JSON string array; edited one per line.
@@ -65,7 +71,7 @@ function textToFaq(text: string): string | null {
   return items.length ? JSON.stringify(items) : null;
 }
 
-function parseFreeText(raw: string): typeof EMPTY_FORM {
+function parseFreeText(raw: string): Partial<typeof EMPTY_FORM> & { title: string; ingredients: string; steps: string } {
   const lines = raw.split("\n").map((l) => l.trim());
   const title = lines.find((l) => l.length > 0) ?? "";
   const zutatenIdx    = lines.findIndex((l) => /^zutaten$/i.test(l));
@@ -85,7 +91,7 @@ function parseFreeText(raw: string): typeof EMPTY_FORM {
   return { ...EMPTY_FORM, title, description, ingredients, steps };
 }
 
-function parseTemplateText(raw: string): typeof EMPTY_FORM {
+function parseTemplateText(raw: string): Partial<typeof EMPTY_FORM> & { title: string; ingredients: string; steps: string } {
   const get = (key: string) => {
     const m = raw.match(new RegExp(`^${key}\\s*:\\s*(.+)`, "im"));
     return m ? m[1].trim() : "";
@@ -109,7 +115,7 @@ function parseTemplateText(raw: string): typeof EMPTY_FORM {
   return { title, description, category, prepTime, cookTime, servings, difficulty, imageUrl, ingredients, steps, story: "", tips, faq, published: false };
 }
 
-function parseRecipeText(raw: string): typeof EMPTY_FORM {
+function parseRecipeText(raw: string): Partial<typeof EMPTY_FORM> & { title: string; ingredients: string; steps: string } {
   return raw.trimStart().startsWith("#") ? parseTemplateText(raw) : parseFreeText(raw);
 }
 
@@ -172,7 +178,10 @@ export default function Dashboard() {
     let ingredients = ""; let steps = "";
     try { ingredients = JSON.parse(recipe.ingredients).join("\n"); } catch { ingredients = recipe.ingredients; }
     try { steps = JSON.parse(recipe.steps).join("\n"); } catch { steps = recipe.steps; }
-    setForm({ title: recipe.title, description: recipe.description, category: recipe.category, prepTime: String(recipe.prepTime), cookTime: String(recipe.cookTime), servings: String(recipe.servings), difficulty: recipe.difficulty || "Einfach", imageUrl: recipe.imageUrl ?? "", ingredients, steps, story: recipe.story ?? "", tips: tipsToText(recipe.tips), faq: faqToText(recipe.faq), published: recipe.published });
+    setForm({ title: recipe.title, description: recipe.description, category: recipe.category, prepTime: String(recipe.prepTime), cookTime: String(recipe.cookTime), servings: String(recipe.servings), difficulty: recipe.difficulty || "Einfach", imageUrl: recipe.imageUrl ?? "", ingredients, steps, story: recipe.story ?? "", tips: tipsToText(recipe.tips), faq: faqToText(recipe.faq), published: recipe.published,
+      bakeTime: recipe.bakeTime?.toString() ?? "", chillTime: recipe.chillTime?.toString() ?? "", restTime: recipe.restTime?.toString() ?? "", proofTime: recipe.proofTime?.toString() ?? "",
+      marinateTime: recipe.marinateTime?.toString() ?? "", freezeTime: recipe.freezeTime?.toString() ?? "", totalTimeMinutes: recipe.totalTimeMinutes?.toString() ?? "",
+      timeNote: recipe.timeNote ?? "", timesReviewed: recipe.timesReviewed, timesEstimated: recipe.timesEstimated, servingsUnit: recipe.servingsUnit ?? "Portionen", touchUpdated: false });
     setMode("manual"); setShowModal(true);
   }
 
@@ -187,7 +196,7 @@ export default function Dashboard() {
     if (!parsed.title)       { setParseError("Başlık bulunamadı."); return; }
     if (!parsed.ingredients) { setParseError("Malzemeler bulunamadı. Metinde 'Zutaten' başlığı olmalı."); return; }
     if (!parsed.steps)       { setParseError("Adımlar bulunamadı. Metinde 'Zubereitung' başlığı olmalı."); return; }
-    setParseError(""); setForm(parsed); setMode("manual");
+    setParseError(""); setForm({ ...EMPTY_FORM, ...parsed }); setMode("manual");
   }
 
   async function handleImageUpload(e: React.ChangeEvent<HTMLInputElement>) {
@@ -236,6 +245,7 @@ export default function Dashboard() {
         <nav className="sidebar-nav">
           <a href="#" className="active">📋 Rezepte (Tarifler)</a>
           <Link href="/admin/photos">📷 Leserfotos (Okur Fotoğrafları)</Link>
+          <Link href="/admin/blog">📖 Küchenwissen-Blog (Blog yazıları)</Link>
           <Link href="/">🏠 Zur Website (Siteyi Gör)</Link>
           <a href="#" onClick={(e) => { e.preventDefault(); signOut({ callbackUrl: "/admin" }); }} style={{ marginTop: "auto" }}>🚪 Abmelden (Çıkış Yap)</a>
         </nav>
@@ -414,8 +424,44 @@ Pişirme: 30
                     <input className="form-input" type="number" min="0" value={form.cookTime} onChange={(e) => setForm({ ...form, cookTime: e.target.value })} required />
                   </div>
                   <div className="form-group">
-                    <label className="form-label">Portionen (Porsiyon)</label>
-                    <input className="form-input" type="number" min="0" value={form.servings} onChange={(e) => setForm({ ...form, servings: e.target.value })} required />
+                    <label className="form-label">Portionen / Stück (Porsiyon / Adet)</label>
+                    <div style={{ display: "flex", gap: "0.5rem" }}>
+                      <input className="form-input" type="number" min="0" value={form.servings} onChange={(e) => setForm({ ...form, servings: e.target.value })} required />
+                      <select className="form-select" style={{ maxWidth: "9rem" }} value={form.servingsUnit} onChange={(e) => setForm({ ...form, servingsUnit: e.target.value })}>
+                        <option value="Portionen">Portionen</option>
+                        <option value="Stück">Stück</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div className="form-group" style={{ gridColumn: "1/-1" }}>
+                    <label className="form-label">Weitere Zeiten in Min. (isteğe bağlı, boş = bilinmiyor; 0 yazma)</label>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: "0.5rem" }}>
+                      {([["bakeTime", "Backzeit (fırın)"], ["proofTime", "Gehzeit (mayalanma)"], ["marinateTime", "Marinierzeit"], ["chillTime", "Kühlzeit (soğutma)"], ["restTime", "Ruhezeit (dinlenme)"], ["freezeTime", "Gefrierzeit (dondurma)"], ["totalTimeMinutes", "Gesamtzeit manuell"]] as const).map(([key, label]) => (
+                        <label key={key} style={{ fontSize: "0.78rem", fontFamily: "system-ui, sans-serif", color: "var(--muted)" }}>
+                          {label}
+                          <input className="form-input" type="number" min="1" placeholder="—" value={form[key]} onChange={(e) => setForm({ ...form, [key]: e.target.value })} />
+                        </label>
+                      ))}
+                    </div>
+                    <p style={{ fontSize: "0.78rem", color: "var(--muted2)", fontFamily: "system-ui, sans-serif", marginTop: "0.4rem" }}>
+                      Gesamtzeit = Vorbereitung + Garzeit + diese Zeiten. „Gesamtzeit manuell“ nur ausfüllen, wenn Zeiten parallel laufen (aynı anda olanları iki kez sayma).
+                    </p>
+                  </div>
+                  <div className="form-group" style={{ gridColumn: "1/-1" }}>
+                    <label className="form-label">Zeithinweis (Almanca not, z. B. „über Nacht kühlen“ oder „3–4 Stunden Kühlzeit“)</label>
+                    <input className="form-input" value={form.timeNote} onChange={(e) => setForm({ ...form, timeNote: e.target.value })} placeholder="nur wenn die Wartezeit nicht als Minuten angegeben werden kann" />
+                    <label style={{ display: "flex", gap: "0.5rem", marginTop: "0.5rem", fontSize: "0.85rem", fontFamily: "system-ui, sans-serif" }}>
+                      <input type="checkbox" checked={form.timesReviewed} onChange={(e) => setForm({ ...form, timesReviewed: e.target.checked })} />
+                      Zeiten geprüft (süreler kontrol edildi)
+                    </label>
+                    <label style={{ display: "flex", gap: "0.5rem", marginTop: "0.3rem", fontSize: "0.85rem", fontFamily: "system-ui, sans-serif" }}>
+                      <input type="checkbox" checked={form.timesEstimated} onChange={(e) => setForm({ ...form, timesReviewed: e.target.checked })} />
+                      Zeiten sind Schätzungen, mit „ca.“ anzeigen (tahmini süreler)
+                    </label>
+                    <label style={{ display: "flex", gap: "0.5rem", marginTop: "0.3rem", fontSize: "0.85rem", fontFamily: "system-ui, sans-serif" }}>
+                      <input type="checkbox" checked={form.touchUpdated} onChange={(e) => setForm({ ...form, touchUpdated: e.target.checked })} />
+                      Inhaltlich überarbeitet: „Aktualisiert am“ auf heute setzen (içerik güncellendi)
+                    </label>
                   </div>
                   <div className="form-group" style={{ gridColumn: "1/-1" }}>
                     <label className="form-label">Bild (Görsel)</label>

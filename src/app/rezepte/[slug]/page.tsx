@@ -9,7 +9,7 @@ import RecipeActions from "@/components/RecipeActions";
 import RecipeIngredients from "@/components/RecipeIngredients";
 import NavBar from "@/components/NavBar";
 import ViewTracker from "@/components/ViewTracker";
-import { formatMinutes } from "@/lib/utils";
+import { timeRows, servingsLabel, schemaTimes, cardTimeLabel } from "@/lib/times";
 import { findRelated } from "@/lib/related";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
 import ImageNote from "@/components/ImageNote";
@@ -120,11 +120,13 @@ export default async function RezeptDetailPage({ params }: Props) {
   const pool = await prisma.recipe.findMany({
     where: { published: true },
     orderBy: { id: "asc" },
-    select: { id: true, slug: true, title: true, description: true, category: true, ingredients: true, prepTime: true, cookTime: true, imageUrl: true },
+    select: { id: true, slug: true, title: true, description: true, category: true, ingredients: true, prepTime: true, cookTime: true, imageUrl: true, bakeTime: true, chillTime: true, restTime: true, proofTime: true, marinateTime: true, freezeTime: true, totalTimeMinutes: true, timeNote: true, timesReviewed: true, timesEstimated: true, servingsUnit: true, },
   });
   const similarRecipes = findRelated(pool.find((r) => r.id === recipe.id) ?? { ...recipe, ingredients: recipe.ingredients }, pool, 6);
 
   const publishedLabel = recipe.createdAt.toLocaleDateString("de-DE", { day: "2-digit", month: "long", year: "numeric", timeZone: "Europe/Berlin" });
+  const rows = timeRows(recipe, recipe.category);
+  const servingsText = servingsLabel(recipe);
   const recipeUrl = `${BASE_URL}/rezepte/${slug}`;
   const stepImage = recipe.imageUrl ? [{ "@type": "ImageObject", url: recipe.imageUrl }] : undefined;
   let stepNo = 0;
@@ -162,15 +164,14 @@ export default async function RezeptDetailPage({ params }: Props) {
           itemListElement: g.steps,
         }))
       : howToSteps.flatMap((g) => g.steps),
-    // Times and yield are often unset (0); omit them rather than claiming "0 Minuten".
-    ...(recipe.prepTime > 0 ? { prepTime: `PT${recipe.prepTime}M` } : {}),
-    ...(recipe.cookTime > 0 ? { cookTime: `PT${recipe.cookTime}M` } : {}),
-    ...(recipe.prepTime + recipe.cookTime > 0 ? { totalTime: `PT${recipe.prepTime + recipe.cookTime}M` } : {}),
-    ...(recipe.servings > 0 ? { recipeYield: [String(recipe.servings), `${recipe.servings} Portionen`] } : {}),
+    // Zeiten stammen aus denselben Feldern wie die sichtbare Anzeige; totalTime nur, wenn die Gesamtzeit exakt ist.
+    ...schemaTimes(recipe),
+    ...(recipe.servings > 0 ? { recipeYield: [String(recipe.servings), `${recipe.servings} ${recipe.servingsUnit === "Stück" ? "Stück" : "Portionen"}`] } : {}),
     author: { "@type": "Person", name: "Seyhan", url: `${BASE_URL}/ueber-uns` },
     publisher: { "@type": "Organization", name: "GoldeneRezepte", url: BASE_URL },
     datePublished: recipe.createdAt.toISOString().split("T")[0],
-    dateModified: recipe.updatedAt.toISOString().split("T")[0],
+    // Echtes inhaltliches Änderungsdatum; updatedAt ändert sich bei jedem Seitenaufruf (Zähler) und ist dafür ungeeignet.
+    dateModified: (recipe.contentUpdatedAt ?? recipe.createdAt).toISOString().split("T")[0],
   };
 
   return (
@@ -188,6 +189,7 @@ export default async function RezeptDetailPage({ params }: Props) {
         <p className="recipe-byline">
           Von <Link href="/ueber-uns" style={{ color: "var(--gold)" }}>Seyhan</Link>
           {" · "}Veröffentlicht am <time dateTime={recipe.createdAt.toISOString().split("T")[0]}>{publishedLabel}</time>
+          {recipe.contentUpdatedAt && (<>{" · "}Aktualisiert am <time dateTime={recipe.contentUpdatedAt.toISOString().split("T")[0]}>{recipe.contentUpdatedAt.toLocaleDateString("de-DE", { day: "2-digit", month: "long", year: "numeric", timeZone: "Europe/Berlin" })}</time></>)}
         </p>
         <p className="recipe-description">{recipe.description}</p>
 
@@ -199,11 +201,12 @@ export default async function RezeptDetailPage({ params }: Props) {
           )}
         </div>
 
-        {(recipe.prepTime > 0 || recipe.cookTime > 0 || recipe.servings > 0) && (
+        {(rows.length > 0 || servingsText) && (
           <div className="recipe-meta" style={{ marginBottom: "1rem" }}>
-            {recipe.prepTime > 0 && <span>🔪 Vorbereitung: {formatMinutes(recipe.prepTime)}</span>}
-            {recipe.cookTime > 0 && <span>⏱ Garzeit: {formatMinutes(recipe.cookTime)}</span>}
-            {recipe.servings > 0 && <span>🍽 {recipe.servings} Portionen</span>}
+            {rows.map((r) => (
+              <span key={r.label}>{r.icon} {r.label}: {r.value}</span>
+            ))}
+            {servingsText && <span>🍽 {servingsText}</span>}
           </div>
         )}
 
@@ -214,6 +217,7 @@ export default async function RezeptDetailPage({ params }: Props) {
           lines={ingredients.map((text) => ({ text, heading: isGroupHeading(text) }))}
           baseServings={recipe.servings}
           category={recipe.category}
+          unit={recipe.servingsUnit === "Stück" ? "Stück" : "Portionen"}
         />
 
         <h2 className="recipe-section-title">Zubereitung</h2>
@@ -292,7 +296,7 @@ export default async function RezeptDetailPage({ params }: Props) {
 
         <ReaderPhotos recipeId={recipe.id} />
 
-        <Link href="/rezepte" className="btn btn-outline" style={{ marginTop: "1rem" }}>
+        <Link href="/rezepte" className="btn btn-outline no-print" style={{ marginTop: "1rem" }}>
           ← Zurück zur Übersicht
         </Link>
       </div>
@@ -317,9 +321,9 @@ export default async function RezeptDetailPage({ params }: Props) {
                       <div className="recipe-card-category">{r.category}</div>
                       <div className="recipe-card-title">{r.title}</div>
                       <div className="recipe-card-desc">{r.description}</div>
-                      {r.prepTime + r.cookTime > 0 && (
+                      {cardTimeLabel(r) && (
                         <div className="recipe-meta">
-                          <span>⏱ {formatMinutes(r.prepTime + r.cookTime)}</span>
+                          <span>⏱ {cardTimeLabel(r)}</span>
                         </div>
                       )}
                     </div>

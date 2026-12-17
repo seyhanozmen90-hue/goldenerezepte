@@ -53,6 +53,7 @@ export default async function RezeptePage({ searchParams }: { searchParams: Sear
     select: {
       id: true, slug: true, title: true, description: true,
       category: true, prepTime: true, cookTime: true, imageUrl: true,
+      bakeTime: true, chillTime: true, restTime: true, proofTime: true, marinateTime: true, freezeTime: true, totalTimeMinutes: true, timeNote: true, timesReviewed: true, timesEstimated: true, servingsUnit: true,
     },
   });
 

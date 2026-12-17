@@ -31,6 +31,21 @@ model Recipe {
   views       Int      @default(0)
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
+
+  // ── Zusätzliche Zeitangaben (alle optional; null = unbekannt, nie mit 0 oder Schätzwerten füllen) ──
+  // prepTime = Vorbereitung, cookTime = Koch-/Back-/Garzeit (bestehende Werte bleiben unverändert).
+  bakeTime        Int?     // Backzeit (nur setzen, wenn getrennt von cookTime erfasst)
+  chillTime       Int?     // Kühlzeit
+  restTime        Int?     // Ruhezeit
+  proofTime       Int?     // Gehzeit (Hefeteig)
+  marinateTime    Int?     // Marinierzeit
+  freezeTime      Int?     // Gefrierzeit
+  totalTimeMinutes Int?    // Gesamtzeit manuell (z. B. wenn Zeiten parallel laufen); null = Summe
+  timeNote        String?  // freier deutscher Hinweis, z. B. "über Nacht" oder "ca. 3–4 Stunden Kühlzeit"
+  timesReviewed   Boolean  @default(false) // true = Wartezeiten sind geprüft und vollständig erfasst
+  timesEstimated Boolean  @default(false) // true = Zeiten sind realistische Schätzungen und werden mit „ca.“ angezeigt
+  servingsUnit    String?  // "Portionen" (Standard) oder "Stück"
+  contentUpdatedAt DateTime? // echtes inhaltliches Änderungsdatum (updatedAt ändert sich bei jedem Aufruf)
 }
 
 model User {
@@ -52,4 +67,36 @@ model ReaderPhoto {
   createdAt DateTime @default(now())
 
   @@index([recipeId, status])
+}
+
+model BlogCategory {
+  id          Int        @id @default(autoincrement())
+  slug        String     @unique
+  name        String
+  description String?
+  sortOrder   Int        @default(0)
+  posts       BlogPost[]
+}
+
+model BlogPost {
+  id              Int           @id @default(autoincrement())
+  slug            String        @unique
+  title           String
+  excerpt         String
+  content         String        // einfaches Markdown (Überschriften, Absätze, Listen, Links, fett)
+  imageUrl        String?
+  imageAlt        String?
+  categoryId      Int?
+  category        BlogCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  seoTitle        String?
+  metaDescription String?
+  authorName      String        @default("Seyhan")
+  status          String        @default("draft") // draft | published
+  publishedAt     DateTime?
+  sources         String?       // JSON: [{ label, url }]
+  relatedRecipes  String?       // JSON: [recipeId, ...]
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  @@index([status, publishedAt])
 }

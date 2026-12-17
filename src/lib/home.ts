@@ -1,6 +1,8 @@
 // Auswahl-Logik für die Startseite. Keine erfundenen Zahlen: "beliebt" = echte Aufrufe aus der Datenbank.
 
-export type HomeRecipe = {
+import { totalMinutes, type TimeFields } from "./times";
+
+export type HomeRecipe = Partial<Omit<TimeFields, "prepTime" | "cookTime">> & {
   id: number;
   slug: string;
   title: string;
@@ -11,14 +13,25 @@ export type HomeRecipe = {
   imageUrl: string | null;
   views: number;
   steps: string;
+  tips?: string | null;
 };
 
 // Rezepte mit langer Wartezeit (kühlen, gehen lassen, über Nacht) sind keine "schnellen" Rezepte, auch wenn die Aktivzeit kurz ist.
 const WAIT_RE = /über nacht|\d+\s*(?:[-–]\s*\d+\s*)?(?:stunden|std\.?)|gefrier|einfrier|marinier|gehen lassen|aufgehen/i;
 
+// Wartezeiten ohne Minutenangabe (z. B. „vollständig abkühlen lassen“): Die Dauer ist unbekannt, also nicht als schnell darstellen.
+const UNSPECIFIED_WAIT_RE = /(?:ab|aus|durch)kühlen lassen|durchkühlen|ziehen lassen|durchziehen|ruhen lassen|stehen lassen|quellen lassen|fest werden|kalt stellen|kühl stellen|im kühlschrank (?:\S+ ){0,3}(?:lassen|stellen)/i;
+
+// Nur Rezepte, deren Gesamtzeit sicher feststeht und höchstens 30 Minuten beträgt.
+// Rezepte mit erfasster Wartezeit, Zeithinweis oder Wartezeit im Text (Schritte oder Tipps) gelten nie als schnell.
 export function isQuick(r: HomeRecipe): boolean {
-  const total = r.prepTime + r.cookTime;
-  return total > 0 && total <= 30 && !WAIT_RE.test(r.steps);
+  const total = totalMinutes({ ...r, prepTime: r.prepTime, cookTime: r.cookTime });
+  if (total <= 0 || total > 30) return false;
+  if (r.timesEstimated) return false; // geschätzte Zeiten nie als "schnell" darstellen
+  if (r.timeNote?.trim()) return false;
+  if ((r.chillTime || r.restTime || r.proofTime || r.marinateTime || r.freezeTime)) return false;
+  const text = `${r.steps}\n${r.tips ?? ""}`;
+  return !WAIT_RE.test(text) && !UNSPECIFIED_WAIT_RE.test(text);
 }
 
 type Season = { key: string; label: string; months: number[]; re: RegExp };
