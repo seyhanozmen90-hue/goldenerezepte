@@ -1184,3 +1184,5 @@ a.cat-btn { display: inline-block; text-decoration: none; }
   .steps-list li { break-inside: avoid; }
   a { color: #000 !important; text-decoration: none; }
 }
+.wissen-sources { font-family: system-ui, sans-serif; font-size: 0.8rem; color: var(--muted2); margin-top: 0.5rem; }
+.wissen-sources a { color: var(--muted); text-decoration: underline; }

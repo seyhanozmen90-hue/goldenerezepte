@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://goldene-rezepte.com/kuechenwissen" },
 };
 
-type Item = { id: string; title: string; body: string[]; list?: string[]; rezepte?: { label: string; href: string }[] };
+type Item = { id: string; title: string; body: string[]; list?: string[]; sources?: { label: string; href: string }[] };
 
 const ITEMS: Item[] = [
   {
@@ -19,24 +19,31 @@ const ITEMS: Item[] = [
     body: [
       "Backpulver ist eine fertige Mischung aus Natron, einem Säuerungsmittel und Stärke. Es lockert den Teig, sobald es feucht und warm wird, und funktioniert deshalb mit fast jedem Teig.",
       "Natron allein braucht eine saure Zutat, damit es treibt, zum Beispiel Buttermilch, Joghurt, Zitronensaft, Honig oder Kakao. Ohne Säure bleibt ein seifiger Geschmack zurück.",
-      "Als Faustregel reicht ein Päckchen Backpulver (etwa 15 g) für ungefähr 500 g Mehl. Den Teig nach dem Anrühren nicht lange stehen lassen, sondern zügig backen.",
+      "Als Faustregel reicht ein Päckchen Backpulver (je nach Marke etwa 15 bis 17 g) für etwa 500 g Mehl. Bei einem Päckchen gilt die Angabe auf der Packung. Den Teig nach dem Anrühren nicht lange stehen lassen, sondern zügig backen.",
+    ],
+    sources: [
+      { label: "Utopia: Natron vs. Backpulver", href: "https://utopia.de/ratgeber/natron-vs-backpulver-das-ist-der-unterschied/" },
+      { label: "REWE: Dr. Oetker Original Backin (Angabe „für 500 g Mehl“)", href: "https://www.rewe.de/shop/p/dr-oetker-original-backin-49g-3-beutel/182150" },
     ],
   },
   {
     id: "hefe-umrechnen",
     title: "Frische Hefe und Trockenhefe umrechnen",
     body: [
-      "Ein Würfel frische Hefe (42 g) ersetzt ein Päckchen Trockenhefe (7 g). Beides ist üblicherweise für etwa 500 g Mehl gedacht.",
+      "7 g Trockenhefe entsprechen in der Regel etwa 21 g frischer Hefe. Ein ganzer Würfel frische Hefe (42 g) entspricht ungefähr 14 g Trockenhefe. Beachte auch die Dosierungshinweise auf der jeweiligen Verpackung.",
+      "Zur Orientierung: Laut Dr. Oetker reicht ein Würfel frische Hefe (42 g) für einen Teig aus höchstens 1 kg Mehl, ein Päckchen Trockenhefe (7 g) für höchstens 500 g Mehl.",
       "Frische Hefe wird in lauwarmer Flüssigkeit mit etwas Zucker angerührt. Trockenhefe kann direkt unter das Mehl gemischt werden. Die Flüssigkeit sollte nur lauwarm sein, zu heiße Milch schädigt die Hefe.",
     ],
+    sources: [{ label: "Dr. Oetker: Hefeteig – so geht er perfekt auf", href: "https://www.oetker.de/inspiration/tipps-tricks/t/hefeteig-so-geht-er-perfekt-auf" }],
   },
   {
     id: "mehltypen",
     title: "Mehltypen im Überblick",
-    body: ["Die Typenzahl gibt den Mineralstoffgehalt an: Je höher die Zahl, desto dunkler und kräftiger ist das Mehl."],
+    body: ["Die Typenzahl gibt den Mineralstoffgehalt an: Type 405 bedeutet zum Beispiel etwa 405 mg Mineralstoffe pro 100 g Mehl. Je höher die Zahl, desto dunkler und kräftiger ist das Mehl."],
+    sources: [{ label: "Ökotest: Mehl-Typen", href: "https://www.oekotest.de/essen-trinken/Mehl-Typen-Was-bedeuten-die-Zahlen-auf-dem-Mehl_11593_1.html" }],
     list: [
       "Type 405: Standard für Kuchen, Kekse, Rührteig und Soßen.",
-      "Type 550: gut für Hefeteig, Brötchen und Pizza, weil es mehr Klebereiweiß enthält.",
+      "Type 550: wird häufig für Hefeteig, Brötchen, Baguette und Pizza empfohlen. Die Empfehlungen sind hier nicht einheitlich, viele Rezepte gelingen auch mit Type 405.",
       "Type 1050 und höher: für dunkle Brote und herzhafte Backwaren.",
     ],
   },
@@ -44,9 +51,10 @@ const ITEMS: Item[] = [
     id: "umluft",
     title: "Ober-/Unterhitze oder Umluft?",
     body: [
-      "Bei Umluft verteilt ein Gebläse die Wärme. Die Temperatur kann deshalb meist etwa 20 °C niedriger eingestellt werden als bei Ober-/Unterhitze. Wenn ein Rezept 180 °C Ober-/Unterhitze angibt, entspricht das ungefähr 160 °C Umluft.",
-      "Jeder Backofen heizt etwas anders. Beim ersten Backen eines Rezepts lohnt es sich, zum Ende der angegebenen Zeit nachzusehen.",
+      "Bei Umluft verteilt ein Gebläse die Wärme. Die Temperatur kann deshalb meist etwa 20 °C niedriger eingestellt werden als bei Ober-/Unterhitze. Wenn ein Rezept 200 °C Ober-/Unterhitze angibt, entspricht das ungefähr 180 °C Umluft. Manche Quellen nennen 20 bis 30 °C weniger.",
+      "Jeder Backofen heizt etwas anders. Beim ersten Backen eines Rezepts lohnt es sich, zum Ende der angegebenen Zeit nachzusehen und die Hinweise der Bedienungsanleitung zu beachten.",
     ],
+    sources: [{ label: "Bosch: Backofen-Heizmodi", href: "https://www.bosch-home.com/ch/de/blog/backofen-heizmodi" }],
   },
   {
     id: "masse",
@@ -80,8 +88,9 @@ const ITEMS: Item[] = [
     title: "Hackfleisch sicher durchgaren",
     body: [
       "Hackfleisch ist empfindlicher als ein ganzes Stück Fleisch, weil sich Keime beim Zerkleinern im ganzen Fleisch verteilen. Deshalb sollte es gut durchgegart werden: Das Bundesinstitut für Risikobewertung empfiehlt eine Kerntemperatur von mindestens 70 °C für mindestens zwei Minuten.",
-      "Hackfleisch möglichst am Tag des Kaufs verarbeiten und im Kühlschrank aufbewahren. Reste schnell abkühlen lassen und innerhalb von zwei bis drei Tagen aufbrauchen.",
+      "Hackfleisch möglichst am Tag des Kaufs verarbeiten und im Kühlschrank aufbewahren. Reste schnell abkühlen lassen, gekühlt aufbewahren und beim Wiedererhitzen ebenfalls gut durcherhitzen.",
     ],
+    sources: [{ label: "BfR: Verbrauchertipps – Schutz vor Lebensmittelinfektionen im Privathaushalt", href: "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf" }],
   },
 ];
 
@@ -102,6 +111,9 @@ export default function KuechenwissenPage() {
             <h2 className="recipe-section-title">{i.title}</h2>
             {i.body.map((p, k) => <p key={k} className="recipe-description">{p}</p>)}
             {i.list && <ul className="ingredients-list">{i.list.map((l, k) => <li key={k}>{l}</li>)}</ul>}
+            {i.sources && (
+              <p className="wissen-sources">Quellen: {i.sources.map((s, k) => (<span key={k}>{k > 0 && " · "}<a href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a></span>))}</p>
+            )}
           </article>
         ))}
 
