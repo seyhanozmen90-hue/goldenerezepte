@@ -7,11 +7,13 @@ import RecipeCard, { type RecipeCardData } from "@/components/RecipeCard";
 export default function RezepteSearch({
   recipes,
   children,
+  initialSearch = "",
 }: {
   recipes: RecipeCardData[];
   children: React.ReactNode;
+  initialSearch?: string;
 }) {
-  const [search, setSearch] = useState("");
+  const [search, setSearch] = useState(initialSearch);
   const q = search.trim().toLowerCase();
   const results = q
     ? recipes.filter(

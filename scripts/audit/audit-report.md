@@ -1,0 +1,388 @@
+# Rezept-Audit (2026-12-17)
+
+Rezepte gesamt: 294, davon veröffentlicht: 290, mit mind. einem Hinweis: 261
+
+Hinweise: hoch 59, mittel 300, niedrig 186
+
+## Nach Typ
+
+- description-length: 162
+- story-short: 152
+- time-overnight: 59
+- time-wait-not-in-total: 54
+- step-ingredient-missing: 47
+- category-suspect: 45
+- title-description-mismatch: 10
+- cooktime-zero: 5
+- faq-few: 4
+- description-foreign-dish: 4
+- time-zero: 1
+- servings-zero: 1
+- tips-few: 1
+
+## Schwere: high
+
+- #1 Erdbeer-Raffaello-Tiramisu [time-wait-not-in-total] Wartezeit im Text (4–5 Stunden) ist länger als die Gesamtzeit (0 Min.).
+- #5 Erdbeer-Käsekuchen-Eiscreme-Sandwiches [title-description-mismatch] Titel-Schlüsselwörter [erdbe, käseku, eiscrem, sandwiche] kommen in der Beschreibung nicht vor: "Knusprige Cannoli-Schalen treffen auf eine samtige Zitronencreme und luftiges, goldbraun flambiertes Baiser. Ein elegant"
+- #12 Schokoladen-Baiser-Torte [time-wait-not-in-total] Wartezeit im Text (2 Stunden) ist länger als die Gesamtzeit (100 Min.).
+- #22 Himbeer-Split-Kuchen ohne Backen [time-wait-not-in-total] Wartezeit im Text (15 Minuten, 3 Stunden) ist länger als die Gesamtzeit (25 Min.).
+- #25 Vanillecreme-Kuchen ohne Backen mit Sahnehaube [time-wait-not-in-total] Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (35 Min.).
+- #26 Erdbeerwellen mit Pudding-Sahne-Creme [time-wait-not-in-total] Wartezeit im Text (3 bis 4 Stunden) ist länger als die Gesamtzeit (75 Min.).
+- #29 Regenbogen-Cheesecake ohne Backen [time-wait-not-in-total] Wartezeit im Text (15 Minuten, 4 Stunden) ist länger als die Gesamtzeit (40 Min.).
+- #32 Kokos-Pfirsich-Biskuitrolle [time-wait-not-in-total] Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (50 Min.).
+- #33 Rote Grütze mit Vanillesauce [time-wait-not-in-total] Wartezeit im Text (2 Stunden) ist länger als die Gesamtzeit (30 Min.).
+- #37 Zitronenkuchen mit Kondensmilch und Keksboden [time-wait-not-in-total] Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.).
+- #39 Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß [time-wait-not-in-total] Wartezeit im Text (3 Stunden) ist länger als die Gesamtzeit (20 Min.).
+- #42 Zitronen-Himbeer-Käsekuchen [time-wait-not-in-total] Wartezeit im Text (10 Minuten, 4 Stunden) ist länger als die Gesamtzeit (90 Min.).
+- #50 Schneller Quarkkuchen [title-description-mismatch] Titel-Schlüsselwörter [schnell, quarkku] kommen in der Beschreibung nicht vor: "Ohne Boden und mit wenig Aufwand: luftig, fast wie Pudding und mit fruchtigen Mandarinenstücken."
+- #52 Joghurt-Bombe mit Erdbeerspiegel [time-wait-not-in-total] Wartezeit im Text (12–24 Stunden) ist länger als die Gesamtzeit (25 Min.).
+- #53 Baileys-Kirsch-Schichtdessert mit Mascarpone [time-wait-not-in-total] Wartezeit im Text (2–3 Stunden) ist länger als die Gesamtzeit (15 Min.).
+- #63 Überbackene Schnitzel mit Champignons und Porree [time-wait-not-in-total] Wartezeit im Text (8 Stunden) ist länger als die Gesamtzeit (115 Min.).
+- #74 Kokos-Kühlschrankkuchen mit Butterkeksen [time-wait-not-in-total] Wartezeit im Text (2 Stunden, 4 Stunden) ist länger als die Gesamtzeit (40 Min.).
+- #75 Himbeer-Cheesecake-Donuts aus Hefeteig [time-wait-not-in-total] Wartezeit im Text (60 bis 90 Minuten, 30 bis 40 Minuten, 30 Minuten) ist länger als die Gesamtzeit (80 Min.).
+- #77 Krempita: Blätterteigschnitten mit Vanillecreme [time-wait-not-in-total] Wartezeit im Text (1 bis 2 Stunden) ist länger als die Gesamtzeit (70 Min.).
+- #79 Übernacht-Brötchen [time-wait-not-in-total] Wartezeit im Text (30 Minuten, 8 Stunden, 30 Minuten, 12 Stunden) ist länger als die Gesamtzeit (40 Min.).
+- #80 Boeuf Stroganoff mit Rinderfilet und Champignons [title-description-mismatch] Titel-Schlüsselwörter [boeuf, stroganoff, rinderfilet, champignon] kommen in der Beschreibung nicht vor: "Feine Rinderstreifen in einer würzigen Rahmsauce mit Pilzen und Gurken – ein Klassiker, der immer gelingt."
+- #87 Eiersalat mit Schmand und Senf [time-wait-not-in-total] Wartezeit im Text (15–30 Minuten, 2 Tage) ist länger als die Gesamtzeit (20 Min.).
+- #94 Cremiges Salatdressing [time-wait-not-in-total] Wartezeit im Text (5–7 Tage) ist länger als die Gesamtzeit (12 Min.).
+- #97 Tortellinisalat mit Schinken und Emmentaler [time-wait-not-in-total] Wartezeit im Text (30–60 Minuten) ist länger als die Gesamtzeit (30 Min.).
+- #107 Ricotta-Kugeln mit Schokolade [time-wait-not-in-total] Wartezeit im Text (10 Minuten, 2–3 Tage) ist länger als die Gesamtzeit (20 Min.).
+- #109 Maulwurfkuchen vom Blech [time-wait-not-in-total] Wartezeit im Text (4–5 Stunden) ist länger als die Gesamtzeit (70 Min.).
+- #113 Ballon-Pfannkuchen (Pişi) aus Hefeteig [time-wait-not-in-total] Wartezeit im Text (10–15 Minuten, 8 Stunden, 30 Minuten, 10–15 Minuten) ist länger als die Gesamtzeit (50 Min.).
+- #114 Himbeer-Mosaikkuchen mit Schokoladen-Ganache [time-wait-not-in-total] Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.).
+- #116 Pfirsich-Cheesecake im Glas ohne Backen [time-wait-not-in-total] Wartezeit im Text (30 bis 60 Minuten) ist länger als die Gesamtzeit (10 Min.).
+- #121 Geröstete Paprika in Knoblauchmarinade [time-wait-not-in-total] Wartezeit im Text (20–30 Minuten, 4 Tage) ist länger als die Gesamtzeit (65 Min.).
+- #124 Weiße Schokoladen-Pralinen mit Mandeln [time-wait-not-in-total] Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.).
+- #132 Vanillecreme ohne Butter für Cupcakes und Torten [time-wait-not-in-total] Wartezeit im Text (20–30 Minuten) ist länger als die Gesamtzeit (10 Min.).
+- #136 Weiße Schokoladen-Karamell-Fudge [time-wait-not-in-total] Wartezeit im Text (3–4 Stunden) ist länger als die Gesamtzeit (20 Min.).
+- #141 Erdbeer-Tiramisu [time-wait-not-in-total] Wartezeit im Text (2–3 Stunden, 4–6 Stunden) ist länger als die Gesamtzeit (25 Min.).
+- #159 Schinken-Nudeln mit Schmand [title-description-mismatch] Titel-Schlüsselwörter [schink, nudel, schmand] kommen in der Beschreibung nicht vor: "Einfach, sättigend und voller Geschmack – dieses Gericht steht in wenigen Minuten auf dem Tisch."
+- #165 Zitronen-Joghurt-Torte mit Zitronenspiegel [time-wait-not-in-total] Wartezeit im Text (1–2 Stunden, 2–3 Stunden) ist länger als die Gesamtzeit (60 Min.).
+- #172 Maulwurf-Muffins [title-description-mismatch] Titel-Schlüsselwörter [maulwurf, muffin] kommen in der Beschreibung nicht vor: "Der Klassiker in Mini: saftiger Schokoteig, süße Banane und eine luftige Sahnehaube – genau wie das Original, nur noch b"
+- #177 Blätterteig-Schinken-Käse-Häppchen für Gäste [title-description-mismatch] Titel-Schlüsselwörter [blätterteig, schink] kommen in der Beschreibung nicht vor: "Goldbraun gebacken, außen knusprig und innen herrlich geschmolzen – ideal als Fingerfood für Gäste."
+- #178 Berliner Schrippen [title-description-mismatch] Titel-Schlüsselwörter [berlin, schripp] kommen in der Beschreibung nicht vor: "Außen goldbraun und knusprig, innen weich und locker – so wie Brötchen vom Bäcker sein sollen."
+- #204 Waffelkuchen ohne Backen [time-wait-not-in-total] Wartezeit im Text (2–3 Stunden) ist länger als die Gesamtzeit (25 Min.).
+- #209 Schnitzelpizza vom Blech [title-description-mismatch] Titel-Schlüsselwörter [schnitzelpizza, blech] kommen in der Beschreibung nicht vor: "Diese besondere Ofenpizza kommt ganz ohne klassischen Teig aus. Zarte Hähnchenschnitzel bilden die Basis und werden mit "
+- #215 Kühlschrankkuchen ohne Backen [time-wait-not-in-total] Wartezeit im Text (10 Minuten, 3 Stunden) ist länger als die Gesamtzeit (35 Min.).
+- #222 Thunfisch-Knoblauch-Spaghetti in Sahnesoße [title-description-mismatch] Titel-Schlüsselwörter [thunfisch, knoblauch, spaghetti, sahnesoß] kommen in der Beschreibung nicht vor: "Ein einfaches, sättigendes Pastagericht mit wenigen Zutaten – perfekt für die schnelle Küche."
+- #223 Orangen-Schmandkuchen [time-wait-not-in-total] Wartezeit im Text (3 Stunden) ist länger als die Gesamtzeit (30 Min.).
+- #226 Spekulatiuskuchen ohne Backen mit Frischkäsecreme [time-wait-not-in-total] Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.).
+- #235 Angel Pie ohne Backen mit Ricotta und Kokos [time-wait-not-in-total] Wartezeit im Text (3–4 Stunden) ist länger als die Gesamtzeit (20 Min.).
+- #244 Eierlikör-Tiramisu mit Mascarpone [time-wait-not-in-total] Wartezeit im Text (4 Stunden) ist länger als die Gesamtzeit (30 Min.).
+- #247 Geflochtenes Briochebrot aus fünf Strängen [time-wait-not-in-total] Wartezeit im Text (5 Minuten, 4 Minuten, 8 Stunden, 3 Tage, 30–60 Minuten) ist länger als die Gesamtzeit (80 Min.).
+- #251 Luftige Schokowolke mit Mascarpone und Nutella [time-wait-not-in-total] Wartezeit im Text (1 bis 2 Stunden) ist länger als die Gesamtzeit (15 Min.).
+- #259 Mohnkuchen mit Vanillecreme und Schokoglasur [time-wait-not-in-total] Wartezeit im Text (30 Minuten, 3 Stunden) ist länger als die Gesamtzeit (75 Min.).
+- #261 Klassischer Fleischsalat wie vom Metzger [title-description-mismatch] Titel-Schlüsselwörter [fleischsalat, metzg] kommen in der Beschreibung nicht vor: "Fleischwurststreifen, knackige Gewürzgurken und ein cremiges Senf-Mayonnaise-Dressing: Der Klassiker ist in 15 Minuten z"
+- #263 Schinken-Käse-Kroketten aus dem Airfryer [time-wait-not-in-total] Wartezeit im Text (3 Stunden, 15–20 Minuten) ist länger als die Gesamtzeit (59 Min.).
+- #268 Bananenschnitten mit Vanillecreme und Schokoglasur [time-wait-not-in-total] Wartezeit im Text (1–2 Stunden) ist länger als die Gesamtzeit (70 Min.).
+- #269 Cremiger Blumenkohl-Schinken-Salat [time-wait-not-in-total] Wartezeit im Text (30–60 Minuten) ist länger als die Gesamtzeit (35 Min.).
+- #273 Luftiges Zitronen-Quarkdessert ohne Backen [time-wait-not-in-total] Wartezeit im Text (30–60 Minuten) ist länger als die Gesamtzeit (45 Min.).
+- #281 Kokos-Schoko-Pralinen mit Joghurt [time-wait-not-in-total] Wartezeit im Text (1–2 Stunden, 20–30 Minuten) ist länger als die Gesamtzeit (25 Min.).
+- #290 Wildschweingulasch in Rotwein und Buttermilch [time-wait-not-in-total] Wartezeit im Text (24 bis 48 Stunden) ist länger als die Gesamtzeit (190 Min.).
+- #293 Käse-Sahne-Schnitten mit Mandarinen und Waffeln [time-wait-not-in-total] Wartezeit im Text (3 Stunden) ist länger als die Gesamtzeit (40 Min.).
+- #305 Klassischer Wurstsalat mit Gewürzgurken und Senfdressing [time-wait-not-in-total] Wartezeit im Text (20 bis 30 Minuten) ist länger als die Gesamtzeit (20 Min.).
+
+## Schwere: medium
+
+- #1 Erdbeer-Raffaello-Tiramisu [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #1 Erdbeer-Raffaello-Tiramisu [story-short] Wissenswertes nur 0 Wörter.
+- #5 Erdbeer-Käsekuchen-Eiscreme-Sandwiches [description-foreign-dish] Beschreibung nennt "cannoli", das weder im Titel noch in Zutaten/Schritten vorkommt.
+- #5 Erdbeer-Käsekuchen-Eiscreme-Sandwiches [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #10 Zitronen-Baiser-Cannoli [story-short] Wissenswertes nur 75 Wörter.
+- #11 Eierlikör-Muffins mit Schokoraspeln [story-short] Wissenswertes nur 80 Wörter.
+- #13 Rindfleisch-Empanadas aus dem Ofen [story-short] Wissenswertes nur 81 Wörter.
+- #14 Kartoffel-Curry-Päckchen aus Mürbeteig [story-short] Wissenswertes nur 73 Wörter.
+- #15 Dinner Rolls aus weichem Hefeteig [story-short] Wissenswertes nur 72 Wörter.
+- #19 Mini-Pizzen für Partys und Kindergeburtstage [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #19 Mini-Pizzen für Partys und Kindergeburtstage [story-short] Wissenswertes nur 80 Wörter.
+- #20 Französische Brioche aus der Kastenform [time-wait-not-in-total] Wartezeiten im Text (50 Minuten, 30 Minuten) ≈ 80 Min., Gesamtzeit 70 Min.
+- #20 Französische Brioche aus der Kastenform [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #21 Bacon-and-Egg-Muffins zum Frühstück [category-suspect] Titel wirkt süß, Kategorie ist Vorspeisen.
+- #22 Himbeer-Split-Kuchen ohne Backen [story-short] Wissenswertes nur 84 Wörter.
+- #23 Quark-Puddingkuchen mit Baiserhaube [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #23 Quark-Puddingkuchen mit Baiserhaube [story-short] Wissenswertes nur 83 Wörter.
+- #24 Baiser-Kissen mit Vanillecreme und Himbeermarmelade [story-short] Wissenswertes nur 77 Wörter.
+- #25 Vanillecreme-Kuchen ohne Backen mit Sahnehaube [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #25 Vanillecreme-Kuchen ohne Backen mit Sahnehaube [story-short] Wissenswertes nur 76 Wörter.
+- #26 Erdbeerwellen mit Pudding-Sahne-Creme [story-short] Wissenswertes nur 67 Wörter.
+- #27 Überbackene Hackfleisch-Tortillas [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #27 Überbackene Hackfleisch-Tortillas [story-short] Wissenswertes nur 90 Wörter.
+- #29 Regenbogen-Cheesecake ohne Backen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #29 Regenbogen-Cheesecake ohne Backen [story-short] Wissenswertes nur 72 Wörter.
+- #32 Kokos-Pfirsich-Biskuitrolle [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #32 Kokos-Pfirsich-Biskuitrolle [story-short] Wissenswertes nur 95 Wörter.
+- #33 Rote Grütze mit Vanillesauce [story-short] Wissenswertes nur 92 Wörter.
+- #35 Klassische Frikadellen aus gemischtem Hack [story-short] Wissenswertes nur 73 Wörter.
+- #36 Hausgemachtes Popcorn aus dem Topf [story-short] Wissenswertes nur 94 Wörter.
+- #37 Zitronenkuchen mit Kondensmilch und Keksboden [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #38 Tortellini-Suppe mit Salsiccia und Tomaten [category-suspect] Titel wirkt süß, Kategorie ist Suppen.
+- #39 Schokoladen-Fudge mit Kondensmilch, dunkel oder weiß [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #41 S'mores-Riegel mit Keksboden [story-short] Wissenswertes nur 67 Wörter.
+- #42 Zitronen-Himbeer-Käsekuchen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #42 Zitronen-Himbeer-Käsekuchen [story-short] Wissenswertes nur 94 Wörter.
+- #43 Lemon Bars mit Mürbeteigboden [story-short] Wissenswertes nur 82 Wörter.
+- #44 Paprika-Zucchini-Hähnchen in Sahnesoße [story-short] Wissenswertes nur 60 Wörter.
+- #45 Vanillekekse mit Marmelade [story-short] Wissenswertes nur 72 Wörter.
+- #46 Pizzaboden aus Hüttenkäse mit nur 3 Zutaten [story-short] Wissenswertes nur 79 Wörter.
+- #47 Joghurtkuchen mit Heidelbeeren und Zuckerguss [story-short] Wissenswertes nur 83 Wörter.
+- #48 Hähnchenstreifen mit Pasta in Sahnesauce [story-short] Wissenswertes nur 81 Wörter.
+- #50 Schneller Quarkkuchen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #50 Schneller Quarkkuchen [story-short] Wissenswertes nur 77 Wörter.
+- #51 Milch-Schnitten selbst gemacht [step-ingredient-missing] Schritte erwähnen "Milch", Zutatenliste nicht.
+- #51 Milch-Schnitten selbst gemacht [story-short] Wissenswertes nur 74 Wörter.
+- #52 Joghurt-Bombe mit Erdbeerspiegel [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #52 Joghurt-Bombe mit Erdbeerspiegel [cooktime-zero] Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten.
+- #52 Joghurt-Bombe mit Erdbeerspiegel [story-short] Wissenswertes nur 78 Wörter.
+- #54 Überbackener Hackfleisch-Nudelauflauf [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #54 Überbackener Hackfleisch-Nudelauflauf [story-short] Wissenswertes nur 74 Wörter.
+- #57 Himbeer-Quark-Kuchen [step-ingredient-missing] Schritte erwähnen "Puderzucker", Zutatenliste nicht.
+- #57 Himbeer-Quark-Kuchen [step-ingredient-missing] Schritte erwähnen "Speisestärke", Zutatenliste nicht.
+- #57 Himbeer-Quark-Kuchen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #57 Himbeer-Quark-Kuchen [story-short] Wissenswertes nur 98 Wörter.
+- #60 Rindersteak-Würfel mit Chimichurri und Kartoffelpüree [story-short] Wissenswertes nur 69 Wörter.
+- #62 Heidelbeer-Cheesecake ohne Backen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #63 Überbackene Schnitzel mit Champignons und Porree [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #65 Mascarpone-Himbeer-Quark-Dessert [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #66 Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #66 Erdbeer-Kühlschrankkuchen ohne Backen mit Keksboden [story-short] Wissenswertes nur 77 Wörter.
+- #67 Aufgeschlagener Kaffee-Schaum (Dalgona-Kaffee) [story-short] Wissenswertes nur 77 Wörter.
+- #68 Lángos mit Knoblauchcreme und Käse [category-suspect] Titel wirkt süß, Kategorie ist Vorspeisen.
+- #68 Lángos mit Knoblauchcreme und Käse [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #69 Erdbeer-Joghurt-Dessert [step-ingredient-missing] Schritte erwähnen "Quark", Zutatenliste nicht.
+- #69 Erdbeer-Joghurt-Dessert [step-ingredient-missing] Schritte erwähnen "Frischkäse", Zutatenliste nicht.
+- #69 Erdbeer-Joghurt-Dessert [story-short] Wissenswertes nur 79 Wörter.
+- #70 Weiche Mini-Pizzen vom Blech mit Tomatensauce und Mozzarella [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #72 Schinken-Käse-Calzones mit Tomatensauce [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #72 Schinken-Käse-Calzones mit Tomatensauce [step-ingredient-missing] Schritte erwähnen "Paprika", Zutatenliste nicht.
+- #73 Quark-Pfannkuchen ohne Mehl [step-ingredient-missing] Schritte erwähnen "Puderzucker", Zutatenliste nicht.
+- #73 Quark-Pfannkuchen ohne Mehl [step-ingredient-missing] Schritte erwähnen "Honig", Zutatenliste nicht.
+- #73 Quark-Pfannkuchen ohne Mehl [story-short] Wissenswertes nur 71 Wörter.
+- #74 Kokos-Kühlschrankkuchen mit Butterkeksen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #74 Kokos-Kühlschrankkuchen mit Butterkeksen [story-short] Wissenswertes nur 81 Wörter.
+- #75 Himbeer-Cheesecake-Donuts aus Hefeteig [story-short] Wissenswertes nur 65 Wörter.
+- #76 Heidelbeer-Pfannkuchen mit griechischem Joghurt [story-short] Wissenswertes nur 80 Wörter.
+- #77 Krempita: Blätterteigschnitten mit Vanillecreme [step-ingredient-missing] Schritte erwähnen "Eier", Zutatenliste nicht.
+- #78 Churros mit Zimt-Zucker [story-short] Wissenswertes nur 63 Wörter.
+- #79 Übernacht-Brötchen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #80 Boeuf Stroganoff mit Rinderfilet und Champignons [story-short] Wissenswertes nur 95 Wörter.
+- #81 Erdbeer-Schmand-Schnitten vom Blech [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #81 Erdbeer-Schmand-Schnitten vom Blech [story-short] Wissenswertes nur 78 Wörter.
+- #82 Schneekuchen mit Vanillecreme [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #82 Schneekuchen mit Vanillecreme [story-short] Wissenswertes nur 69 Wörter.
+- #83 Überbackene Hackfleischbrötchen mit Käse [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #83 Überbackene Hackfleischbrötchen mit Käse [story-short] Wissenswertes nur 77 Wörter.
+- #89 Hackfleisch-Pasteten mit Käse [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #91 Cheeseburger-Bowl mit knusprigen Kartoffeln [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #92 Überbackenes Knoblauchbrot mit Hähnchen und Alfredo-Sauce [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #93 Kokos-Sahne-Kipferl [story-short] Wissenswertes nur 76 Wörter.
+- #95 Nutella-Likör [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #97 Tortellinisalat mit Schinken und Emmentaler [category-suspect] Titel wirkt süß, Kategorie ist Salate.
+- #97 Tortellinisalat mit Schinken und Emmentaler [step-ingredient-missing] Schritte erwähnen "Milch", Zutatenliste nicht.
+- #97 Tortellinisalat mit Schinken und Emmentaler [story-short] Wissenswertes nur 76 Wörter.
+- #98 Erdbeer-Raffaello-Tiramisu mit Kokos [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #98 Erdbeer-Raffaello-Tiramisu mit Kokos [story-short] Wissenswertes nur 95 Wörter.
+- #99 Zucchini-Auflauf mit Schinken und Mozzarella [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #99 Zucchini-Auflauf mit Schinken und Mozzarella [story-short] Wissenswertes nur 74 Wörter.
+- #104 Zitronen-Joghurt-Torte ohne Backen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #104 Zitronen-Joghurt-Torte ohne Backen [story-short] Wissenswertes nur 72 Wörter.
+- #105 Hähnchen-Burger aus dem Ofen [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #105 Hähnchen-Burger aus dem Ofen [story-short] Wissenswertes nur 76 Wörter.
+- #106 Zitronen-Porridge mit Cheesecake-Geschmack [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #106 Zitronen-Porridge mit Cheesecake-Geschmack [story-short] Wissenswertes nur 73 Wörter.
+- #108 Schokoladiger Saftkuchen mit knusprigem Schoko-Topping [story-short] Wissenswertes nur 69 Wörter.
+- #109 Maulwurfkuchen vom Blech [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #110 Kreppizza aus dem Ofen [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #110 Kreppizza aus dem Ofen [story-short] Wissenswertes nur 81 Wörter.
+- #111 Beef-Tacos mit Pico de Gallo und Taco-Soße [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #111 Beef-Tacos mit Pico de Gallo und Taco-Soße [story-short] Wissenswertes nur 75 Wörter.
+- #112 Zitronen-Plätzchen mit weißer Schokolade [story-short] Wissenswertes nur 92 Wörter.
+- #113 Ballon-Pfannkuchen (Pişi) aus Hefeteig [category-suspect] Titel wirkt süß, Kategorie ist Vorspeisen.
+- #113 Ballon-Pfannkuchen (Pişi) aus Hefeteig [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #113 Ballon-Pfannkuchen (Pişi) aus Hefeteig [story-short] Wissenswertes nur 82 Wörter.
+- #114 Himbeer-Mosaikkuchen mit Schokoladen-Ganache [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #115 San Sebastián Cheesecake [description-foreign-dish] Beschreibung nennt "käsekuchen", das weder im Titel noch in Zutaten/Schritten vorkommt.
+- #115 San Sebastián Cheesecake [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #118 Überbackene Schweinemedaillons auf Toast mit Champignon-Rahm [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #119 Protein-Pfannkuchen mit Quark [step-ingredient-missing] Schritte erwähnen "Öl", Zutatenliste nicht.
+- #120 Thunfisch-Spaghetti mit Knoblauch und Sahne [story-short] Wissenswertes nur 74 Wörter.
+- #121 Geröstete Paprika in Knoblauchmarinade [story-short] Wissenswertes nur 82 Wörter.
+- #122 Blätterteig-Röllchen mit Käse und Speck [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #122 Blätterteig-Röllchen mit Käse und Speck [story-short] Wissenswertes nur 73 Wörter.
+- #124 Weiße Schokoladen-Pralinen mit Mandeln [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #125 Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping [description-foreign-dish] Beschreibung nennt "cheesecake", das weder im Titel noch in Zutaten/Schritten vorkommt.
+- #125 Zimtschnecken-Käsekuchen mit knusprigem Zimt-Topping [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #127 Zimt-Käsekuchen mit Keksboden [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #128 Quark-Haferflocken-Taler [story-short] Wissenswertes nur 76 Wörter.
+- #130 Apfelkuchen vom Blech mit Zimt und Zuckerguss [story-short] Wissenswertes nur 95 Wörter.
+- #133 Mexikanischer Käse-Dip [story-short] Wissenswertes nur 72 Wörter.
+- #134 Beeren-Cobbler mit knuspriger Kruste [story-short] Wissenswertes nur 70 Wörter.
+- #135 Cracker-Salat mit Ei und Tomaten [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #136 Weiße Schokoladen-Karamell-Fudge [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #136 Weiße Schokoladen-Karamell-Fudge [story-short] Wissenswertes nur 33 Wörter.
+- #138 Bauernsuppe mit Bratwurst und Kartoffeln [step-ingredient-missing] Schritte erwähnen "Öl", Zutatenliste nicht.
+- #140 Eier in Senfsauce [story-short] Wissenswertes nur 99 Wörter.
+- #141 Erdbeer-Tiramisu [story-short] Wissenswertes nur 70 Wörter.
+- #142 Gebackene Bananen im Teigmantel [story-short] Wissenswertes nur 71 Wörter.
+- #143 Flammkuchen-Schnecken mit Schinken und Schmand [story-short] Wissenswertes nur 66 Wörter.
+- #144 Friss-dich-dumm-Suppe mit Hackfleisch – Rezept aus einem Topf [category-suspect] Titel wirkt süß, Kategorie ist Suppen.
+- #145 Pflaumenkuchen mit Rührteig [step-ingredient-missing] Schritte erwähnen "Sahne", Zutatenliste nicht.
+- #145 Pflaumenkuchen mit Rührteig [story-short] Wissenswertes nur 72 Wörter.
+- #146 Obstsalat mit Joghurt [story-short] Wissenswertes nur 80 Wörter.
+- #147 Kleine Kuchen im Waffelbecher [step-ingredient-missing] Schritte erwähnen "Schokolade", Zutatenliste nicht.
+- #147 Kleine Kuchen im Waffelbecher [story-short] Wissenswertes nur 66 Wörter.
+- #148 Zucchini-Bällchen aus dem Ofen [story-short] Wissenswertes nur 70 Wörter.
+- #149 Gebratene Nudeln mit Hähnchen nach Asia-Art [story-short] Wissenswertes nur 78 Wörter.
+- #150 7-Tassen-Salat: geschichteter Partysalat [cooktime-zero] Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten.
+- #150 7-Tassen-Salat: geschichteter Partysalat [story-short] Wissenswertes nur 80 Wörter.
+- #151 Pizzasuppe mit Hackfleisch und Gemüse [category-suspect] Titel wirkt süß, Kategorie ist Suppen.
+- #151 Pizzasuppe mit Hackfleisch und Gemüse [story-short] Wissenswertes nur 74 Wörter.
+- #152 Faules Knoblauchbrot ohne Kneten [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #153 Paprika-Gouda-Salat mit Fleischwurst [category-suspect] Titel wirkt süß, Kategorie ist Salate.
+- #154 Pizza-Bällchen mit Quark-Öl-Teig, Schinken und Käse [story-short] Wissenswertes nur 77 Wörter.
+- #155 Quark-Pfannkuchen mit Puddingpulver ohne Mehl [step-ingredient-missing] Schritte erwähnen "Puderzucker", Zutatenliste nicht.
+- #157 Räuberbraten mit Senf-Ketchup-Kruste und Rahmsoße [story-short] Wissenswertes nur 78 Wörter.
+- #158 Blaubeerkuchen vom Blech mit Sahnehaube [story-short] Wissenswertes nur 80 Wörter.
+- #159 Schinken-Nudeln mit Schmand [story-short] Wissenswertes nur 96 Wörter.
+- #160 Hackfleisch-Röllchen aus dem Ofen [story-short] Wissenswertes nur 33 Wörter.
+- #161 Kokos-Schoko-Kuchen [story-short] Wissenswertes nur 71 Wörter.
+- #162 Ofenlachs mit Gemüse und Honig-Senf-Dressing [story-short] Wissenswertes nur 92 Wörter.
+- #163 Bratkartoffeln mit Leberkäse und Spiegelei aus der Pfanne [story-short] Wissenswertes nur 85 Wörter.
+- #165 Zitronen-Joghurt-Torte mit Zitronenspiegel [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #166 Hackfleisch-Gemüse-Pfanne [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #166 Hackfleisch-Gemüse-Pfanne [story-short] Wissenswertes nur 77 Wörter.
+- #167 Hackfleisch-Schnecken vom Blech mit Pizzateig [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #167 Hackfleisch-Schnecken vom Blech mit Pizzateig [story-short] Wissenswertes nur 34 Wörter.
+- #171 Trilece: Milchkuchen mit Karamellschicht [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #176 Kartoffelknödel aus gekochten Kartoffeln [story-short] Wissenswertes nur 96 Wörter.
+- #177 Blätterteig-Schinken-Käse-Häppchen für Gäste [story-short] Wissenswertes nur 75 Wörter.
+- #178 Berliner Schrippen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #179 Kartoffel-Hackfleisch-Auflauf mit Käsekruste [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #179 Kartoffel-Hackfleisch-Auflauf mit Käsekruste [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #179 Kartoffel-Hackfleisch-Auflauf mit Käsekruste [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #179 Kartoffel-Hackfleisch-Auflauf mit Käsekruste [story-short] Wissenswertes nur 76 Wörter.
+- #180 Selterskuchen vom Blech [story-short] Wissenswertes nur 83 Wörter.
+- #181 Mini-Fruchttörtchen mit Vanillecreme [story-short] Wissenswertes nur 70 Wörter.
+- #182 Thunfisch-Blätterteigtaschen mit Käse [story-short] Wissenswertes nur 69 Wörter.
+- #183 Schneller Schokokuchen mit Sahne [story-short] Wissenswertes nur 85 Wörter.
+- #184 Pistazien-Schokoladen-Torte [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #184 Pistazien-Schokoladen-Torte [story-short] Wissenswertes nur 80 Wörter.
+- #185 Mafia-Topf mit Hackfleisch [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #187 Tortellini mit Hähnchen, Paprika und Schmand [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #189 Indianer mit Schlag [step-ingredient-missing] Schritte erwähnen "Milch", Zutatenliste nicht.
+- #194 Möhrenkuchen mit Frischkäse-Frosting [story-short] Wissenswertes nur 96 Wörter.
+- #195 Hackfleisch-Käse-Suppe mit Tomaten [category-suspect] Titel wirkt süß, Kategorie ist Suppen.
+- #195 Hackfleisch-Käse-Suppe mit Tomaten [story-short] Wissenswertes nur 65 Wörter.
+- #196 Ofenpfannkuchen mit Gemüse und Feta [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #196 Ofenpfannkuchen mit Gemüse und Feta [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #196 Ofenpfannkuchen mit Gemüse und Feta [story-short] Wissenswertes nur 85 Wörter.
+- #198 Ofenspargel mit Hähnchenschnitzel und Schwarzwälder Sahnesoße [story-short] Wissenswertes nur 76 Wörter.
+- #199 Hexensuppe mit Hackfleisch [category-suspect] Titel wirkt süß, Kategorie ist Suppen.
+- #199 Hexensuppe mit Hackfleisch [story-short] Wissenswertes nur 74 Wörter.
+- #201 Käse-Lauch-Suppe mit Hackfleisch [category-suspect] Titel wirkt süß, Kategorie ist Suppen.
+- #201 Käse-Lauch-Suppe mit Hackfleisch [story-short] Wissenswertes nur 73 Wörter.
+- #202 Chinakohl-Salat über Nacht [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #202 Chinakohl-Salat über Nacht [story-short] Wissenswertes nur 87 Wörter.
+- #204 Waffelkuchen ohne Backen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #204 Waffelkuchen ohne Backen [story-short] Wissenswertes nur 88 Wörter.
+- #206 Brokkoli-Kartoffel-Auflauf [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #206 Brokkoli-Kartoffel-Auflauf [story-short] Wissenswertes nur 79 Wörter.
+- #207 Quark-Öl-Teig-Hasen [story-short] Wissenswertes nur 69 Wörter.
+- #209 Schnitzelpizza vom Blech [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #209 Schnitzelpizza vom Blech [story-short] Wissenswertes nur 68 Wörter.
+- #210 Brokkoli-Parmesan-Taler [story-short] Wissenswertes nur 71 Wörter.
+- #213 Hüttenkäse-Taler mit Haferflocken [story-short] Wissenswertes nur 76 Wörter.
+- #214 Polnische Pilzsuppe [story-short] Wissenswertes nur 71 Wörter.
+- #215 Kühlschrankkuchen ohne Backen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #215 Kühlschrankkuchen ohne Backen [story-short] Wissenswertes nur 77 Wörter.
+- #216 Hühner-Mais-Eintopf aus dem Schmortopf [story-short] Wissenswertes nur 77 Wörter.
+- #219 Apfel-Haferflocken-Kuchen ohne Zucker [step-ingredient-missing] Schritte erwähnen "Öl", Zutatenliste nicht.
+- #220 Kohlsuppe mit Gemüse [story-short] Wissenswertes nur 77 Wörter.
+- #221 Rosenkohl-Auflauf mit Hackfleisch [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #221 Rosenkohl-Auflauf mit Hackfleisch [story-short] Wissenswertes nur 77 Wörter.
+- #223 Orangen-Schmandkuchen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #223 Orangen-Schmandkuchen [cooktime-zero] Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten.
+- #223 Orangen-Schmandkuchen [story-short] Wissenswertes nur 62 Wörter.
+- #224 Makkaroni mit Jagdwurst nach DDR-Art [story-short] Wissenswertes nur 77 Wörter.
+- #225 Gebratene Leber mit Äpfeln und Zwiebeln – zart aus der Pfanne [story-short] Wissenswertes nur 61 Wörter.
+- #226 Spekulatiuskuchen ohne Backen mit Frischkäsecreme [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #227 Soljanka mit Gulasch und Würstchen – deftiger Eintopf [story-short] Wissenswertes nur 73 Wörter.
+- #229 Kiesgrubenkuchen mit Mandarinen und Schokoladenguss [step-ingredient-missing] Schritte erwähnen "Schokolade", Zutatenliste nicht.
+- #230 Bananentorte mit Puddingcreme auf Mürbeteig [story-short] Wissenswertes nur 61 Wörter.
+- #231 Fladenbrot mit Sesam und Mehlglasur [story-short] Wissenswertes nur 71 Wörter.
+- #232 Knoblauchcreme ohne Ei [category-suspect] Titel wirkt süß, Kategorie ist Vorspeisen.
+- #233 Schokokeks-Kuchen ohne Backen mit selbstgemachter Vanillecreme [story-short] Wissenswertes nur 70 Wörter.
+- #234 Mini-Pizzen in Herzform ohne Hefe [description-foreign-dish] Beschreibung nennt "pizza", das weder im Titel noch in Zutaten/Schritten vorkommt.
+- #234 Mini-Pizzen in Herzform ohne Hefe [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #234 Mini-Pizzen in Herzform ohne Hefe [story-short] Wissenswertes nur 81 Wörter.
+- #236 Apfelkuchen ohne Butter – saftig mit Sahne und Schokotropfen [story-short] Wissenswertes nur 69 Wörter.
+- #238 Chili con Carne mit Rinderhack, Bohnen und Mais [story-short] Wissenswertes nur 76 Wörter.
+- #239 Schokotorte mit Mascarpone-Creme und Ganache [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #239 Schokotorte mit Mascarpone-Creme und Ganache [story-short] Wissenswertes nur 78 Wörter.
+- #240 Bauernbrot mit Roggen- und Weizenmehl und Brotgewürz [time-wait-not-in-total] Wartezeiten im Text (60 Minuten, 25 Minuten) ≈ 85 Min., Gesamtzeit 75 Min.
+- #240 Bauernbrot mit Roggen- und Weizenmehl und Brotgewürz [story-short] Wissenswertes nur 74 Wörter.
+- #241 Flädlesuppe mit Pfannkuchenstreifen und Gemüse [category-suspect] Titel wirkt süß, Kategorie ist Suppen.
+- #242 Berliner Pfannkuchen mit Erdbeermarmelade [story-short] Wissenswertes nur 85 Wörter.
+- #244 Eierlikör-Tiramisu mit Mascarpone [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #244 Eierlikör-Tiramisu mit Mascarpone [story-short] Wissenswertes nur 77 Wörter.
+- #245 Bratkartoffeln mit Würstchen und Spiegelei [story-short] Wissenswertes nur 62 Wörter.
+- #247 Geflochtenes Briochebrot aus fünf Strängen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #247 Geflochtenes Briochebrot aus fünf Strängen [story-short] Wissenswertes nur 89 Wörter.
+- #248 Kartoffelsuppe mit Lauch, Speck und Würstchen [story-short] Wissenswertes nur 61 Wörter.
+- #249 Hackfleisch-Pizzarolle aus dem Ofen [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #250 Knuspriger Blumenkohl aus dem Ofen mit Käsepanade [story-short] Wissenswertes nur 75 Wörter.
+- #252 Saftiger Nusskuchen mit Haselnussglasur [story-short] Wissenswertes nur 70 Wörter.
+- #253 Kartoffel-Mozzarella-Sticks aus dem Ofen [story-short] Wissenswertes nur 62 Wörter.
+- #254 Hausgemachter Big Burger mit Cheddar und Burger-Sauce [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #254 Hausgemachter Big Burger mit Cheddar und Burger-Sauce [story-short] Wissenswertes nur 76 Wörter.
+- #255 Mandarinen-Biskuitrolle mit Quark-Sahne-Creme [story-short] Wissenswertes nur 79 Wörter.
+- #256 Streuselbrötchen mit Vanillepudding-Füllung [time-wait-not-in-total] Wartezeiten im Text (60 Minuten, 15 Minuten, 18–22 Minuten) ≈ 97 Min., Gesamtzeit 60 Min.
+- #256 Streuselbrötchen mit Vanillepudding-Füllung [story-short] Wissenswertes nur 85 Wörter.
+- #258 Saftiges Schaschlik wie vom Imbiss [time-wait-not-in-total] Wartezeiten im Text (1–2 Stunden, 20–30 Minuten) ≈ 150 Min., Gesamtzeit 135 Min.
+- #258 Saftiges Schaschlik wie vom Imbiss [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #258 Saftiges Schaschlik wie vom Imbiss [story-short] Wissenswertes nur 91 Wörter.
+- #259 Mohnkuchen mit Vanillecreme und Schokoglasur [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #259 Mohnkuchen mit Vanillecreme und Schokoglasur [story-short] Wissenswertes nur 84 Wörter.
+- #260 Hausgemachter Leberkäse aus dem Backofen [story-short] Wissenswertes nur 92 Wörter.
+- #261 Klassischer Fleischsalat wie vom Metzger [category-suspect] Titel wirkt süß, Kategorie ist Salate.
+- #263 Schinken-Käse-Kroketten aus dem Airfryer [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #263 Schinken-Käse-Kroketten aus dem Airfryer [story-short] Wissenswertes nur 70 Wörter.
+- #264 Klassischer Bohnensalat mit Zwiebeln und Essig-Öl-Dressing [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #265 Baguette selber backen ohne Knetmaschine [step-ingredient-missing] Schritte erwähnen "Butter", Zutatenliste nicht.
+- #265 Baguette selber backen ohne Knetmaschine [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #265 Baguette selber backen ohne Knetmaschine [time-wait-not-in-total] Wartezeiten im Text (60 Minuten, 30 Minuten) ≈ 90 Min., Gesamtzeit 60 Min.
+- #265 Baguette selber backen ohne Knetmaschine [story-short] Wissenswertes nur 71 Wörter.
+- #266 Knoblauch-Kräuter-Käsebrot ohne Hefe [step-ingredient-missing] Schritte erwähnen "Frischkäse", Zutatenliste nicht.
+- #267 Herzhafter Rouladentopf mit Zwiebeln und Speck [story-short] Wissenswertes nur 65 Wörter.
+- #268 Bananenschnitten mit Vanillecreme und Schokoglasur [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #268 Bananenschnitten mit Vanillecreme und Schokoglasur [story-short] Wissenswertes nur 73 Wörter.
+- #269 Cremiger Blumenkohl-Schinken-Salat [story-short] Wissenswertes nur 71 Wörter.
+- #270 Quark-Mohnkuchen vom Blech mit Zitronenguss [story-short] Wissenswertes nur 66 Wörter.
+- #272 Französischer Zwiebelhackbraten mit Käse überbacken [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #275 Saftiger Mandarinen-Quarkkuchen ohne Boden [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #275 Saftiger Mandarinen-Quarkkuchen ohne Boden [story-short] Wissenswertes nur 73 Wörter.
+- #276 Schnelle Sandwich-Lasagne mit Schinken und Mozzarella [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #279 Apfel-Pudding-Schnitten mit Blätterteig [story-short] Wissenswertes nur 78 Wörter.
+- #280 Hähnchenpfanne in cremiger Honig-Senf-Soße [story-short] Wissenswertes nur 76 Wörter.
+- #282 Käse-Lauch-Pasta mit Hackfleisch [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #282 Käse-Lauch-Pasta mit Hackfleisch [story-short] Wissenswertes nur 70 Wörter.
+- #283 Donauwellen-Muffins mit Vanillecreme [story-short] Wissenswertes nur 73 Wörter.
+- #284 Eggs Benedict mit Sauce Hollandaise [story-short] Wissenswertes nur 69 Wörter.
+- #285 Apfelringe im Quarkteig aus der Pfanne [story-short] Wissenswertes nur 69 Wörter.
+- #286 Schoko-Crêpe-Torte mit Pfirsichen und Kirschen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #286 Schoko-Crêpe-Torte mit Pfirsichen und Kirschen [story-short] Wissenswertes nur 98 Wörter.
+- #287 Honig-Knoblauch-Rippchen aus dem Ofen [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #287 Honig-Knoblauch-Rippchen aus dem Ofen [story-short] Wissenswertes nur 91 Wörter.
+- #288 Toast-Mozzarella-Auflauf mit Tomaten und Schinken [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #289 Tiramisu-Pralinen mit Mascarpone und Espresso [step-ingredient-missing] Schritte erwähnen "Schokolade", Zutatenliste nicht.
+- #293 Käse-Sahne-Schnitten mit Mandarinen und Waffeln [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #293 Käse-Sahne-Schnitten mit Mandarinen und Waffeln [cooktime-zero] Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten.
+- #296 Türkische Fake Mantı mit Hackfleisch und Knoblauchjoghurt [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #297 Iss-mich-doof-Kuchen mit Grießboden, Vanillecreme und Schokolade [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #297 Iss-mich-doof-Kuchen mit Grießboden, Vanillecreme und Schokolade [cooktime-zero] Garzeit 0, aber Schritte enthalten Backen/Kochen/Braten.
+- #299 Hackrouladen Schwarzwälder Art in cremiger Jägersoße [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #305 Klassischer Wurstsalat mit Gewürzgurken und Senfdressing [step-ingredient-missing] Schritte erwähnen "Käse", Zutatenliste nicht.
+- #308 Chinesisches Rindfleisch mit Zwiebeln und Sojasoße wie im Restaurant [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+- #309 Saftiger Apfel-Zimt-Nuss-Kuchen nach Omas Rezept [time-overnight] Text erwähnt 'über Nacht'; Gesamtzeit enthält das nicht.
+- #310 Deftiger Bauerntopf mit Hackfleisch, Kartoffeln und Paprika [category-suspect] Titel wirkt süß, Kategorie ist Hauptgerichte.
+
+## Schwere: low (nur Zählung je Typ, Details in audit-report.json)
