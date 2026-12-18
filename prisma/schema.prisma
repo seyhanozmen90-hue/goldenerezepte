@@ -64,6 +64,8 @@ model ReaderPhoto {
   url       String
   status    String   @default("pending")
   ipHash    String?
+  // Version des Bestätigungstextes, den die Person beim Upload gesehen hat. Der Zeitpunkt der Einwilligung ist createdAt.
+  consentVersion String?
   createdAt DateTime @default(now())
 
   @@index([recipeId, status])

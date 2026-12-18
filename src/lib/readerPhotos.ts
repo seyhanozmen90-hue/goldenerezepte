@@ -5,6 +5,9 @@ import { prisma } from "@/lib/prisma";
 // Wartende (nicht freigegebene) Fotos werden höchstens so lange gespeichert.
 export const PENDING_MAX_DAYS = 90;
 
+// Der IP-Hash wird nur für die Upload-Begrenzung (3 pro Stunde) gebraucht und danach entfernt.
+export const IP_HASH_MAX_HOURS = 24;
+
 /**
  * Entfernt alle Metadaten (EXIF, GPS, XMP, IPTC) aus einem Foto. Die Drehung wird vorher in die
  * Pixel übernommen, damit das Bild gleich aussieht. Das Farbprofil bleibt erhalten.
@@ -18,8 +21,15 @@ export async function stripMetadata(buf: Buffer, type: string): Promise<Buffer> 
   return img.toBuffer();
 }
 
-/** Löscht wartende Fotos, die älter als PENDING_MAX_DAYS sind (Datenbank und Bilddatei). */
+/**
+ * Räumt auf: entfernt IP-Hashes, die älter als IP_HASH_MAX_HOURS sind, und löscht wartende Fotos,
+ * die älter als PENDING_MAX_DAYS sind (Datenbank und Bilddatei). Gibt die Zahl gelöschter Fotos zurück.
+ */
 export async function purgeExpiredPending(): Promise<number> {
+  await prisma.readerPhoto.updateMany({
+    where: { ipHash: { not: null }, createdAt: { lt: new Date(Date.now() - IP_HASH_MAX_HOURS * 3600_000) } },
+    data: { ipHash: null },
+  });
   const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!);
   const cutoff = new Date(Date.now() - PENDING_MAX_DAYS * 86400_000);
   const old = await prisma.readerPhoto.findMany({ where: { status: "pending", createdAt: { lt: cutoff } }, select: { id: true, path: true } });

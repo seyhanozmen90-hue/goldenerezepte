@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { PHOTO_CONSENT_VERSION } from "@/lib/readerPhotoConsent";
 
 export default function PhotoInvite({ recipeId }: { recipeId: number }) {
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
@@ -39,6 +40,7 @@ export default function PhotoInvite({ recipeId }: { recipeId: number }) {
       <p>Teile dein Foto mit uns und schreib gern ein paar Worte dazu. Wir zeigen es nach kurzer Prüfung hier unter dem Rezept.</p>
       <form onSubmit={onSubmit} className="photo-form">
         <input type="hidden" name="recipeId" value={recipeId} />
+        <input type="hidden" name="consentVersion" value={PHOTO_CONSENT_VERSION} />
         <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="photo-hp" />
         <label>
           Dein Foto (JPG, PNG oder WebP, max. 5 MB)

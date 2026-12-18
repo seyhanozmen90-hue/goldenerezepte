@@ -48,10 +48,19 @@ export default function Kontakt() {
 
           <h2>Dein Foto auf GoldeneRezepte</h2>
           <p>
-            Du hast eines der Rezepte nachgekocht? Schick mir dein Foto per E-Mail oder als
-            Kommentar auf Facebook. Mit deiner Erlaubnis zeige ich es bei dem passenden Rezept.
-            Bitte nur Fotos senden, die du selbst gemacht hast. Wenn du später möchtest, dass
-            ein Foto wieder entfernt wird, schreib mir einfach kurz.
+            Du hast eines der Rezepte nachgekocht? Am einfachsten geht es über das kleine Formular direkt
+            unter dem jeweiligen Rezept: Foto auswählen, auf Wunsch Namen und ein paar Worte dazuschreiben,
+            Haken setzen und absenden. Ich prüfe jedes Foto, bevor es erscheint, und veröffentliche es nur,
+            wenn du eingewilligt hast. Beim Hochladen über das Formular werden Standort- und andere
+            Metadaten aus dem Foto entfernt. Bitte nur Fotos senden, die du selbst gemacht hast, und keine,
+            auf denen andere Personen erkennbar sind.
+          </p>
+          <p>
+            Wenn du das Formular nicht nutzen möchtest, kannst du mir dein Foto auch per E-Mail oder als
+            Nachricht auf Facebook schicken. Schreib dann bitte dazu, dass ich es veröffentlichen darf und ob
+            dein Name erscheinen soll. Was mit deinen Daten geschieht, steht in der{" "}
+            <Link href="/datenschutz#leserfotos" style={{ color: "var(--gold)" }}>Datenschutzerklärung</Link>.
+            Wenn du später möchtest, dass ein Foto wieder entfernt wird, schreib mir einfach kurz.
           </p>
 
           <h2>Anschrift</h2>

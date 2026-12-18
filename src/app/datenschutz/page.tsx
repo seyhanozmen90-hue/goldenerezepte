@@ -27,15 +27,21 @@ export default function Datenschutz() {
             E-Mail: goldene.rezepte@gmail.com
           </p>
 
-          <h2>2. Hosting</h2>
+          <h2>2. Hosting und Datenspeicherung</h2>
           <p>
             Diese Website wird bei der Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA,
             gehostet. Beim Aufruf der Website verarbeitet Vercel technisch notwendige Daten wie deine
-            IP-Adresse, um die Seiten auszuliefern. Die Rezeptbilder und Rezeptdaten werden bei der
-            Supabase Inc. (USA) gespeichert und über Vercel ausgeliefert. Rechtsgrundlage ist unser
-            berechtigtes Interesse an einem sicheren und zuverlässigen Betrieb der Website (Art. 6
-            Abs. 1 lit. f DSGVO). Für Übermittlungen in die USA stützen sich die Anbieter auf das
-            EU-US Data Privacy Framework bzw. EU-Standardvertragsklauseln.
+            IP-Adresse, um die Seiten auszuliefern. Die Rezeptdaten und Bilder werden in einer Datenbank
+            bei Supabase gespeichert; der Projektstandort liegt in Frankfurt am Main (EU). Ausgeliefert
+            werden sie über Vercel. Rechtsgrundlage ist mein berechtigtes Interesse an einem sicheren und
+            zuverlässigen Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO).
+          </p>
+          <p>
+            Mit beiden Anbietern bestehen Auftragsverarbeitungsverträge (Data Processing Addendum), die
+            EU-Standardvertragsklauseln enthalten; Vercel ist außerdem unter dem EU-US Data Privacy
+            Framework zertifiziert. Beide Anbieter setzen Unternehmen außerhalb der EU ein (zum Beispiel
+            in den USA). Es kann daher nicht ausgeschlossen werden, dass für Support- und Betriebszwecke
+            aus Drittländern auf Daten zugegriffen wird.
           </p>
 
           <h2>3. Server-Log-Dateien</h2>
@@ -52,7 +58,9 @@ export default function Datenschutz() {
           </ul>
           <p>
             Diese Daten werden nicht mit anderen Datenquellen zusammengeführt und nur für den Betrieb
-            und die Sicherheit der Website verwendet (Art. 6 Abs. 1 lit. f DSGVO).
+            und die Sicherheit der Website verwendet (Art. 6 Abs. 1 lit. f DSGVO). Vercel löscht diese
+            Protokolldaten nach kurzer Zeit automatisch; nach den Angaben von Vercel je nach Tarif nach
+            einem Tag bis höchstens 30 Tagen.
           </p>
 
           <h2>4. Einwilligung in Cookies</h2>
@@ -65,6 +73,20 @@ export default function Datenschutz() {
             personalisierte Werbung.
           </p>
           <p>
+            Das Speichern von und der Zugriff auf Informationen in deinem Endgerät (zum Beispiel Cookies)
+            erfolgt nur mit deiner Einwilligung (§ 25 Abs. 1 TDDDG), es sei denn, er ist technisch
+            erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Die Einwilligungsabfrage selbst stammt von Google; deine
+            Auswahl wird in Cookies in deinem Browser gespeichert (zum Beispiel FCCDCF und FCNEC), damit sie
+            bei späteren Besuchen berücksichtigt wird.
+          </p>
+          <p>
+            Bitte beachte: Auch bevor du eine Auswahl getroffen hast, lädt dein Browser die Skripte von
+            Google (Einwilligungsabfrage, Google Analytics, Google AdSense) von Servern von Google. Dabei wird
+            technisch bedingt deine IP-Adresse an Google übertragen. Ohne deine Einwilligung setzen Google
+            Analytics und Google AdSense keine Analyse- oder Werbe-Cookies; nach Angaben von Google können sie
+            jedoch einfache Messsignale ohne Cookies übermitteln.
+          </p>
+          <p>
             Du kannst deine Auswahl jederzeit ändern oder widerrufen – über den Link
             „Cookie-Einstellungen“ unten auf jeder Seite oder indem du die Cookies dieser Website
             in deinem Browser löschst; beim nächsten Besuch wird die Abfrage dann erneut angezeigt.
@@ -75,7 +97,9 @@ export default function Datenschutz() {
             Diese Website verwendet Google Analytics 4, einen Webanalysedienst der Google Ireland Limited,
             Gordon House, Barrow Street, Dublin 4, Irland. Google Analytics verwendet Cookies und ähnliche
             Technologien, um die Nutzung der Website auszuwerten. Die erzeugten Informationen können an
-            Server von Google in den USA übertragen werden.
+            Server von Google in den USA übertragen werden; Google stützt sich dafür auf das EU-US Data
+            Privacy Framework bzw. EU-Standardvertragsklauseln. Die Daten auf Ereignisebene werden in Google
+            Analytics höchstens 14 Monate aufbewahrt.
           </p>
           <p>
             Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit
@@ -92,6 +116,20 @@ export default function Datenschutz() {
             Barrow Street, Dublin 4, Irland. Google AdSense verwendet Cookies und ähnliche Technologien, um
             Anzeigen einzublenden – mit deiner Einwilligung auch personalisiert auf Grundlage deiner
             früheren Besuche auf dieser und anderen Websites.
+          </p>
+          <p>
+            Google und seine Werbepartner können dabei Cookies, Geräte- und Werbekennungen, deine
+            IP-Adresse sowie sogenannte Web Beacons (Zählpixel) und ähnliche Technologien verwenden, um
+            Anzeigen auszuliefern, ihre Wirkung zu messen, Missbrauch zu verhindern und – mit deiner
+            Einwilligung – Anzeigen zu personalisieren. Anzeigen können dabei auch von Drittanbietern
+            ausgespielt werden, die über Google Werbung schalten; diese können ebenfalls Cookies und
+            vergleichbare Kennungen verwenden. Ohne deine Einwilligung werden im Europäischen
+            Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz keine personalisierten Anzeigen
+            ausgespielt. Wie Google Daten verwendet, wenn du Websites oder Apps von Partnern nutzt, erklärt
+            Google unter{" "}
+            <a href="https://policies.google.com/technologies/partner-sites?hl=de" target="_blank" rel="noopener noreferrer" style={linkStyle}>
+              policies.google.com/technologies/partner-sites
+            </a>.
           </p>
           <p>
             Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Personalisierte Werbung
@@ -112,20 +150,12 @@ export default function Datenschutz() {
             du den Link anklickst und Facebook besuchst.
           </p>
 
-          <h2>8. Affiliate-Links (Awin)</h2>
+          <h2 id="awin">8. Affiliate-Links (Awin)</h2>
           <p>
-            Einige Rezepte enthalten als „Anzeige“ gekennzeichnete Affiliate-Links zu Online-Shops. Diese
-            Links laufen über das Partnernetzwerk Awin AG, Eichhornstraße 3, 10785 Berlin. Auf dieser
-            Website selbst werden dafür keine Cookies gesetzt und keine Daten erhoben. Erst wenn du einen
-            solchen Link anklickst, setzt Awin bzw. der jeweilige Shop ein Tracking-Cookie, um einen
-            späteren Kauf meiner Website zuordnen zu können; dabei werden u. a. Zeitpunkt des Klicks, eine
-            Klick-ID und die verweisende Seite verarbeitet. Kaufst du darüber ein, erhalte ich eine kleine
-            Provision – für dich ändert sich der Preis nicht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f
-            DSGVO bzw., soweit Cookies gesetzt werden, deine Einwilligung gegenüber Awin bzw. dem Shop.
-            Weitere Informationen findest du in der Datenschutzerklärung von Awin auf{" "}
-            <a href="https://www.awin.com/de" target="_blank" rel="noopener noreferrer" style={linkStyle}>
-              www.awin.com
-            </a>.
+            Zurzeit enthält diese Website keine Affiliate-Links. Sollte ich künftig wieder gekennzeichnete
+            Empfehlungslinks (zum Beispiel über das Partnernetzwerk Awin AG, Eichhornstraße 3, 10785 Berlin)
+            einbinden, informiere ich hier vorher darüber, welche Daten dabei verarbeitet werden und auf
+            welcher Grundlage.
           </p>
 
           <h2 id="leserfotos">9. Leserfotos, Name und Kommentar</h2>
@@ -137,11 +167,17 @@ export default function Datenschutz() {
             <li>das hochgeladene Foto (JPG, PNG oder WebP, höchstens 5 MB),</li>
             <li>optional einen Namen oder Spitznamen (höchstens 40 Zeichen) und einen Kommentar (höchstens 500 Zeichen),</li>
             <li>das Rezept, zu dem das Foto gehört, sowie Datum und Uhrzeit des Uploads,</li>
-            <li>deine Bestätigung im Formular, dass du das Foto selbst gemacht hast und mit der Veröffentlichung einverstanden bist,</li>
             <li>
-              einen gekürzten Hashwert deiner IP-Adresse. Deine IP-Adresse selbst wird dafür nicht gespeichert,
-              und der Hashwert lässt sich nicht in die IP-Adresse zurückrechnen. Er dient dazu, Missbrauch und
-              Spam zu begrenzen (zum Beispiel höchstens drei Uploads pro Stunde).
+              deine Bestätigung im Formular, dass du das Foto selbst gemacht hast und mit der Veröffentlichung
+              einverstanden bist, zusammen mit der Version des Bestätigungstextes. Der Zeitpunkt des Uploads
+              gilt als Zeitpunkt der Einwilligung; beides dient als Nachweis (Art. 7 Abs. 1 DSGVO),
+            </li>
+            <li>
+              ein Pseudonym deiner IP-Adresse. Dafür wird deine IP-Adresse mit einem geheimen Schlüssel
+              verrechnet (HMAC-SHA-256) und der Wert gekürzt; die IP-Adresse selbst wird nicht gespeichert. Das
+              Pseudonym dient nur dazu, Missbrauch und Spam zu begrenzen (höchstens drei Uploads pro Stunde)
+              und wird nach 24 Stunden automatisch gelöscht. Weil es nur pseudonymisiert, nicht anonymisiert
+              ist, behandle ich es wie ein personenbezogenes Datum.
             </li>
           </ul>
           <p>
@@ -166,12 +202,14 @@ export default function Datenschutz() {
             diese nicht zugestimmt haben. Die Angabe eines Namens ist freiwillig.
           </p>
           <p>
-            <strong>Speicherort und Speicherdauer.</strong> Die Fotos werden bei Supabase (USA) gespeichert und über
-            Vercel ausgeliefert. Für die Übermittlung in die USA stützen sich die Anbieter auf das EU-US Data
-            Privacy Framework bzw. EU-Standardvertragsklauseln (siehe Abschnitt 2). Veröffentlichte Fotos bleiben
-            gespeichert, solange der Zweck der Veröffentlichung besteht und deine Einwilligung nicht widerrufen
-            wurde. Wird ein Foto entfernt, werden die Bilddatei und alle dazugehörigen Angaben einschließlich des
-            Hashwerts gelöscht.
+            <strong>Speicherort und Speicherdauer.</strong> Die Fotos werden bei Supabase (Projektstandort Frankfurt
+            am Main, EU) gespeichert und über Vercel ausgeliefert; zu möglichen Zugriffen aus Drittländern siehe
+            Abschnitt 2. Veröffentlichte Fotos bleiben gespeichert, solange der Zweck der Veröffentlichung besteht
+            und deine Einwilligung nicht widerrufen wurde. Wird ein Foto entfernt, werden die Bilddatei und alle
+            dazugehörigen Angaben sofort gelöscht. In den automatischen Datenbank-Sicherungen von Supabase, die
+            dort 7 Tage aufbewahrt werden, können die Angaben noch bis zu 7 Tage länger enthalten sein. Zusätzlich
+            fertige ich gelegentlich Sicherungskopien der Rezeptdaten auf meinem eigenen Rechner an; sie enthalten
+            auch die Angaben zu Leserfotos und werden gelöscht, sobald ich sie nicht mehr brauche.
           </p>
           <p>
             <strong>Widerruf und Entfernung.</strong> Du kannst deine Einwilligung jederzeit mit Wirkung für die
@@ -183,15 +221,19 @@ export default function Datenschutz() {
 
           <h2>10. Kontakt per E-Mail</h2>
           <p>
-            Wenn du mir eine E-Mail schreibst, verwende ich deine Angaben ausschließlich, um deine Anfrage
-            zu beantworten (Art. 6 Abs. 1 lit. f DSGVO). Die Nachricht wird gelöscht, sobald sie nicht mehr
-            benötigt wird.
+            Wenn du mir eine E-Mail schreibst, verwende ich deine Angaben (E-Mail-Adresse und Inhalt der
+            Nachricht) ausschließlich, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO). Mein
+            E-Mail-Postfach wird bei Google (Gmail) geführt; deine Nachricht wird deshalb auf Servern von
+            Google verarbeitet, auch in den USA. Die Nachricht lösche ich, sobald deine Anfrage abschließend
+            beantwortet ist und keine Rückfragen mehr zu erwarten sind.
           </p>
 
           <h2>11. Cookies</h2>
           <p>
-            Diese Website verwendet technisch notwendige Session-Cookies für den Adminbereich sowie, nach
-            deiner Einwilligung, Cookies von Google Analytics und Google AdSense (siehe Abschnitte 4–6).
+            Diese Website verwendet technisch notwendige Session-Cookies für den Adminbereich (§ 25 Abs. 2
+            Nr. 2 TDDDG) sowie die Cookies der Einwilligungsabfrage von Google, die deine Auswahl speichern.
+            Nach deiner Einwilligung kommen Cookies von Google Analytics und Google AdSense hinzu (siehe
+            Abschnitte 4–6).
           </p>
 
           <h2>12. Deine Rechte</h2>
@@ -216,7 +258,7 @@ export default function Datenschutz() {
           </p>
 
           <h2>14. Aktualität dieser Datenschutzerklärung</h2>
-          <p>Stand: Dezember 2026</p>
+          <p>Stand: 18. Dezember 2026</p>
         </div>
 
         <Link href="/" className="btn btn-outline" style={{ marginTop: "2rem" }}>

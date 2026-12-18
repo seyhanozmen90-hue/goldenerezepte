@@ -1,8 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { createHash, randomBytes } from "crypto";
+import { createHmac, randomBytes } from "crypto";
 import { createClient } from "@supabase/supabase-js";
 import { prisma } from "@/lib/prisma";
 import { purgeExpiredPending, stripMetadata } from "@/lib/readerPhotos";
+import { PHOTO_CONSENT_VERSION } from "@/lib/readerPhotoConsent";
 
 const MAX_BYTES = 5 * 1024 * 1024;
 const MAX_PENDING = 60;
@@ -60,8 +61,13 @@ export async function POST(req: NextRequest) {
   // Abgelaufene wartende Fotos (älter als 90 Tage) aufräumen.
   await purgeExpiredPending().catch(() => 0);
 
+  // Pseudonym der IP-Adresse (HMAC mit geheimem Schlüssel), nur für die Upload-Begrenzung; wird nach 24 Stunden gelöscht.
   const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
-  const ipHash = createHash("sha256").update(ip + (process.env.NEXTAUTH_SECRET ?? "")).digest("hex").slice(0, 24);
+  const ipHash = createHmac("sha256", process.env.NEXTAUTH_SECRET ?? "").update(ip).digest("hex").slice(0, 24);
+
+  // Version des Bestätigungstextes, die die Person im Formular gesehen hat (Nachweis der Einwilligung).
+  const rawVersion = String(form.get("consentVersion") ?? "");
+  const consentVersion = /^[0-9A-Za-z._-]{1,32}$/.test(rawVersion) ? rawVersion : PHOTO_CONSENT_VERSION;
 
   const [recent, pending] = await Promise.all([
     prisma.readerPhoto.count({ where: { ipHash, createdAt: { gt: new Date(Date.now() - 3600_000) } } }),
@@ -75,7 +81,7 @@ export async function POST(req: NextRequest) {
   if (error) return fail("Das Foto konnte nicht gespeichert werden. Bitte versuche es später noch einmal.", 500);
 
   const { data } = supabase.storage.from("recipe-images").getPublicUrl(path);
-  await prisma.readerPhoto.create({ data: { recipeId, name, comment, path, url: data.publicUrl, ipHash } });
+  await prisma.readerPhoto.create({ data: { recipeId, name, comment, path, url: data.publicUrl, ipHash, consentVersion } });
 
   return NextResponse.json({ ok: true });
 }

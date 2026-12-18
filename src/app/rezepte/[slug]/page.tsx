@@ -112,9 +112,12 @@ export default async function RezeptDetailPage({ params }: Props) {
   );
   const tips: string[] = parseJson<string[]>(recipe.tips) ?? [];
   const faq: { q: string; a: string }[] = parseJson<{ q: string; a: string }[]>(recipe.faq) ?? [];
-  // Affiliate-Empfehlungen (Awin), als „Anzeige“ gekennzeichnet.
-  const products: { name: string; shop: string; url: string; note: string }[] =
-    parseJson<{ name: string; shop: string; url: string; note: string }[]>(recipe.products) ?? [];
+  // Affiliate-Empfehlungen (Awin), als „Anzeige“ gekennzeichnet. Vorübergehend ausgeblendet (SHOW_AFFILIATE = false),
+  // bis die Cookie-Einwilligung für das Awin-Tracking geklärt ist. Die Daten bleiben in der Datenbank erhalten.
+  const SHOW_AFFILIATE = false;
+  const products: { name: string; shop: string; url: string; note: string }[] = SHOW_AFFILIATE
+    ? parseJson<{ name: string; shop: string; url: string; note: string }[]>(recipe.products) ?? []
+    : [];
 
   // Ähnliche Rezepte: nach süß/herzhaft, Rezepttyp, Hauptzutaten und Titelwörtern (siehe src/lib/related.ts).
   const pool = await prisma.recipe.findMany({
@@ -259,7 +262,8 @@ export default async function RezeptDetailPage({ params }: Props) {
             </ul>
             <p className="product-box-disclaimer">
               *Affiliate-Link: Kaufst du über diesen Link ein, erhalte ich eine kleine Provision. Für dich
-              ändert sich der Preis nicht.
+              ändert sich der Preis nicht. Was beim Klick passiert, steht in der{" "}
+              <a href="/datenschutz#awin">Datenschutzerklärung</a>.
             </p>
           </aside>
         )}
