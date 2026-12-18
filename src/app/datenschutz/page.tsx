@@ -63,7 +63,7 @@ export default function Datenschutz() {
             einem Tag bis höchstens 30 Tagen.
           </p>
 
-          <h2>4. Einwilligung in Cookies</h2>
+          <h2 id="einwilligung">4. Einwilligung in Cookies</h2>
           <p>
             Wenn du die Website aus dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich oder der
             Schweiz besuchst, wirst du beim ersten Besuch über die Einwilligungsabfrage von Google (eine
