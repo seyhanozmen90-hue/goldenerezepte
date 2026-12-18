@@ -27,6 +27,9 @@ export default function Impressum() {
 
           <h2>Kontakt</h2>
           <p>E-Mail: goldene.rezepte@gmail.com</p>
+          <p>
+            Kontaktformular: <Link href="/kontakt" style={{ color: "var(--gold)" }}>goldene-rezepte.com/kontakt</Link>
+          </p>
 
           <h2>Verantwortlich für den Inhalt</h2>
           <p>Seyhan Özmen (gemäß § 18 Abs. 2 MStV)</p>

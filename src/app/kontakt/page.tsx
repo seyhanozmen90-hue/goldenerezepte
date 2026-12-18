@@ -3,6 +3,7 @@ import Link from "next/link";
 import NavBar from "@/components/NavBar";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
 import ImageNote from "@/components/ImageNote";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Kontakt – GoldeneRezepte",
@@ -31,6 +32,10 @@ export default function Kontakt() {
             </a>
           </p>
           <p>Ich antworte in der Regel innerhalb weniger Tage.</p>
+
+          <h2>Kontaktformular</h2>
+          <p>Wenn du lieber ein Formular nutzt, schreib mir hier direkt:</p>
+          <ContactForm />
 
           <h2>Facebook</h2>
           <p>

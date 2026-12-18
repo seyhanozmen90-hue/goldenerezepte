@@ -8,6 +8,9 @@ export const PENDING_MAX_DAYS = 90;
 // Der IP-Hash wird nur für die Upload-Begrenzung (3 pro Stunde) gebraucht und danach entfernt.
 export const IP_HASH_MAX_HOURS = 24;
 
+// Nachrichten aus dem Kontaktformular werden höchstens so lange gespeichert.
+export const CONTACT_MAX_DAYS = 90;
+
 /**
  * Entfernt alle Metadaten (EXIF, GPS, XMP, IPTC) aus einem Foto. Die Drehung wird vorher in die
  * Pixel übernommen, damit das Bild gleich aussieht. Das Farbprofil bleibt erhalten.
@@ -30,6 +33,11 @@ export async function purgeExpiredPending(): Promise<number> {
     where: { ipHash: { not: null }, createdAt: { lt: new Date(Date.now() - IP_HASH_MAX_HOURS * 3600_000) } },
     data: { ipHash: null },
   });
+  await prisma.contactMessage.updateMany({
+    where: { ipHash: { not: null }, createdAt: { lt: new Date(Date.now() - IP_HASH_MAX_HOURS * 3600_000) } },
+    data: { ipHash: null },
+  });
+  await prisma.contactMessage.deleteMany({ where: { createdAt: { lt: new Date(Date.now() - CONTACT_MAX_DAYS * 86400_000) } } });
   const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!);
   const cutoff = new Date(Date.now() - PENDING_MAX_DAYS * 86400_000);
   const old = await prisma.readerPhoto.findMany({ where: { status: "pending", createdAt: { lt: cutoff } }, select: { id: true, path: true } });

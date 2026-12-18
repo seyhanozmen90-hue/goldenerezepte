@@ -70,3 +70,44 @@ Sonucu bana yazarsanız doğrularım.
 ## 5. Teknik not
 
 Veritabanı bağlantı havuzu (pgbouncer), başka oturumdan kalan `search_path` değerini taşıyabiliyor. Bu yüzden yeni sütun betiği (`scripts/audit/db-add-consent-column.js`) şemayı her zaman açıkça (`--schema=public`) alıyor. Prisma'nın kendi sorguları şema adını yazdığı için site etkilenmedi.
+
+---
+
+# 2. tur (18.12.2026, kararlarınıza göre)
+
+## A. Yapılanlar
+1. **Almanca iletişim formu** (`/kontakt`): Telefon yok. Alanlar: ad (isteğe bağlı), e-posta, mesaj. Spam koruması: gizli tuzak alan, en az 3 saniye doldurma süresi, saatte 3 mesaj sınırı (IP için gizli anahtarlı takma ad, 24 saat sonra silinir), en çok 2 bağlantı, uzunluk sınırları. Üçüncü taraf CAPTCHA yok, çerez yok. Mesajlar veritabanında (yeni `ContactMessage` tablosu, RLS açık), 90 gün sonra otomatik silinir. Yönetim paneli: `/admin/messages` ("✉ Kontaktformular"). Datenschutz bölüm 10 ve Impressum güncellendi (Impressum'a "Kontaktformular" satırı eklendi, bu §5 DDG'deki ikinci iletişim yolu içindir).
+2. **Awin:** Üç tarifteki kutular gizli (`SHOW_AFFILIATE = false`). Tarifler ve ürün verisi duruyor. Başka yerde awin bağlantısı yok.
+3. **Basic Consent Mode (yalnızca Google Analytics, isteğe bağlı anahtar):** Adresin sonuna `?consentbasic=1` eklenince gtag.js ancak Analytics izni verilirse yüklenir; izin geri çekilince `_ga` çerezleri silinir. Normal ziyaretçiler için hiçbir şey değişmedi (varsayılan Advanced aynen devam ediyor). AdSense kodu ve CMP betiği dokunulmadı.
+4. **Veri azaltma:** Analytics'te Google Signals ve reklam kişiselleştirme kapatıldı. Sunucu günlüğüne SQL sorguları artık yazılmıyor. Kontaktformular IP takma adı 24 saatte siliniyor. Yerel yedekler artık kişisel veri içermiyor (`backup-recipes.js`).
+5. **Yedek:** Yeni yedek `scripts/new-recipes/backup-recipes-1797577553690.json` (294 tarif, kişisel veri yok). Geri yükleme testi: 294/294, 0 fark. Eski yedekler için temizleme planı: `scripts/audit/backup-cleanup-plan.md` (hiçbir şey silinmedi).
+6. **Impressum:** Sahte temsilci, adres veya hukuki bilgi eklenmedi.
+
+## B. Testler
+- **İletişim formu (test şeması):** tuzak alan dolu → kayıt yok; çok hızlı gönderim, geçersiz e-posta, çok kısa mesaj, 3 bağlantı → reddedildi; geçerli → kaydedildi; 4. mesaj → sınır (429); 25 saatlik kayıttan IP takma adı silindi; 95 günlük kayıt silindi; `/kontakt` formu gösteriyor.
+- **Basic Consent Mode (yerel, simüle edilmiş onay):** onaydan önce gtag.js yok ve `_ga` yok; "Reddet" sonrası yok; "Kabul" sonrası gtag.js yüklendi ve `_ga` oluştu; "Geri çek" sonrası `_ga` çerezleri silindi. Varsayılan mod (parametresiz) eskisi gibi hemen yüklüyor.
+- **Sayfalar:** Ana sayfa, Datenschutz, Kontakt, Impressum, tarifler, Wochenplan, Küchenwissen ve sitemap 200 veriyor.
+- **CMP önizleme:** `https://goldene-rezepte.com/?fc=alwaysshow&fctype=gdpr` ile denendi. **Onay kutusu görünmedi.** Sayfada Google'ın `googlefcInactive` çerçevesi var ve `getConsentStatus()` 0 (bilinmiyor) dönüyor. Yani Google çerez mesajını bu sitede şu an "etkin değil" gösteriyor. Bu, AdSense'te aylardır 0 görüntülenme görmenizle uyumlu. Sebebi hesap tarafında olabilir (mesajın yayın durumu, hedefleme veya site eşleşmesi). AdSense hesabınıza oturum açık değildi, bu yüzden oradan bakamadım.
+
+## C. Karar bekleyenler
+1. **CMP neden etkin değil?** AdSense → Gizlilik ve mesajlaşma → "Avrupa düzenlemeleri" mesajının durumuna, hedeflenen ülkelere ve sitenin `goldene-rezepte.com` olarak eklendiğine bakın. Bunu çözmeden Basic Consent Mode'a geçmeyin. Çünkü şu an Google "etkin değil" diyor ve Basic modda Analytics hiç yüklenmez (herkes için veri kaybı).
+2. **Basic Consent Mode varsayılan olsun mu?** Yukarıdaki sorun çözülüp AB'de (VPN ile) Kabul/Reddet/Geri çekme akışı gerçek kutuyla denenince karar verin. Hazır anahtar: `?consentbasic=1`.
+3. Önceki turdaki maddeler (AB temsilcisi, § 18 MStV, KVKK, GA4 saklama süresi) geçerli.
+
+## D. Hesap sahibinin yapacakları (sağlayıcı ve sözleşme işleri)
+- **Vercel:** Plan: Pro (hesap ekranında "Pro" etiketi görünüyor). Vercel DPA'sı AB Standart Sözleşme Maddelerini ve EU-US Data Privacy Framework sertifikasını içeriyor. **Türkiye'ye özel KVKK standart sözleşmesi hakkında Vercel'in herhangi bir yayını bulamadım.** Vercel'e yazıp Türk standart sözleşmesini (Modül 2: veri sorumlusu → veri işleyen) imzalayıp imzalamayacağını sorun. Bazı barındırıcılar (örnek: Railway) müşteri şablonunu imzalamayı reddediyor.
+- **Supabase:** Plan: Pro (siz ödediniz). DPA'sı AB SCC'lerini (Karar 2021/914) içeriyor, proje Frankfurt'ta. **KVKK standart sözleşmesi hakkında Supabase belgesi bulamadım.** Aynı soruyu Supabase'e yazın.
+- **Google (Analytics, AdSense, Gmail):** Analytics'te Veri İşleme Koşullarını kabul edin. KVKK için Google'ın standart sözleşme yaklaşımını Google'a sorun.
+- Bunların hiçbirini ben imzalamadım ve ücretli abonelik başlatmadım.
+- KVKK m.9: Standart sözleşme imzalandıktan sonra 5 iş günü içinde Kurum'a bildirilmelidir. Sağlayıcılar imzalamazsa seçenekler sınırlıdır: bir KVKK avukatına danışın.
+- **AdSense:** Çerez mesajının durumunu kontrol edin (C1).
+- **E-posta bildirimi yok:** Kontaktformular mesajları için e-posta bildirimi gönderilmiyor (yeni hesap/sözleşme gerektirirdi). `/admin/messages` sayfasına zaman zaman bakın. İsterseniz sonra bildirimli bir e-posta servisi ekleriz.
+- **Yedekler:** `backup-cleanup-plan.md` içindeki adımları onaylayın.
+- **Test şeması:** İş bitince `test` şeması silinecek (içinde Ingrid'in satırının kopyası var).
+
+## E. Kaynaklar (2. tur)
+- [KVKK standart sözleşmeler](https://kvkk.gov.tr/Icerik/7991/Standard-Contracts)
+- [KVKK standart sözleşme bildirim modülü](https://www.kvkk.gov.tr/Icerik/8043/Standart-Sozlesme-Bildirim-Modulu-Hakkinda-Kamuoyu-Duyurusu)
+- [Vercel DPA](https://vercel.com/legal/dpa.md), [Vercel DPF](https://vercel.com/kb/guide/is-vercel-certified-under-dpf)
+- [Supabase DPA](https://supabase.com/legal/customer-resources/data-processing-addendum)
+- [Railway: KVKK sözleşmesini imzalamıyor (örnek)](https://station.railway.com/feedback/turkish-kvkk-standard-contract-cross-bo-332347a8)

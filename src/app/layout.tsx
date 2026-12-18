@@ -36,10 +36,63 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
           });
         `}} />
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-H6ER0HF6WJ" />
+        {/*
+          Google Analytics 4. Standard (wie bisher): gtag.js wird sofort geladen, die Einwilligung steuert Consent Mode (Advanced).
+          Test für Basic Consent Mode: Mit ?consentbasic=1 in der Adresse wird gtag.js erst geladen, wenn Google Analytics
+          eingewilligt wurde (consent update analytics_storage=granted) oder die Einwilligung nicht erforderlich ist
+          (CONSENT_NOT_REQUIRED, z. B. außerhalb EWR/UK/CH). Der AdSense-Code und die Einwilligungsabfrage bleiben unverändert.
+        */}
         <script dangerouslySetInnerHTML={{ __html: `
-          gtag('js', new Date());
-          gtag('config', 'G-H6ER0HF6WJ');
+          (function () {
+            var ID = 'G-H6ER0HF6WJ';
+            var basic = /[?&]consentbasic=1(&|$)/.test(location.search);
+            var started = false;
+            function start() {
+              if (started) return;
+              started = true;
+              var s = document.createElement('script');
+              s.async = true;
+              s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+              document.head.appendChild(s);
+              gtag('js', new Date());
+              gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+            }
+            if (!basic) { start(); return; }
+            // Bei Widerruf der Einwilligung die Analytics-Cookies sofort entfernen (nur im Basic-Test).
+            function clearGa() {
+              var host = location.hostname, parts = host.split('.'), root = parts.slice(-2).join('.');
+              var doms = ['', host, '.' + host, root, '.' + root];
+              document.cookie.split(';').forEach(function (c) {
+                var n = c.split('=')[0].trim();
+                if (n === '_ga' || n.indexOf('_ga_') === 0 || n === '_gid' || n.indexOf('_gat') === 0) {
+                  doms.forEach(function (d) {
+                    document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+                  });
+                }
+              });
+            }
+            var dl = window.dataLayer, orig = dl.push;
+            dl.push = function () {
+              var r = orig.apply(dl, arguments);
+              try {
+                var a = arguments[0];
+                if (a && a[0] === 'consent' && a[1] === 'update' && a[2]) {
+                  if (a[2].analytics_storage === 'granted') start();
+                  else if (a[2].analytics_storage === 'denied' && started) clearGa();
+                }
+              } catch (e) {}
+              return r;
+            };
+            window.googlefc = window.googlefc || {};
+            googlefc.callbackQueue = googlefc.callbackQueue || [];
+            googlefc.callbackQueue.push({
+              CONSENT_DATA_READY: function () {
+                try {
+                  if (googlefc.getConsentStatus() === googlefc.ConsentStatusEnum.CONSENT_NOT_REQUIRED) start();
+                } catch (e) {}
+              }
+            });
+          })();
         `}} />
         <script
           async

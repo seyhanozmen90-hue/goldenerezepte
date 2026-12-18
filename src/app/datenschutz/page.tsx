@@ -99,7 +99,8 @@ export default function Datenschutz() {
             Technologien, um die Nutzung der Website auszuwerten. Die erzeugten Informationen können an
             Server von Google in den USA übertragen werden; Google stützt sich dafür auf das EU-US Data
             Privacy Framework bzw. EU-Standardvertragsklauseln. Die Daten auf Ereignisebene werden in Google
-            Analytics höchstens 14 Monate aufbewahrt.
+            Analytics höchstens 14 Monate aufbewahrt. Die Funktion Google Signals und die Verwendung der Daten
+            für personalisierte Werbung sind für diese Website in Google Analytics ausgeschaltet.
           </p>
           <p>
             Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit
@@ -219,13 +220,30 @@ export default function Datenschutz() {
           </p>
 
 
-          <h2>10. Kontakt per E-Mail</h2>
+          <h2 id="kontakt">10. Kontakt per E-Mail und Kontaktformular</h2>
           <p>
             Wenn du mir eine E-Mail schreibst, verwende ich deine Angaben (E-Mail-Adresse und Inhalt der
             Nachricht) ausschließlich, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO). Mein
             E-Mail-Postfach wird bei Google (Gmail) geführt; deine Nachricht wird deshalb auf Servern von
             Google verarbeitet, auch in den USA. Die Nachricht lösche ich, sobald deine Anfrage abschließend
             beantwortet ist und keine Rückfragen mehr zu erwarten sind.
+          </p>
+          <p>
+            <strong>Kontaktformular.</strong> Im Formular auf der Seite „Kontakt“ gibst du deine E-Mail-Adresse
+            und eine Nachricht an, optional einen Namen. Zusätzlich werden der Zeitpunkt der Nachricht und ein
+            Pseudonym deiner IP-Adresse gespeichert (HMAC-SHA-256 mit geheimem Schlüssel, gekürzt; die
+            IP-Adresse selbst wird nicht gespeichert). Das Pseudonym dient nur dem Schutz vor Missbrauch und Spam
+            (höchstens drei Nachrichten pro Stunde) und wird nach 24 Stunden gelöscht. Weil es nur
+            pseudonymisiert, nicht anonymisiert ist, behandle ich es wie ein personenbezogenes Datum. Zum
+            Spamschutz verwende ich außerdem ein verstecktes Feld und eine Mindest-Ausfüllzeit; es werden dafür
+            keine Dienste Dritter und keine Cookies eingesetzt.
+          </p>
+          <p>
+            Rechtsgrundlage ist mein berechtigtes Interesse an der Beantwortung von Anfragen und am Schutz vor
+            Missbrauch (Art. 6 Abs. 1 lit. f DSGVO), bei vertragsbezogenen Anfragen Art. 6 Abs. 1 lit. b DSGVO. Die
+            Nachrichten liegen in der Datenbank bei Supabase (Projektstandort Frankfurt am Main, EU; siehe
+            Abschnitt 2), werden nach der Beantwortung gelöscht und spätestens nach 90 Tagen automatisch
+            entfernt. Ich antworte dir per E-Mail über mein Postfach bei Google (siehe oben).
           </p>
 
           <h2>11. Cookies</h2>

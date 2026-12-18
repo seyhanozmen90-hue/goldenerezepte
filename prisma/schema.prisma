@@ -71,6 +71,19 @@ model ReaderPhoto {
   @@index([recipeId, status])
 }
 
+// Nachrichten aus dem Kontaktformular. Werden nach 90 Tagen automatisch gelöscht; ipHash nach 24 Stunden entfernt.
+model ContactMessage {
+  id        Int      @id @default(autoincrement())
+  name      String?
+  email     String
+  message   String
+  handled   Boolean  @default(false)
+  ipHash    String?
+  createdAt DateTime @default(now())
+
+  @@index([handled, createdAt])
+}
+
 model BlogCategory {
   id          Int        @id @default(autoincrement())
   slug        String     @unique

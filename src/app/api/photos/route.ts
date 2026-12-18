@@ -1,9 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
-import { createHmac, randomBytes } from "crypto";
+import { randomBytes } from "crypto";
 import { createClient } from "@supabase/supabase-js";
 import { prisma } from "@/lib/prisma";
 import { purgeExpiredPending, stripMetadata } from "@/lib/readerPhotos";
 import { PHOTO_CONSENT_VERSION } from "@/lib/readerPhotoConsent";
+import { ipPseudonym } from "@/lib/privacy";
 
 const MAX_BYTES = 5 * 1024 * 1024;
 const MAX_PENDING = 60;
@@ -62,8 +63,7 @@ export async function POST(req: NextRequest) {
   await purgeExpiredPending().catch(() => 0);
 
   // Pseudonym der IP-Adresse (HMAC mit geheimem Schlüssel), nur für die Upload-Begrenzung; wird nach 24 Stunden gelöscht.
-  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
-  const ipHash = createHmac("sha256", process.env.NEXTAUTH_SECRET ?? "").update(ip).digest("hex").slice(0, 24);
+  const ipHash = ipPseudonym(req);
 
   // Version des Bestätigungstextes, die die Person im Formular gesehen hat (Nachweis der Einwilligung).
   const rawVersion = String(form.get("consentVersion") ?? "");

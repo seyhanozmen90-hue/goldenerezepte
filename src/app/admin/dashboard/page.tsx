@@ -245,6 +245,7 @@ export default function Dashboard() {
         <nav className="sidebar-nav">
           <a href="#" className="active">📋 Rezepte (Tarifler)</a>
           <Link href="/admin/photos">📷 Leserfotos (Okur Fotoğrafları)</Link>
+          <Link href="/admin/messages">✉ Kontaktformular (Mesajlar)</Link>
           <Link href="/admin/blog">📖 Küchenwissen-Blog (Blog yazıları)</Link>
           <Link href="/">🏠 Zur Website (Siteyi Gör)</Link>
           <a href="#" onClick={(e) => { e.preventDefault(); signOut({ callbackUrl: "/admin" }); }} style={{ marginTop: "auto" }}>🚪 Abmelden (Çıkış Yap)</a>
