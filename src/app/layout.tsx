@@ -37,15 +37,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           });
         `}} />
         {/*
-          Google Analytics 4. Standard (wie bisher): gtag.js wird sofort geladen, die Einwilligung steuert Consent Mode (Advanced).
-          Test für Basic Consent Mode: Mit ?consentbasic=1 in der Adresse wird gtag.js erst geladen, wenn Google Analytics
+          Google Analytics 4.
+          Basic Consent Mode (Standard seit 21.12.2026, solange die Google-Einwilligungsabfrage nicht ausgespielt wird):
+          gtag.js wird erst geladen, wenn Google Analytics
           eingewilligt wurde (consent update analytics_storage=granted) oder die Einwilligung nicht erforderlich ist
           (CONSENT_NOT_REQUIRED, z. B. außerhalb EWR/UK/CH). Der AdSense-Code und die Einwilligungsabfrage bleiben unverändert.
         */}
         <script dangerouslySetInnerHTML={{ __html: `
           (function () {
             var ID = 'G-H6ER0HF6WJ';
-            var basic = /[?&]consentbasic=1(&|$)/.test(location.search);
+            // Basic Consent Mode ist jetzt Standard: Analytics sendet erst nach gültiger Einwilligung.
+            // Zum Zurücksetzen auf das alte Verhalten (gtag.js sofort laden) diese Zeile auf false setzen.
+            var basic = true;
             var started = false;
             function start() {
               if (started) return;
