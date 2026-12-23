@@ -42,20 +42,24 @@ export default async function ArticleView({ post, preview = false }: { post: Pos
       </p>
       <p className="recipe-description">{post.excerpt}</p>
       {post.imageUrl && (
-        <div className="recipe-image">
-          <Image src={post.imageUrl} alt={post.imageAlt || post.title} fill priority sizes="(max-width: 860px) 100vw, 820px" style={{ objectFit: "cover" }} />
-        </div>
+        <figure>
+          <div className="recipe-image">
+            <Image src={post.imageUrl} alt={post.imageAlt || post.title} fill priority sizes="(max-width: 860px) 100vw, 820px" style={{ objectFit: "cover" }} />
+          </div>
+          {/* Titelbilder aus den Artikelpaketen (Dateiname "blog-…") sind KI-Illustrationen. */}
+          {post.imageUrl.includes("/recipe-images/blog-") && <figcaption className="blog-image-note">Symbolbild (KI-generiert)</figcaption>}
+        </figure>
       )}
       {renderMarkdown(post.content)}
 
       {sources.length > 0 && (
         <>
           <h2 className="recipe-section-title">Quellen</h2>
-          <ul className="blog-sources">
+          <ol className="blog-sources">
             {sources.map((s, i) => (
               <li key={i}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a></li>
             ))}
-          </ul>
+          </ol>
         </>
       )}
 
