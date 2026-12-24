@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import NavBar from "@/components/NavBar";
 import SiteFooter from "@/components/SiteFooter";
+import ViewTracker from "@/components/ViewTracker";
 import ArticleView from "@/components/ArticleView";
 import { BASE_URL, metaFor, parseJson, publishedWhere, type BlogSource } from "@/lib/blog";
 
@@ -57,6 +58,7 @@ export default async function ArticlePage({ params }: Props) {
   return (
     <>
       <NavBar />
+      <ViewTracker slug={post.slug} api="blog-views" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <ArticleView post={post} />
       <SiteFooter />

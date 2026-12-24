@@ -4,7 +4,7 @@ import { useSession } from "next-auth/react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 
-type Post = { id: number; slug: string; title: string; status: string; publishedAt: string | null; updatedAt: string; category: { name: string } | null };
+type Post = { id: number; slug: string; title: string; status: string; publishedAt: string | null; updatedAt: string; views: number; category: { name: string } | null };
 type Cat = { id: number; slug: string; name: string; description: string | null; sortOrder: number; _count: { posts: number } };
 
 export default function AdminBlog() {
@@ -44,6 +44,11 @@ export default function AdminBlog() {
     load();
   }
 
+  const isLive = (p: Post) => p.status === "published" && !!p.publishedAt && new Date(p.publishedAt) <= new Date();
+  const live = posts.filter(isLive).sort((a, b) => b.publishedAt!.localeCompare(a.publishedAt!));
+  const sorted = [...live, ...posts.filter((p) => !isLive(p))];
+  const totalViews = live.reduce((sum, p) => sum + p.views, 0);
+
   const box = { background: "var(--card)", border: "1px solid var(--border)", borderRadius: 12, padding: "1rem", fontFamily: "system-ui, sans-serif" } as const;
 
   return (
@@ -54,11 +59,19 @@ export default function AdminBlog() {
 
       <p style={{ margin: "1rem 0" }}><Link href="/admin/blog/edit/new" className="btn btn-primary">+ Neuer Artikel (yeni yazı)</Link></p>
 
+      <p style={{ ...box, marginBottom: "1rem" }}>
+        🟢 Canlıda: <strong>{live.length}</strong> · 📝 Taslak (yayında değil): <strong>{posts.length - live.length}</strong> · 👁 Toplam görüntülenme: <strong>{totalViews}</strong>
+      </p>
+
       <div style={{ display: "grid", gap: "0.6rem" }}>
         {posts.length === 0 && <p style={{ ...box, color: "var(--muted)" }}>Noch keine Artikel. Auf der Seite /kuechenwissen werden bis dahin die Grundlagen angezeigt.</p>}
-        {posts.map((p) => (
-          <div key={p.id} style={{ ...box, display: "flex", justifyContent: "space-between", gap: "1rem", alignItems: "center", flexWrap: "wrap" }}>
+        {sorted.map((p) => (
+          <div key={p.id} style={{ ...box, borderLeft: isLive(p) ? "6px solid #2e9e4f" : "6px solid var(--border)", opacity: isLive(p) ? 1 : 0.75, display: "flex", justifyContent: "space-between", gap: "1rem", alignItems: "center", flexWrap: "wrap" }}>
             <div>
+              <div style={{ display: "flex", gap: "0.6rem", alignItems: "center", marginBottom: "0.35rem", flexWrap: "wrap" }}>
+                <span style={{ background: isLive(p) ? "#2e9e4f" : "#666", color: "#fff", borderRadius: 999, padding: "0.15rem 0.7rem", fontSize: "0.75rem", fontWeight: 700 }}>{isLive(p) ? "CANLIDA" : "TASLAK"}</span>
+                {isLive(p) && <span style={{ fontWeight: 700 }}>👁 {p.views} görüntülenme</span>}
+              </div>
               <strong>{p.title}</strong>
               <div style={{ fontSize: "0.8rem", color: "var(--muted)" }}>
                 {p.status !== "published" ? "📝 Entwurf" : p.publishedAt && new Date(p.publishedAt) > new Date() ? `🕒 geplant für ${new Date(p.publishedAt).toLocaleString("de-DE")}` : "✅ veröffentlicht"} · {p.category?.name ?? "ohne Kategorie"} · /kuechenwissen/{p.slug}
