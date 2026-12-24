@@ -108,25 +108,25 @@ export default async function HomePage() {
         </div>
       </div>
 
-      <Section title="Beliebte Rezepte" subtitle="Die am häufigsten aufgerufenen Rezepte" href="/rezepte" linkLabel="Alle Rezepte">
+      <Section title="Neueste Rezepte" subtitle="Frisch hinzugefügt" href="/rezepte" linkLabel="Alle Rezepte">
+        <div className="recipes-grid">{newest.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
+      </Section>
+
+      <Section title="Beliebte Rezepte" subtitle="Die am häufigsten aufgerufenen Rezepte" href="/rezepte" linkLabel="Alle Rezepte" alt>
         <div className="recipes-grid">{popular.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
       </Section>
 
       {quick.length >= 3 && (
-        <Section title="Schnelle Rezepte" subtitle="In maximal 30 Minuten fertig, ohne lange Wartezeit" alt>
+        <Section title="Schnelle Rezepte" subtitle="In maximal 30 Minuten fertig, ohne lange Wartezeit">
           <div className="recipes-grid">{quick.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
         </Section>
       )}
 
       {seasonal && (
-        <Section title="Saisonale Rezepte" subtitle={`Passend zur Jahreszeit: ${seasonal.label}`}>
+        <Section title="Saisonale Rezepte" subtitle={`Passend zur Jahreszeit: ${seasonal.label}`} alt>
           <div className="recipes-grid">{seasonal.items.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
         </Section>
       )}
-
-      <Section title="Neueste Rezepte" subtitle="Frisch hinzugefügt" href="/rezepte" linkLabel="Alle Rezepte" alt>
-        <div className="recipes-grid">{newest.map((r) => <RecipeCard key={r.id} recipe={r} />)}</div>
-      </Section>
 
       <Section title="Wochenplan" subtitle="Sieben Abendessen für die Woche – jede Woche neu zusammengestellt" href="/wochenplan" linkLabel="Zum Wochenplan">
         <p className="home-teaser">Von Montag bis Sonntag ein Vorschlag aus meiner Sammlung, mit Zubereitungszeit und direktem Link zum Rezept.</p>
